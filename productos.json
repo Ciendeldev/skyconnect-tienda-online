@@ -1,0 +1,1300 @@
+[
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S26 Ultra 5G",
+    "featured": true,
+    "sku": "PEP-CEL-001",
+    "price_pyg": 8080000,
+    "description": "Un celular premium para fotografía, productividad y entretenimiento con pantalla amplia y gran almacenamiento.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-001-normalizada.png",
+    "image_alt": "Samsung Galaxy S26 Ultra 5G — foto referencial de producto real",
+    "image_source_url": "https://f.fcdn.app/imgs/9bffe1/stienda.uy/sam/e332/original/catalogo/SM-S948B88060978968211/1500-1500/samsung-galaxy-s26-ultra-5g-512-gb-ultra-violet.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "Dynamic AMOLED 2X de 6,9″"
+      ],
+      [
+        "Memoria",
+        "12 GB RAM"
+      ],
+      [
+        "Almacenamiento",
+        "512 GB"
+      ],
+      [
+        "Cámara principal",
+        "200 MP"
+      ],
+      [
+        "Batería",
+        "5.000 mAh"
+      ],
+      [
+        "Resolución",
+        "QHD+ · 3120 × 1440 · hasta 120 Hz"
+      ],
+      [
+        "Cámara ultra gran angular",
+        "50 MP"
+      ],
+      [
+        "Teleobjetivos",
+        "10 MP con zoom óptico 3× · 50 MP con zoom óptico 5×"
+      ],
+      [
+        "Cámara frontal",
+        "12 MP"
+      ],
+      [
+        "Extras",
+        "S Pen integrado · resistencia IP68"
+      ]
+    ],
+    "spec_source_url": "https://news.samsung.com/us/samsung-unveils-galaxy-s26-series-most-intuitive-galaxy-ai-phone-yet/",
+    "full_image_url": "./assets/productos/pep-cel-001.jpg",
+    "general_description": "El Galaxy S26 Ultra reúne una pantalla Dynamic AMOLED 2X de 6,9 pulgadas, 12 GB de RAM y 512 GB de almacenamiento. El S Pen integrado y sus cámaras de alta resolución con zoom óptico 3× y 5× lo convierten en una opción para fotografía, productividad, creación de contenido y entretenimiento."
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S26 5G",
+    "featured": true,
+    "sku": "PEP-CEL-002",
+    "price_pyg": 5230000,
+    "description": "Formato compacto con pantalla fluida, cámara versátil y rendimiento de última generación.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-002-normalizada.png",
+    "image_alt": "Samsung Galaxy S26 5G — foto referencial de producto real",
+    "image_source_url": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/S26256BL_.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "Dynamic AMOLED 2X de 6,3″ · 120 Hz"
+      ],
+      [
+        "Memoria",
+        "12 GB RAM"
+      ],
+      [
+        "Almacenamiento",
+        "256 GB"
+      ],
+      [
+        "Cámaras traseras",
+        "50 MP + 10 MP + 12 MP"
+      ],
+      [
+        "Batería",
+        "4.300 mAh"
+      ],
+      [
+        "Resolución",
+        "FHD+ · 2340 × 1080 · hasta 120 Hz"
+      ],
+      [
+        "Cámara frontal",
+        "12 MP"
+      ],
+      [
+        "Conectividad",
+        "5G · Wi-Fi · Bluetooth"
+      ],
+      [
+        "Seguridad",
+        "Lector de huellas y reconocimiento facial"
+      ]
+    ],
+    "spec_source_url": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-differences-between-the-galaxy-s26-and-s25-series/",
+    "full_image_url": "./assets/productos/pep-cel-002.jpg",
+    "general_description": "El Galaxy S26 5G ofrece un formato más compacto con pantalla AMOLED de 6,3 pulgadas y tasa de refresco de hasta 120 Hz. Sus 12 GB de RAM, 256 GB de espacio y sistema de tres cámaras acompañan el uso diario, la fotografía y la multitarea."
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S25 5G",
+    "featured": false,
+    "sku": "PEP-CEL-003",
+    "price_pyg": 4450000,
+    "description": "Un equipo compacto de la serie Galaxy S con pantalla AMOLED fluida y conjunto de cámaras versátil.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-003-normalizada.png",
+    "image_alt": "Samsung Galaxy S25 5G — foto referencial de producto real",
+    "image_source_url": "https://www.centar-tehnike.hr/upload/catalog/product/44022/download-5-_679224a7e5e8e.png",
+    "specifications": [
+      [
+        "Pantalla",
+        "Dynamic AMOLED 2X de 6,2″ · hasta 120 Hz"
+      ],
+      [
+        "Memoria",
+        "12 GB RAM"
+      ],
+      [
+        "Almacenamiento",
+        "256 GB"
+      ],
+      [
+        "Cámaras traseras",
+        "50 MP + 10 MP + 12 MP"
+      ],
+      [
+        "Procesador",
+        "Snapdragon 8 Elite for Galaxy"
+      ],
+      [
+        "Resolución",
+        "FHD+ · 2340 × 1080 · hasta 120 Hz"
+      ],
+      [
+        "Cámara frontal",
+        "12 MP"
+      ],
+      [
+        "Batería",
+        "4.000 mAh típicos"
+      ],
+      [
+        "Conectividad",
+        "5G · Wi-Fi · Bluetooth"
+      ],
+      [
+        "Protección",
+        "IP68"
+      ]
+    ],
+    "spec_source_url": "https://www.samsungmobilepress.com/media-assets/galaxy-s25?tab=specs",
+    "full_image_url": "./assets/productos/pep-cel-003.png",
+    "general_description": "El Galaxy S25 5G combina una pantalla AMOLED de 6,2 pulgadas con 12 GB de RAM y 256 GB de almacenamiento. Su cámara principal de 50 MP, teleobjetivo y procesador Snapdragon 8 Elite for Galaxy están pensados para fotos, aplicaciones exigentes y uso cotidiano."
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 18 Pro Max",
+    "featured": true,
+    "sku": "PEP-CEL-004",
+    "price_pyg": 9600000,
+    "description": "iPhone de gran formato pensado para foto y video avanzados, con pantalla OLED y amplio espacio.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-004-v2-normalizada.png",
+    "image_alt": "Apple iPhone 18 Pro Max — foto referencial de producto real",
+    "image_source_url": "https://www.phonebunch.com/phone-pictures/apple_iphone_18_pro_max-6142%20(1).jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "Super Retina XDR OLED de 6,9″ · ProMotion hasta 120 Hz"
+      ],
+      [
+        "Procesador",
+        "Apple A20 Pro"
+      ],
+      [
+        "Almacenamiento",
+        "256 GB"
+      ],
+      [
+        "Cámaras traseras",
+        "Sistema Pro Fusion de 48 MP"
+      ],
+      [
+        "Resistencia",
+        "IP68"
+      ],
+      [
+        "Resolución",
+        "2868 × 1320 · 460 ppi"
+      ],
+      [
+        "Zoom",
+        "Teleobjetivo 4× · calidad óptica 8×"
+      ],
+      [
+        "Cámara frontal",
+        "18 MP Center Stage"
+      ],
+      [
+        "Video",
+        "ProRes hasta 4K a 120 fps"
+      ],
+      [
+        "Batería",
+        "Hasta 45 h de reproducción de video según fabricante"
+      ]
+    ],
+    "spec_source_url": "https://support.apple.com/es-la/148591",
+    "full_image_url": "./assets/productos/pep-cel-004-v2.jpg",
+    "general_description": "El iPhone 18 Pro Max combina pantalla OLED de 6,9 pulgadas con ProMotion, chip A20 Pro y 256 GB de almacenamiento. Su sistema Pro Fusion de cámaras de 48 MP está orientado a fotografía y video avanzados, además de productividad y entretenimiento."
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 17",
+    "featured": false,
+    "sku": "PEP-CEL-005",
+    "price_pyg": 6200000,
+    "description": "iPhone de 6,3 pulgadas con chip A19, cámara frontal Center Stage y sistema de cámaras Fusion.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-005-normalizada.png",
+    "image_alt": "Apple iPhone 17 en acabado lavanda — producto real",
+    "image_source_url": "https://img-prd-pim.poorvika.com/cdn-cgi/image/width%3D500%2Cheight%3D500%2Cquality%3D75/product/Apple-iphone-17-lavender-256gb-Front-Back-View.png",
+    "specifications": [
+      [
+        "Pantalla",
+        "Super Retina XDR OLED de 6,3″ · ProMotion hasta 120 Hz"
+      ],
+      [
+        "Procesador",
+        "Apple A19"
+      ],
+      [
+        "Almacenamiento",
+        "256 GB"
+      ],
+      [
+        "Cámaras traseras",
+        "48 MP Fusion principal + 48 MP ultra gran angular"
+      ],
+      [
+        "Cámara frontal",
+        "18 MP Center Stage"
+      ],
+      [
+        "Resolución",
+        "2622 × 1206 · 460 ppi"
+      ],
+      [
+        "Frecuencia",
+        "ProMotion adaptativo hasta 120 Hz"
+      ],
+      [
+        "Batería",
+        "Hasta 30 h de reproducción de video según fabricante"
+      ],
+      [
+        "Conectividad",
+        "5G · Wi-Fi 7 · USB-C"
+      ],
+      [
+        "Protección",
+        "IP68"
+      ]
+    ],
+    "spec_source_url": "https://www.apple.com/iphone-17/specs/",
+    "full_image_url": "./assets/productos/pep-cel-005.png",
+    "general_description": "El iPhone 17 reúne pantalla OLED de 6,3 pulgadas, chip A19 y 256 GB de almacenamiento. El sistema Fusion de 48 MP y la cámara frontal Center Stage de 18 MP permiten capturar fotos y video y mantener encuadres cómodos en videollamadas."
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Redmi Note 15",
+    "featured": true,
+    "sku": "PEP-CEL-006",
+    "price_pyg": 1500000,
+    "description": "Redmi con pantalla AMOLED de alta resolución, cámara principal de 108 MP y batería de larga duración.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-006-normalizada.png",
+    "image_alt": "Xiaomi Redmi Note 15 — foto referencial de producto real",
+    "image_source_url": "https://axelrodphones.ke/wp-content/uploads/2026/01/458306ce2ebfe0825f658562465f2b91.webp",
+    "specifications": [
+      [
+        "Pantalla",
+        "AMOLED FHD+ de 6,77″"
+      ],
+      [
+        "Procesador",
+        "MediaTek Helio G100-Ultra"
+      ],
+      [
+        "Memoria y almacenamiento",
+        "8 GB RAM · 256 GB"
+      ],
+      [
+        "Cámara principal",
+        "108 MP"
+      ],
+      [
+        "Batería y carga",
+        "6.000 mAh · carga de 33 W"
+      ],
+      [
+        "Protección",
+        "IP64"
+      ],
+      [
+        "Resolución y fluidez",
+        "2392 × 1080 · hasta 120 Hz"
+      ],
+      [
+        "Cámara frontal",
+        "20 MP"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi de doble banda · Bluetooth 5.3"
+      ],
+      [
+        "Dimensiones y peso",
+        "164,03 × 75,42 × 7,94 mm · 183,7 g"
+      ]
+    ],
+    "spec_source_url": "https://www.mi.com/global/product/redmi-note-15/",
+    "full_image_url": "./assets/productos/pep-cel-006.webp",
+    "general_description": "El Redmi Note 15 ofrece pantalla AMOLED de 6,77 pulgadas con resolución FHD+ y 120 Hz, junto con 8 GB de RAM y 256 GB de almacenamiento. Su cámara principal de 108 MP y batería de 6.000 mAh apuntan a fotografía, navegación y uso prolongado."
+  },
+  {
+    "brand": "REDMAGIC",
+    "model": "REDMAGIC 11 Pro",
+    "featured": false,
+    "sku": "PEP-CEL-007",
+    "price_pyg": 7440000,
+    "description": "16 GB RAM · 512 GB · 6,85″ AMOLED · 144 Hz · Snapdragon 8 Elite Gen 5",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-007-normalizada.png",
+    "image_alt": "Teléfono REDMAGIC 11 Pro Transparent White, vista frontal y trasera",
+    "image_source_url": "https://redmagic.tech/cdn/shop/files/TransparentWhite-07_600x600.png?v=1773142186",
+    "specifications": [
+      [
+        "Pantalla",
+        "AMOLED FHD+ de 6,85″ · hasta 144 Hz"
+      ],
+      [
+        "Procesador",
+        "Snapdragon 8 Elite Gen 5"
+      ],
+      [
+        "Memoria",
+        "16 GB RAM"
+      ],
+      [
+        "Refrigeración",
+        "Cámara de vapor 3D y ventilador integrado"
+      ],
+      [
+        "Batería",
+        "7.500 mAh · carga cableada de 80 W"
+      ],
+      [
+        "Cámaras traseras",
+        "50 MP + 50 MP + 2 MP"
+      ],
+      [
+        "Memoria de almacenamiento",
+        "512 GB"
+      ],
+      [
+        "Cámara frontal",
+        "16 MP bajo pantalla"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 6 de triple banda · Bluetooth 5.4 · NFC"
+      ],
+      [
+        "Protección",
+        "IPX8"
+      ],
+      [
+        "Dimensiones y peso",
+        "163,82 × 76,54 × 8,9 mm · aprox. 230 g"
+      ]
+    ],
+    "spec_source_url": "https://global.redmagic.gg/pages/redmagic-11-pro-specs",
+    "full_image_url": "./assets/productos/pep-cel-007.png",
+    "general_description": "El REDMAGIC 11 Pro combina pantalla AMOLED de 6,85 pulgadas y 144 Hz con refrigeración activa y ventilador integrado para sesiones de juego exigentes. Esta referencia corresponde a la configuración de 16 GB de RAM y 512 GB de almacenamiento."
+  },
+  {
+    "brand": "Honor",
+    "model": "X7c",
+    "featured": false,
+    "sku": "PEP-CEL-008",
+    "price_pyg": 1190000,
+    "description": "HONOR de pantalla amplia con batería de 6.000 mAh y cámara principal de 108 MP.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-008-normalizada.png",
+    "image_alt": "Honor X7c — foto referencial de producto real",
+    "image_source_url": "https://static.ee.ge/Elite/3c717343-63df-4828-b4a1-ff55acb53be9_Thumb.jpeg",
+    "specifications": [
+      [
+        "Pantalla",
+        "TFT LCD de 6,77″ · 1610 × 720"
+      ],
+      [
+        "Procesador",
+        "Snapdragon 685"
+      ],
+      [
+        "Memoria y almacenamiento",
+        "8 GB RAM · 128 GB"
+      ],
+      [
+        "Cámaras traseras",
+        "108 MP principal + 2 MP profundidad"
+      ],
+      [
+        "Cámara frontal",
+        "8 MP"
+      ],
+      [
+        "Batería y carga",
+        "6.000 mAh · carga de hasta 35 W"
+      ],
+      [
+        "Sistema",
+        "MagicOS 8 basado en Android 14"
+      ],
+      [
+        "Conectividad",
+        "4G LTE · Wi-Fi · Bluetooth 5.0"
+      ],
+      [
+        "Audio",
+        "Conector para auriculares de 3,5 mm"
+      ],
+      [
+        "Dimensiones y peso",
+        "166,9 × 76,8 × aprox. 8,1 mm · 199–201 g según versión"
+      ],
+      [
+        "Protección",
+        "IP64"
+      ],
+      [
+        "Variante del catálogo",
+        "8 GB + 128 GB: confirmar esta configuración antes de la compra"
+      ]
+    ],
+    "spec_source_url": "https://www.honor.com/global/phones/honor-x7c/spec/",
+    "full_image_url": "./assets/productos/pep-cel-008.jpg",
+    "general_description": "El HONOR X7c combina una pantalla amplia de 6,77 pulgadas con cámara principal de 108 MP y batería de 6.000 mAh. La configuración publicada es de 8 GB de RAM y 128 GB de almacenamiento; conviene confirmar esa variante antes de la compra."
+  },
+  {
+    "brand": "HP",
+    "model": "15-fd0 Core i5",
+    "featured": true,
+    "sku": "PEP-NOT-001",
+    "price_pyg": 3950000,
+    "description": "Notebook HP de 15,6 pulgadas para estudio, oficina y multitarea cotidiana.",
+    "category": "notebooks",
+    "image_url": "./assets/productos/pep-not-001-normalizada.png",
+    "image_alt": "HP 15-fd0 Core i5 — foto referencial de producto real",
+    "image_source_url": "https://product.hstatic.net/200000631961/product/39284795723b48c78ea5ce5067385194_db85c3a9913c45e0bb4e5cd7a5b132fa_grande.png",
+    "specifications": [
+      [
+        "Pantalla",
+        "15,6″ Full HD antirreflejo"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-1335U · 10 núcleos"
+      ],
+      [
+        "Memoria",
+        "16 GB RAM"
+      ],
+      [
+        "Almacenamiento",
+        "SSD NVMe de 512 GB"
+      ],
+      [
+        "Gráficos",
+        "Intel Iris Xe"
+      ],
+      [
+        "Conexiones",
+        "USB-A · USB-C · HDMI · Wi-Fi · Bluetooth"
+      ],
+      [
+        "Cámara y audio",
+        "Cámara integrada · micrófonos y salida de auriculares"
+      ]
+    ],
+    "spec_source_url": "https://support.hp.com/bg-en/document/ish_7737544-7737589-16",
+    "full_image_url": "./assets/productos/pep-not-001.png",
+    "general_description": "La HP 15-fd0 Core i5 es una notebook de 15,6 pulgadas Full HD para estudio, oficina y multitarea. Su procesador Intel Core i5-1335U, 16 GB de RAM y SSD NVMe de 512 GB permiten trabajar con varias aplicaciones y guardar documentos y proyectos."
+  },
+  {
+    "brand": "HP",
+    "model": "17-cn0 Core i5",
+    "featured": false,
+    "sku": "PEP-NOT-002",
+    "price_pyg": 4250000,
+    "description": "Notebook HP con pantalla amplia de 17,3 pulgadas y almacenamiento SSD para trabajo y estudio.",
+    "category": "notebooks",
+    "image_url": "./assets/productos/pep-not-002-normalizada.png",
+    "image_alt": "HP 17-cn0 Core i5 — foto referencial de producto real",
+    "image_source_url": "https://files.refurbed.com/pi/hp-17-cn-i5-1334u-17-3-1748248875.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "17,3″ Full HD"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-1235U"
+      ],
+      [
+        "Memoria",
+        "8 GB RAM"
+      ],
+      [
+        "Almacenamiento",
+        "SSD NVMe de 512 GB"
+      ],
+      [
+        "Gráficos",
+        "Intel Iris Xe"
+      ],
+      [
+        "Conexiones",
+        "USB-A · USB-C para datos · HDMI · RJ-45 · audio 3,5 mm"
+      ],
+      [
+        "Cámara",
+        "HD 720p con micrófonos duales"
+      ]
+    ],
+    "spec_source_url": "https://media.flixcar.com/webp/synd-asset/hp-361110223-c08706410.pdf",
+    "full_image_url": "./assets/productos/pep-not-002.jpg",
+    "general_description": "La HP 17-cn0 Core i5 ofrece una pantalla de 17,3 pulgadas Full HD para trabajar, estudiar o disfrutar contenido con más espacio visual. Incorpora Core i5-1235U, 8 GB de RAM y SSD NVMe de 512 GB; memoria y puertos pueden variar según la configuración exacta."
+  },
+  {
+    "brand": "HP",
+    "model": "All-in-One 21.5",
+    "featured": false,
+    "sku": "PEP-NOT-003",
+    "price_pyg": 3450000,
+    "description": "Computadora HP todo en uno que integra pantalla y equipo en un formato compacto para escritorio.",
+    "category": "notebooks",
+    "image_url": "./assets/productos/pep-not-003-normalizada.png",
+    "image_alt": "HP All-in-One 21.5 — foto referencial de producto real",
+    "image_source_url": "https://cl-media.hptiendaenlinea.com/catalog/product/1/4/140R8AA-1_T1679630627.png",
+    "specifications": [
+      [
+        "Pantalla",
+        "21,5″"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3 · generación por confirmar"
+      ],
+      [
+        "Memoria",
+        "8 GB RAM"
+      ],
+      [
+        "Almacenamiento",
+        "SSD de 256 GB"
+      ],
+      [
+        "Formato",
+        "Todo en uno"
+      ],
+      [
+        "Conectividad y puertos",
+        "Varían según el modelo exacto; confirmar antes de compra"
+      ],
+      [
+        "Nota de variante",
+        "El SKU/modelo preciso no fue informado"
+      ]
+    ],
+    "spec_source_url": null,
+    "full_image_url": "./assets/productos/pep-not-003.png",
+    "general_description": "Esta HP All-in-One integra la computadora y la pantalla de 21,5 pulgadas en un solo equipo de escritorio, con menos cables y una instalación ordenada. El registro disponible indica Core i3, 8 GB de RAM y SSD de 256 GB; la generación del procesador y el modelo exacto deben confirmarse."
+  },
+  {
+    "brand": "Acer",
+    "model": "Aspire 5 Core i5",
+    "featured": false,
+    "sku": "PEP-NOT-004",
+    "price_pyg": 3450000,
+    "description": "Acer Aspire 5 con pantalla Full HD, procesador Core i5 y SSD rápido para tareas diarias.",
+    "category": "notebooks",
+    "image_url": "./assets/productos/pep-not-004-normalizada.png",
+    "image_alt": "Acer Aspire 5 Core i5 — foto referencial de producto real",
+    "image_source_url": "https://static-ecpa.acer.com/media/catalog/product/a/c/acer-aspire-5-a515-58p-non-fingerprint-non-backlit-wallpaper-steel-gray-01-1000x1000_nx.khjaa.001.png",
+    "specifications": [
+      [
+        "Pantalla",
+        "15,6″ Full HD · 1920 × 1080"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-1335U"
+      ],
+      [
+        "Memoria",
+        "8 GB LPDDR5"
+      ],
+      [
+        "Almacenamiento",
+        "SSD NVMe de 512 GB"
+      ],
+      [
+        "Gráficos",
+        "Intel Iris Xe"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 6 · Bluetooth 5.1 o superior según variante"
+      ],
+      [
+        "Puertos",
+        "USB-A · USB-C · HDMI · salida de auriculares"
+      ],
+      [
+        "Batería",
+        "3 celdas · aprox. 50 Wh según variante"
+      ]
+    ],
+    "spec_source_url": "https://www.acer.com/ae-en/laptops/aspire/aspire-5-intel/pdp/NX.KHJEM.006",
+    "full_image_url": "./assets/productos/pep-not-004.png",
+    "general_description": "La Acer Aspire 5 combina pantalla Full HD de 15,6 pulgadas, Core i5-1335U, 8 GB de memoria LPDDR5 y SSD NVMe de 512 GB. Es una configuración versátil para clases, oficina, navegación y tareas de productividad."
+  },
+  {
+    "brand": "Acer",
+    "model": "Aspire 3 Core i3",
+    "featured": false,
+    "sku": "PEP-NOT-005",
+    "price_pyg": 2900000,
+    "description": "Acer Aspire 3 de uso diario con procesador Intel de 8 núcleos y almacenamiento SSD.",
+    "category": "notebooks",
+    "image_url": "./assets/productos/pep-not-005-v2-normalizada.png",
+    "image_alt": "Acer Aspire 3 Core i3 — foto referencial de producto real",
+    "image_source_url": "https://media-cdn.bnn.in.th/307921/acer-aspire-a315-510p-39f9-content-2.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "15,6″ Full HD"
+      ],
+      [
+        "Procesador",
+        "Intel Core i3-N305 · 8 núcleos"
+      ],
+      [
+        "Memoria",
+        "8 GB RAM"
+      ],
+      [
+        "Almacenamiento",
+        "SSD de 256 GB"
+      ],
+      [
+        "Gráficos",
+        "Intel UHD"
+      ],
+      [
+        "Conexiones",
+        "USB-A · USB-C · HDMI · Wi-Fi · Bluetooth"
+      ],
+      [
+        "Batería",
+        "Aprox. 40 Wh según variante"
+      ]
+    ],
+    "spec_source_url": "https://www.acer.com/ae-en/laptops/aspire/aspire-3-intel/pdp/NX.KDHEM.009",
+    "full_image_url": "./assets/productos/pep-not-005-v2.jpg",
+    "general_description": "La Acer Aspire 3 está preparada para tareas diarias, clases y trabajo de oficina con pantalla IPS Full HD de 15,6 pulgadas y procesador Intel Core i3-N305 de ocho núcleos. Sus 8 GB de RAM y SSD de 256 GB completan una configuración práctica para uso general."
+  },
+  {
+    "brand": "Acer",
+    "model": "Nitro V 15 Gamer",
+    "featured": true,
+    "sku": "PEP-NOT-006",
+    "price_pyg": 7300000,
+    "description": "Notebook gamer Nitro V 15 con gráficos dedicados RTX y pantalla de alta frecuencia.",
+    "category": "notebooks",
+    "image_url": "./assets/productos/pep-not-006-v2-normalizada.png",
+    "image_alt": "Acer Nitro V 15 Gamer — foto referencial de producto real",
+    "image_source_url": "https://media-cdn.bnn.in.th/457207/acer-notebook-nitro-v-15-anv15-51-52cb-black-08.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "15,6″ Full HD · 144 Hz"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-13420H"
+      ],
+      [
+        "Memoria",
+        "16 GB DDR5"
+      ],
+      [
+        "Gráficos",
+        "NVIDIA GeForce RTX 2050 · 4 GB"
+      ],
+      [
+        "Almacenamiento",
+        "SSD de 512 GB"
+      ],
+      [
+        "Conexiones",
+        "USB-A · USB-C · HDMI 2.1 · RJ-45 · audio"
+      ],
+      [
+        "Batería",
+        "Aprox. 57 Wh según variante · cargador de 65 W"
+      ],
+      [
+        "Red inalámbrica",
+        "Wi-Fi 6 · Bluetooth; versión según SKU"
+      ]
+    ],
+    "spec_source_url": "https://store.acer.com/en-us/nitro-v-15-gaming-laptop-anv15-51-57c8",
+    "full_image_url": "./assets/productos/pep-not-006-v2.jpg",
+    "general_description": "La Acer Nitro V 15 Gamer combina pantalla Full HD de 144 Hz, procesador Core i5-13420H y gráficos dedicados GeForce RTX 2050 de 4 GB. Con 16 GB de RAM DDR5 y SSD de 512 GB, está orientada a juegos y aplicaciones gráficas; la experiencia depende también de los ajustes y el título utilizado."
+  },
+  {
+    "brand": "Dell",
+    "model": "Inspiron 15 3520",
+    "featured": false,
+    "sku": "PEP-NOT-007",
+    "price_pyg": 3900000,
+    "description": "Dell Inspiron de 15,6 pulgadas con Core i5, SSD y pantalla antirreflejo para uso diario.",
+    "category": "notebooks",
+    "image_url": "./assets/productos/pep-not-007-normalizada.png",
+    "image_alt": "Dell Inspiron 15 3520 — foto referencial de producto real",
+    "image_source_url": "https://ditech.com.py/files/resized/products/l8rp1fogznbmkdr7ukm9ylmhjgymw4er0hg.600x800.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "15,6″ Full HD"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5-1235U · 10 núcleos"
+      ],
+      [
+        "Memoria",
+        "8 GB RAM"
+      ],
+      [
+        "Almacenamiento",
+        "SSD NVMe de 512 GB"
+      ],
+      [
+        "Gráficos",
+        "Intel UHD Graphics"
+      ],
+      [
+        "Conexiones",
+        "USB-A · USB-C · HDMI · RJ-45 · audio"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi y Bluetooth; versión según variante"
+      ]
+    ],
+    "spec_source_url": "https://www.dell.com/en-us/shop/dell-laptops/inspiron-15-laptop/spd/inspiron-15-3520%20-laptop/nn3520gmqch",
+    "full_image_url": "./assets/productos/pep-not-007.jpg",
+    "general_description": "La Dell Inspiron 15 3520 ofrece pantalla Full HD de 15,6 pulgadas y procesador Core i5-1235U para estudio, oficina y uso cotidiano. La configuración publicada incluye 8 GB de RAM y SSD NVMe de 512 GB; el tipo de memoria, los puertos y las opciones de ampliación pueden variar por variante."
+  },
+  {
+    "brand": "Dell",
+    "model": "Inspiron 17 Core i7",
+    "featured": false,
+    "sku": "PEP-NOT-008",
+    "price_pyg": 5800000,
+    "description": "Notebook Dell Inspiron de pantalla grande y procesador Core i7; configuración exacta a confirmar.",
+    "category": "notebooks",
+    "image_url": "./assets/productos/pep-not-008-normalizada.png",
+    "image_alt": "Dell Inspiron 17 Core i7 — foto referencial de producto real",
+    "image_source_url": "https://cdn.comparez-malin.fr/img/dell/2022/29313/dell-inspiron-17-7706-5.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "17,3″"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7 · modelo exacto por confirmar"
+      ],
+      [
+        "Memoria",
+        "16 GB RAM"
+      ],
+      [
+        "Almacenamiento",
+        "SSD de 512 GB"
+      ],
+      [
+        "Gráficos",
+        "Dependen de la variante exacta"
+      ],
+      [
+        "Puertos y batería",
+        "Pendientes de identificar el modelo/SKU exacto"
+      ],
+      [
+        "Nota de variante",
+        "No se atribuyen características de otro Inspiron 17"
+      ]
+    ],
+    "spec_source_url": null,
+    "full_image_url": "./assets/productos/pep-not-008.jpg",
+    "general_description": "La Dell Inspiron 17 ofrece una pantalla de 17,3 pulgadas y la configuración informada incluye procesador Core i7, 16 GB de RAM y SSD de 512 GB. Como no se confirmó el número de modelo, la generación del procesador, pantalla, gráficos y conexiones deben verificarse antes de la compra."
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Tab A11",
+    "featured": false,
+    "sku": "PEP-TAB-001",
+    "price_pyg": 950000,
+    "description": "Tablet compacta de 8,7 pulgadas con almacenamiento ampliable y conector para auriculares.",
+    "category": "tablets",
+    "image_url": "./assets/productos/pep-tab-001-normalizada.png",
+    "image_alt": "Samsung Galaxy Tab A11 — foto referencial de producto real",
+    "image_source_url": "https://f.fcdn.app/imgs/f9cc49/www.bristol.com.py/brispy/113c/original/catalogo/BS3084704_BS3084704_1/2000-2000/tablet-samsung-a11-128gb-8gb-wifi-gray-sm-x13-tablet-samsung-a11-128gb-8gb-wifi-gray-sm-x13.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "TFT LCD de 8,7″ · 90 Hz"
+      ],
+      [
+        "Memoria y almacenamiento",
+        "4 GB RAM · 64 GB"
+      ],
+      [
+        "Procesador",
+        "MediaTek MT8781"
+      ],
+      [
+        "Cámaras",
+        "8 MP trasera · 5 MP frontal"
+      ],
+      [
+        "Batería",
+        "5.100 mAh"
+      ],
+      [
+        "Expansión",
+        "microSD hasta 2 TB"
+      ],
+      [
+        "Resolución",
+        "1340 × 800 · 90 Hz"
+      ],
+      [
+        "Cámara frontal",
+        "5 MP"
+      ],
+      [
+        "Audio",
+        "Conector para auriculares de 3,5 mm"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi · Bluetooth 5.3"
+      ],
+      [
+        "Carga",
+        "USB-C"
+      ]
+    ],
+    "spec_source_url": "https://www.samsung.com/uk/tablets/galaxy-tab-a/galaxy-tab-a11-grey-64gb-wi-fi-sm-x130nzaaeub/",
+    "full_image_url": "./assets/productos/pep-tab-001.jpg",
+    "general_description": "La Galaxy Tab A11 es una tablet compacta de 8,7 pulgadas y 90 Hz, adecuada para lectura, clases, navegación y video. Incluye 4 GB de RAM, 64 GB de almacenamiento ampliable por microSD y cámaras de 8 MP y 5 MP."
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Tab S10 FE",
+    "featured": false,
+    "sku": "PEP-TAB-002",
+    "price_pyg": 3050000,
+    "description": "Galaxy Tab con pantalla de 10,9 pulgadas, S Pen incluido y resistencia al agua y polvo IP68.",
+    "category": "tablets",
+    "image_url": "./assets/productos/pep-tab-002-normalizada.png",
+    "image_alt": "Samsung Galaxy Tab S10 FE — foto referencial de producto real",
+    "image_source_url": "https://handy24.de/cdn/shop/files/Samsung-Galaxy-Tab-S10-FE-_10_9_-27_7-cm-_10.9_-2304-x-1440-Pixel_-128-GB_-8-GB_-497-g_-Grau-Handy24-Handy24-113429758.jpg?v=1762268774&width=1214",
+    "specifications": [
+      [
+        "Pantalla",
+        "10,9″ WQXGA+ · 2304 × 1440 · 90 Hz"
+      ],
+      [
+        "Memoria y almacenamiento",
+        "8 GB RAM · 128 GB"
+      ],
+      [
+        "Procesador",
+        "Exynos 1580"
+      ],
+      [
+        "Cámara trasera",
+        "13 MP"
+      ],
+      [
+        "Batería",
+        "8.000 mAh"
+      ],
+      [
+        "Incluye",
+        "S Pen"
+      ],
+      [
+        "Resolución y brillo",
+        "2304 × 1440 · hasta 90 Hz"
+      ],
+      [
+        "Cámaras",
+        "13 MP trasera · 12 MP frontal ultra gran angular"
+      ],
+      [
+        "Batería y carga",
+        "8.000 mAh · carga de hasta 45 W"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 6; versión 5G depende del modelo"
+      ],
+      [
+        "Protección",
+        "IP68 · S Pen incluido"
+      ]
+    ],
+    "spec_source_url": "https://www.samsung.com/us/tablets/galaxy-tab-s/galaxy-tab-s10-fe-blue-128gb-sm-x520nlbaxar/",
+    "full_image_url": "./assets/productos/pep-tab-002.jpg",
+    "general_description": "La Galaxy Tab S10 FE combina pantalla de 10,9 pulgadas y 90 Hz con procesador Exynos 1580, 8 GB de RAM y 128 GB de almacenamiento. Incluye S Pen, batería de 8.000 mAh y protección IP68; conectividad móvil y capacidad de memoria dependen de la variante."
+  },
+  {
+    "brand": "Apple",
+    "model": "iPad 11 (A16)",
+    "featured": false,
+    "sku": "PEP-TAB-003",
+    "price_pyg": 2980000,
+    "description": "iPad de 11 pulgadas con chip A16, pantalla Liquid Retina y cámara frontal en orientación horizontal.",
+    "category": "tablets",
+    "image_url": "./assets/productos/pep-tab-003-normalizada.png",
+    "image_alt": "Apple iPad 11 (A16) — foto referencial de producto real",
+    "image_source_url": "https://newtime.ua/upload/2025-03/planshet-apple-ipad-11-a16-2025-wi-fi-128gb-blue-md4a4.webp",
+    "specifications": [
+      [
+        "Pantalla",
+        "Liquid Retina IPS de 11″ · 2360 × 1640"
+      ],
+      [
+        "Procesador",
+        "Apple A16"
+      ],
+      [
+        "Almacenamiento",
+        "128 GB"
+      ],
+      [
+        "Cámaras",
+        "12 MP trasera · 12 MP frontal Center Stage"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 6 · Bluetooth 5.3 · USB-C"
+      ],
+      [
+        "Autonomía",
+        "Hasta 10 horas de uso por Wi-Fi"
+      ],
+      [
+        "Batería",
+        "28,93 Wh · hasta 10 h de navegación Wi-Fi"
+      ],
+      [
+        "Puerto",
+        "USB-C · velocidad USB 2"
+      ],
+      [
+        "Peso",
+        "477 g · versión Wi-Fi"
+      ],
+      [
+        "Lápiz",
+        "Compatible con Apple Pencil"
+      ]
+    ],
+    "spec_source_url": "https://www.apple.com/ipad-11/specs/",
+    "full_image_url": "./assets/productos/pep-tab-003.webp",
+    "general_description": "El iPad 11 (A16) incluye pantalla Liquid Retina de 11 pulgadas, chip A16 y 128 GB de almacenamiento. Sus cámaras de 12 MP, cámara frontal Center Stage en orientación horizontal, Wi-Fi 6 y compatibilidad con Apple Pencil lo hacen útil para estudiar, crear y consumir contenido."
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Redmi Pad SE",
+    "featured": true,
+    "sku": "PEP-TAB-004",
+    "price_pyg": 1100000,
+    "description": "Redmi Pad SE con pantalla FHD+ de 90 Hz, cuatro parlantes y batería de 8.000 mAh.",
+    "category": "tablets",
+    "image_url": "./assets/productos/pep-tab-004-normalizada.png",
+    "image_alt": "Xiaomi Redmi Pad SE — foto referencial de producto real",
+    "image_source_url": "https://media.zid.store/05eaac69-012b-4bae-a88b-f17cc84542dd/4b89a55b-9754-413d-8e9e-c3e94e53ef9a.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "LCD de 11″ FHD+ · 1920 × 1200 · 90 Hz"
+      ],
+      [
+        "Procesador",
+        "Snapdragon 680"
+      ],
+      [
+        "Memoria y almacenamiento",
+        "6 GB RAM · 128 GB"
+      ],
+      [
+        "Cámaras",
+        "8 MP trasera · 5 MP frontal"
+      ],
+      [
+        "Batería",
+        "8.000 mAh · carga de 10 W"
+      ],
+      [
+        "Audio",
+        "Cuatro parlantes con Dolby Atmos"
+      ],
+      [
+        "Resolución y brillo",
+        "1920 × 1200 · 90 Hz · hasta 400 nits"
+      ],
+      [
+        "Memoria",
+        "LPDDR4X · almacenamiento eMMC 5.1"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi de doble banda · Bluetooth 5.0"
+      ],
+      [
+        "Expansión",
+        "microSD hasta 1 TB"
+      ],
+      [
+        "Dimensiones",
+        "255,53 × 167,08 × 7,36 mm"
+      ]
+    ],
+    "spec_source_url": "https://www.mi.com/global/product/redmi-pad-se/",
+    "full_image_url": "./assets/productos/pep-tab-004.jpg",
+    "general_description": "La Redmi Pad SE ofrece pantalla FHD+ de 11 pulgadas y 90 Hz, procesador Snapdragon 680 y 6 GB de RAM con 128 GB de almacenamiento. Sus cuatro parlantes con Dolby Atmos y batería de 8.000 mAh acompañan el uso de clases, lectura y entretenimiento."
+  },
+  {
+    "brand": "Accesorios",
+    "model": "Cargador USB-C 25W",
+    "featured": false,
+    "sku": "PEP-ACC-001",
+    "price_pyg": 115000,
+    "description": "Cargador USB-C compacto para recargar equipos compatibles con carga rápida.",
+    "category": "accesorios",
+    "image_url": "./assets/productos/pep-acc-001.jpg",
+    "image_alt": "Accesorios Cargador USB-C 25W — foto referencial de producto real",
+    "image_source_url": "https://s3.amazonaws.com/imagenes-sellers-mercado-ripley/2022/06/26220230/EP-TA800NBEGMX_2.jpg",
+    "specifications": [
+      [
+        "Potencia",
+        "25 W"
+      ],
+      [
+        "Conexión",
+        "USB-C"
+      ],
+      [
+        "Compatibilidad",
+        "Samsung y Xiaomi"
+      ]
+    ]
+  },
+  {
+    "brand": "Accesorios",
+    "model": "Power bank 20.000 mAh",
+    "featured": false,
+    "sku": "PEP-ACC-002",
+    "price_pyg": 220000,
+    "description": "Batería portátil de alta capacidad para cargar dispositivos durante el día.",
+    "category": "accesorios",
+    "image_url": "./assets/productos/pep-acc-002.png",
+    "image_alt": "Accesorios Power bank 20.000 mAh — foto referencial de producto real",
+    "image_source_url": "https://uk.cygnett.com/cdn/shop/files/CY4345PBCHE-1_2835bd88-0f97-4a5b-9995-e76679fee60f_2376x.png?v=1737590386",
+    "specifications": [
+      [
+        "Capacidad",
+        "20.000 mAh"
+      ],
+      [
+        "Salidas",
+        "2 USB + 1 USB-C"
+      ],
+      [
+        "Extra",
+        "Linterna integrada"
+      ]
+    ]
+  },
+  {
+    "brand": "Accesorios",
+    "model": "Auriculares TWS Pro",
+    "featured": false,
+    "sku": "PEP-ACC-003",
+    "price_pyg": 150000,
+    "description": "Auriculares inalámbricos TWS con conexión Bluetooth y estuche de carga.",
+    "category": "accesorios",
+    "image_url": "./assets/productos/pep-acc-003.webp",
+    "image_alt": "Accesorios Auriculares TWS Pro — foto referencial de producto real",
+    "image_source_url": "https://image.made-in-china.com/202f0j00naqobgDGhZkL/Custom-Logo-New-Wireless-Earbuds-LED-Display-Audifonos-Bluetooth-5-0-Original-Tws-Lb-8-Stereo-Earphone.webp",
+    "specifications": [
+      [
+        "Conectividad",
+        "Bluetooth 5.3"
+      ],
+      [
+        "Formato",
+        "TWS"
+      ],
+      [
+        "Incluye",
+        "Estuche de carga"
+      ]
+    ]
+  },
+  {
+    "brand": "Accesorios",
+    "model": "Smartwatch Fit 2",
+    "featured": false,
+    "sku": "PEP-ACC-004",
+    "price_pyg": 350000,
+    "description": "Reloj inteligente con pantalla táctil y funciones para actividad y llamadas.",
+    "category": "accesorios",
+    "image_url": "./assets/productos/pep-acc-004.jpg",
+    "image_alt": "Accesorios Smartwatch Fit 2 — foto referencial de producto real",
+    "image_source_url": "https://m.media-amazon.com/images/I/61KUCtwFklL.jpg",
+    "specifications": [
+      [
+        "Pantalla",
+        "1,85″"
+      ],
+      [
+        "Funciones",
+        "Llamadas y pulsómetro"
+      ]
+    ]
+  },
+  {
+    "brand": "Accesorios",
+    "model": "Mouse inalámbrico",
+    "featured": false,
+    "sku": "PEP-ACC-005",
+    "price_pyg": 85000,
+    "description": "Mouse inalámbrico sencillo para trabajar con notebook o computadora.",
+    "category": "accesorios",
+    "image_url": "./assets/productos/pep-acc-005.webp",
+    "image_alt": "Accesorios Mouse inalámbrico — foto referencial de producto real",
+    "image_source_url": "https://www.kubii.com/12542-full_default/rii-wireless-mouse-with-usb-dongle.jpg",
+    "specifications": [
+      [
+        "Conexión",
+        "Inalámbrica 2,4 GHz"
+      ],
+      [
+        "Receptor",
+        "USB"
+      ],
+      [
+        "Controles",
+        "3 botones"
+      ]
+    ]
+  },
+  {
+    "brand": "Accesorios",
+    "model": "Mochila porta notebook",
+    "featured": false,
+    "sku": "PEP-ACC-006",
+    "price_pyg": 185000,
+    "description": "Mochila porta notebook con protección para el uso diario y traslado.",
+    "category": "accesorios",
+    "image_url": "./assets/productos/pep-acc-006.jpg",
+    "image_alt": "Accesorios Mochila porta notebook — foto referencial de producto real",
+    "image_source_url": "https://m.media-amazon.com/images/I/41jzNj4Ly0L.jpg",
+    "specifications": [
+      [
+        "Tamaño compatible",
+        "Hasta 17″"
+      ],
+      [
+        "Protección",
+        "Material impermeable"
+      ]
+    ]
+  },
+  {
+    "brand": "Accesorios",
+    "model": "MicroSD 128 GB",
+    "featured": false,
+    "sku": "PEP-ACC-007",
+    "price_pyg": 125000,
+    "description": "Tarjeta microSD para ampliar el espacio de almacenamiento de equipos compatibles.",
+    "category": "accesorios",
+    "image_url": "./assets/productos/pep-acc-007.jpg",
+    "image_alt": "Accesorios MicroSD 128 GB — foto referencial de producto real",
+    "image_source_url": "https://i.ebayimg.com/images/g/UnMAAOSwz41g2hi0/s-l1200.jpg",
+    "specifications": [
+      [
+        "Capacidad",
+        "128 GB"
+      ],
+      [
+        "Clase",
+        "Clase 10"
+      ],
+      [
+        "Incluye",
+        "Adaptador"
+      ]
+    ]
+  },
+  {
+    "brand": "Accesorios",
+    "model": "Cable USB-C a USB-C",
+    "featured": false,
+    "sku": "PEP-ACC-008",
+    "price_pyg": 40000,
+    "description": "Cable USB-C a USB-C para carga y conexión entre dispositivos compatibles.",
+    "category": "accesorios",
+    "image_url": "./assets/productos/pep-acc-008.webp",
+    "image_alt": "Accesorios Cable USB-C a USB-C — foto referencial de producto real",
+    "image_source_url": "https://www.ktronix.com/medias/7705946478984-001-1400Wx1400H?context=bWFzdGVyfGltYWdlc3w5Nzk2fGltYWdlL3dlYnB8YURVM0wyZzFOQzh4TkRRNE56RXpNVEU1TXpNM05DODNOekExT1RRMk5EYzRPVGcwWHpBd01WOHhOREF3VjNneE5EQXdTQXwwODlhNjRjZmZjMTUzYjAyNTUwNDg1ZTcyZDc3M2NiMTdjMGNkZjRlZGY0NzFjZTEyMGIyZmJkYjcyYzhmMTI5",
+    "specifications": [
+      [
+        "Conectores",
+        "USB-C a USB-C"
+      ],
+      [
+        "Largo",
+        "1 m"
+      ],
+      [
+        "Potencia admitida",
+        "Hasta 60 W"
+      ]
+    ]
+  },
+  {
+    "brand": "Accesorios",
+    "model": "Fundas y vidrios templados",
+    "featured": false,
+    "sku": "PEP-ACC-009",
+    "price_pyg": 65000,
+    "description": "Fundas y protectores de pantalla para varios modelos; consultá cuál está disponible.",
+    "category": "accesorios",
+    "image_url": "./assets/productos/pep-acc-009.jpg",
+    "image_alt": "Accesorios Fundas y vidrios templados — foto referencial de producto real",
+    "image_source_url": "https://cdn.reebelo.com/pim/products/P-NZCLOUD3IN1COMBOSCREENPROTECTORX2CLEARPHONECASEFORIPHONE13PROMAX/CLE-image-0.jpg",
+    "specifications": [
+      [
+        "Tipo",
+        "Fundas y vidrios templados"
+      ],
+      [
+        "Compatibilidad",
+        "Varios modelos"
+      ],
+      [
+        "Disponibilidad",
+        "Consultar modelo"
+      ]
+    ]
+  }
+]
