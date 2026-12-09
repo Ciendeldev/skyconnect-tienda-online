@@ -2144,7 +2144,7 @@ textarea {
   list-style: none;
 }
 
-.redes a {
+.redes__item {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -2181,14 +2181,6 @@ textarea {
 .redes__texto small {
   color: #94A3B8;
   font-size: 0.8rem;
-}
-
-.redes a:hover {
-  border-color: var(--azul-cielo);
-}
-
-.redes a:hover .redes__icono {
-  background-color: var(--azul);
 }
 
 .pie__horario li {
@@ -2962,7 +2954,7 @@ textarea {
     gap: 32px;
   }
 
-  .redes a {
+  .redes__item {
     flex-direction: column;
     gap: 8px;
     padding: 14px 6px;

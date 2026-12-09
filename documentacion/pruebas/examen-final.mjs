@@ -186,13 +186,14 @@ async function probar(navegador, entorno) {
       campos: ['nombre', 'correo', 'mensaje'].filter((n) => c.querySelector(`form [name="${n}"]`)).length,
       direccion: /Galería Jebai Center/.test(t), telefono: /0994 222 542/.test(t),
       correo: /skyconnect\.ventas@gmail\.com/.test(t), horario: /Lunes a viernes/.test(t),
-      redes: [...pie.querySelectorAll('.redes a')].map((a) => new URL(a.href).hostname),
+      redes: [...pie.querySelectorAll('.redes li')].map((li) => li.innerText.replace(/s+/g, ' ').trim()),
+redesConEnlace: pie.querySelectorAll('.redes a').length,
       pieCorreo: /skyconnect\.ventas@gmail\.com/.test(tp), ruc: tp.match(/RUC\s*([\d-]+)/)?.[1], copy: /© 2026/.test(tp)
     };
   });
   ok('A8', 'Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y © 2026',
-    a8.campos === 3 && a8.direccion && a8.telefono && a8.correo && a8.horario && a8.redes.length >= 1 && a8.pieCorreo && a8.ruc && a8.copy,
-    `formulario ${a8.campos}/3 campos; dirección, teléfono, correo y horario: ${[a8.direccion, a8.telefono, a8.correo, a8.horario].every(Boolean) ? 'sí' : 'no'}; redes ${a8.redes.join(', ')}; RUC ${a8.ruc}; © 2026 ${a8.copy ? 'sí' : 'no'}`);
+    a8.campos === 3 && a8.direccion && a8.telefono && a8.correo && a8.horario && a8.redes.length === 3 && a8.redesConEnlace === 0 && a8.pieCorreo && a8.ruc && a8.copy,
+    `formulario ${a8.campos}/3 campos; dirección, teléfono, correo y horario: ${[a8.direccion, a8.telefono, a8.correo, a8.horario].every(Boolean) ? 'sí' : 'no'}; redes ${a8.redes.join(', ')} (sin enlace, perfiles ilustrativos); RUC ${a8.ruc}; © 2026 ${a8.copy ? 'sí' : 'no'}`);
 
   /* ===== B. Requerimientos técnicos ===== */
 
