@@ -1,0 +1,438 @@
+{
+  "fecha": "2026-12-09T16:22:05.032Z",
+  "navegador": "158.0.8127.108",
+  "entornos": {
+    "local": {
+      "url": "file:///C:/Users/mktel/Downloads/SkyConnect-github-sync/Medina_Gimenez_Cielo_Monserrat_ExamenFinal/index.html",
+      "resultados": [
+        {
+          "id": "C-01",
+          "grupo": "Corrupción",
+          "nombre": "productos.json con sintaxis inválida",
+          "ok": true,
+          "evidencia": "se usa la copia embebida: 34 productos y 7 destacados; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-02",
+          "grupo": "Corrupción",
+          "nombre": "productos.json vacío o inexistente (404)",
+          "ok": true,
+          "evidencia": "34 productos desde la copia embebida; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-03",
+          "grupo": "Corrupción",
+          "nombre": "productos.json y copia embebida dañados a la vez",
+          "ok": true,
+          "evidencia": "aviso en destacados y catálogo: \"No se pudo cargar el catálogo. Consultanos por WhatsApp al 0994 222 542.\"; el menú y la validación siguen funcionando; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-04",
+          "grupo": "Corrupción",
+          "nombre": "Catálogo con productos dañados o manipulados",
+          "ok": true,
+          "evidencia": "34 productos + 4 entradas basura → se muestran 30 válidos (descarta sin modelo, precio \"abc\", categoría inexistente, SKU repetido y basura); imagen \"javascript:\" reemplazada por img/favicon.svg; marca con HTML mostrada como texto; especificaciones inválidas → 0 filas; XSS ejecutado: no"
+        },
+        {
+          "id": "C-05",
+          "grupo": "Corrupción",
+          "nombre": "JSON válido pero con estructura equivocada",
+          "ok": true,
+          "evidencia": "muestra \"No se pudo cargar el catálogo. Consultanos por WhatsApp al 0994 222 542.\"; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-06",
+          "grupo": "Corrupción",
+          "nombre": "Hoja de estilos ausente",
+          "ok": true,
+          "evidencia": "7/7 secciones con su texto legible y 9 tarjetas, sin estilos; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-07",
+          "grupo": "Corrupción",
+          "nombre": "Todas las fotos de productos ausentes",
+          "ok": true,
+          "evidencia": "9/9 tarjetas muestran \"Foto no disponible\" y conservan nombre y precio; desborde 0 px (375) y 0 px (1440)"
+        },
+        {
+          "id": "C-08",
+          "grupo": "Corrupción",
+          "nombre": "JavaScript desactivado en el navegador",
+          "ok": true,
+          "evidencia": "30/30 bloques visibles; aviso <noscript> para el catálogo; las 7 anclas del menú funcionan sin JavaScript"
+        },
+        {
+          "id": "C-09",
+          "grupo": "Corrupción",
+          "nombre": "Tipografías ausentes",
+          "ok": true,
+          "evidencia": "usa las fuentes alternativas de \"Poppins, \"Segoe UI\", system-ui, sans-serif\"; desborde a 360 px: 0; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-10",
+          "grupo": "Corrupción",
+          "nombre": "Carpeta movida a una ruta con espacios y acentos, URL con parámetros",
+          "ok": true,
+          "evidencia": "file:///C:/Users/mktel/AppData/Local/Temp/SkyConnect pruebas ñandutí/c10 ruta rara/Medina_Gimenez_Cielo_Monser → 34 productos; XSS: no; 0 errores"
+        },
+        {
+          "id": "S-01",
+          "grupo": "Seguridad",
+          "nombre": "Inyección de código (XSS) en el buscador",
+          "ok": true,
+          "evidencia": "5 ataques: 0 ejecutados, 0 elementos inyectados; cada uno se trata como texto y muestra \"sin resultados\""
+        },
+        {
+          "id": "S-02",
+          "grupo": "Seguridad",
+          "nombre": "Inyección de código (XSS) en el formulario",
+          "ok": true,
+          "evidencia": "nombre y mensaje con HTML/JS: se envían como texto plano y el aviso los muestra literalmente (\"✅ ¡Gracias, <img src=x onerror=\"window.__xss=1\">…\"); 0 ejecutados"
+        },
+        {
+          "id": "S-03",
+          "grupo": "Seguridad",
+          "nombre": "Inyección de código por la URL (hash)",
+          "ok": true,
+          "evidencia": "hash malicioso en la dirección: 0 ejecutados, 0 errores"
+        },
+        {
+          "id": "S-04",
+          "grupo": "Seguridad",
+          "nombre": "Manipulación del enlace de WhatsApp de respaldo",
+          "ok": true,
+          "evidencia": "destino wa.me/595994222542; un solo parámetro \"text\" con los datos codificados; el número de la tienda no se puede cambiar"
+        },
+        {
+          "id": "S-05",
+          "grupo": "Seguridad",
+          "nombre": "Secretos expuestos y código de terceros",
+          "ok": true,
+          "evidencia": "0 contraseñas o tokens en el código; único script: js/script.js; 0 scripts de terceros o CDN. La clave de Web3Forms es pública por diseño (solo permite enviar al correo de la tienda)"
+        },
+        {
+          "id": "S-06",
+          "grupo": "Seguridad",
+          "nombre": "Enlaces externos, contenido mixto y datos guardados",
+          "ok": true,
+          "evidencia": "30 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador"
+        },
+        {
+          "id": "S-07",
+          "grupo": "Seguridad",
+          "nombre": "Cabeceras de seguridad HTTP",
+          "ok": null,
+          "evidencia": "no aplica: un archivo abierto con doble clic no pasa por un servidor; se verifican en Vercel"
+        },
+        {
+          "id": "S-08",
+          "grupo": "Seguridad",
+          "nombre": "Clickjacking: incrustar el sitio en otra página",
+          "ok": null,
+          "evidencia": "no aplica en file://; se verifica en Vercel"
+        },
+        {
+          "id": "S-09",
+          "grupo": "Seguridad",
+          "nombre": "HTTPS obligatorio y archivos ocultos o del sistema",
+          "ok": null,
+          "evidencia": "no aplica en file://; se verifica en Vercel"
+        },
+        {
+          "id": "S-10",
+          "grupo": "Seguridad",
+          "nombre": "La política de seguridad (CSP) no rompe la página",
+          "ok": null,
+          "evidencia": "no aplica en file://; se verifica en Vercel"
+        },
+        {
+          "id": "F-01",
+          "grupo": "Fuerza bruta",
+          "nombre": "Envío masivo del formulario (70 clics de envío)",
+          "ok": true,
+          "evidencia": "50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: \"Ya recibimos una consulta tuya hace instantes. Esperá 17 segundos para enviar otra.\""
+        },
+        {
+          "id": "F-02",
+          "grupo": "Fuerza bruta",
+          "nombre": "Robot que completa todos los campos (campo trampa)",
+          "ok": true,
+          "evidencia": "con el campo trampa marcado: 0 envíos; el robot recibe un \"gracias\" falso"
+        },
+        {
+          "id": "F-03",
+          "grupo": "Fuerza bruta",
+          "nombre": "Ataque de diccionario al validador de correo",
+          "ok": true,
+          "evidencia": "20 correos inválidos → 20 rechazados; 5 válidos → 5 aceptados"
+        },
+        {
+          "id": "F-04",
+          "grupo": "Fuerza bruta",
+          "nombre": "Texto masivo (100.000 caracteres por campo)",
+          "ok": true,
+          "evidencia": "nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 102 ms"
+        },
+        {
+          "id": "F-05",
+          "grupo": "Fuerza bruta",
+          "nombre": "300 clics y cambios al azar en filtros, orden, buscador y carruseles",
+          "ok": true,
+          "evidencia": "90185 ms; 0 errores; tras \"Limpiar filtros\": \"Mostrando 9 de 34 productos\""
+        },
+        {
+          "id": "F-06",
+          "grupo": "Fuerza bruta",
+          "nombre": "Abrir y cerrar la ficha 40 veces (con productos relacionados)",
+          "ok": true,
+          "evidencia": "al final: ficha cerrada, 0 diálogos abiertos, 0 errores"
+        },
+        {
+          "id": "F-07",
+          "grupo": "Fuerza bruta",
+          "nombre": "60 cambios bruscos de tamaño de ventana con el menú abierto",
+          "ok": true,
+          "evidencia": "al volver a 1440 px el menú de escritorio se ve completo (8 enlaces) y la página no queda bloqueada; desborde 0 px (375) y 0 px (1440)"
+        },
+        {
+          "id": "F-08",
+          "grupo": "Fuerza bruta",
+          "nombre": "15 recargas seguidas",
+          "ok": true,
+          "evidencia": "las 15 recargas muestran los 7 destacados; 0 errores acumulados"
+        },
+        {
+          "id": "F-09",
+          "grupo": "Fuerza bruta",
+          "nombre": "260 pulsaciones de Tab (uso solo con teclado)",
+          "ok": true,
+          "evidencia": "51 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible"
+        }
+      ]
+    },
+    "vercel": {
+      "url": "https://skyconnect-tienda-online-snowy.vercel.app/",
+      "resultados": [
+        {
+          "id": "C-01",
+          "grupo": "Corrupción",
+          "nombre": "productos.json con sintaxis inválida",
+          "ok": true,
+          "evidencia": "se usa la copia embebida: 34 productos y 7 destacados; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-02",
+          "grupo": "Corrupción",
+          "nombre": "productos.json vacío o inexistente (404)",
+          "ok": true,
+          "evidencia": "34 productos desde la copia embebida; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-03",
+          "grupo": "Corrupción",
+          "nombre": "productos.json y copia embebida dañados a la vez",
+          "ok": true,
+          "evidencia": "aviso en destacados y catálogo: \"No se pudo cargar el catálogo. Consultanos por WhatsApp al 0994 222 542.\"; el menú y la validación siguen funcionando; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-04",
+          "grupo": "Corrupción",
+          "nombre": "Catálogo con productos dañados o manipulados",
+          "ok": true,
+          "evidencia": "34 productos + 4 entradas basura → se muestran 30 válidos (descarta sin modelo, precio \"abc\", categoría inexistente, SKU repetido y basura); imagen \"javascript:\" reemplazada por img/favicon.svg; marca con HTML mostrada como texto; especificaciones inválidas → 0 filas; XSS ejecutado: no"
+        },
+        {
+          "id": "C-05",
+          "grupo": "Corrupción",
+          "nombre": "JSON válido pero con estructura equivocada",
+          "ok": true,
+          "evidencia": "muestra \"No se pudo cargar el catálogo. Consultanos por WhatsApp al 0994 222 542.\"; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-06",
+          "grupo": "Corrupción",
+          "nombre": "Hoja de estilos ausente",
+          "ok": true,
+          "evidencia": "7/7 secciones con su texto legible y 9 tarjetas, sin estilos; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-07",
+          "grupo": "Corrupción",
+          "nombre": "Todas las fotos de productos ausentes",
+          "ok": true,
+          "evidencia": "9/9 tarjetas muestran \"Foto no disponible\" y conservan nombre y precio; desborde 0 px (375) y 0 px (1440)"
+        },
+        {
+          "id": "C-08",
+          "grupo": "Corrupción",
+          "nombre": "JavaScript desactivado en el navegador",
+          "ok": true,
+          "evidencia": "30/30 bloques visibles; aviso <noscript> para el catálogo; las 7 anclas del menú funcionan sin JavaScript"
+        },
+        {
+          "id": "C-09",
+          "grupo": "Corrupción",
+          "nombre": "Tipografías ausentes",
+          "ok": true,
+          "evidencia": "usa las fuentes alternativas de \"Poppins, \"Segoe UI\", system-ui, sans-serif\"; desborde a 360 px: 0; 0 errores de JavaScript"
+        },
+        {
+          "id": "C-10",
+          "grupo": "Corrupción",
+          "nombre": "URL con parámetros extraños y hash",
+          "ok": true,
+          "evidencia": "https://skyconnect-tienda-online-snowy.vercel.app/?utm=<script>window.__xss=1</script>&x=%00%ff#faq → 34 productos; XSS: no; 0 errores"
+        },
+        {
+          "id": "S-01",
+          "grupo": "Seguridad",
+          "nombre": "Inyección de código (XSS) en el buscador",
+          "ok": true,
+          "evidencia": "5 ataques: 0 ejecutados, 0 elementos inyectados; cada uno se trata como texto y muestra \"sin resultados\""
+        },
+        {
+          "id": "S-02",
+          "grupo": "Seguridad",
+          "nombre": "Inyección de código (XSS) en el formulario",
+          "ok": true,
+          "evidencia": "nombre y mensaje con HTML/JS: se envían como texto plano y el aviso los muestra literalmente (\"✅ ¡Gracias, <img src=x onerror=\"window.__xss=1\">…\"); 0 ejecutados"
+        },
+        {
+          "id": "S-03",
+          "grupo": "Seguridad",
+          "nombre": "Inyección de código por la URL (hash)",
+          "ok": true,
+          "evidencia": "hash malicioso en la dirección: 0 ejecutados, 0 errores"
+        },
+        {
+          "id": "S-04",
+          "grupo": "Seguridad",
+          "nombre": "Manipulación del enlace de WhatsApp de respaldo",
+          "ok": true,
+          "evidencia": "destino wa.me/595994222542; un solo parámetro \"text\" con los datos codificados; el número de la tienda no se puede cambiar"
+        },
+        {
+          "id": "S-05",
+          "grupo": "Seguridad",
+          "nombre": "Secretos expuestos y código de terceros",
+          "ok": true,
+          "evidencia": "0 contraseñas o tokens en el código; único script: js/script.js; 0 scripts de terceros o CDN. La clave de Web3Forms es pública por diseño (solo permite enviar al correo de la tienda)"
+        },
+        {
+          "id": "S-06",
+          "grupo": "Seguridad",
+          "nombre": "Enlaces externos, contenido mixto y datos guardados",
+          "ok": true,
+          "evidencia": "30 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador"
+        },
+        {
+          "id": "S-07",
+          "grupo": "Seguridad",
+          "nombre": "Cabeceras de seguridad HTTP",
+          "ok": true,
+          "evidencia": "6/6 cabeceras: CSP (default-src 'self'; script-src 'self'; style-src 'self'; img…), X-Frame-Options DENY, nosniff, HSTS, Referrer-Policy y Permissions-Policy"
+        },
+        {
+          "id": "S-08",
+          "grupo": "Seguridad",
+          "nombre": "Clickjacking: incrustar el sitio en otra página",
+          "ok": true,
+          "evidencia": "el navegador se niega a mostrar el sitio dentro de un iframe ajeno (X-Frame-Options DENY y frame-ancestors 'none')"
+        },
+        {
+          "id": "S-09",
+          "grupo": "Seguridad",
+          "nombre": "HTTPS obligatorio y archivos ocultos o del sistema",
+          "ok": true,
+          "evidencia": "HTTP → 308 a HTTPS; .git/HEAD 404, .git/config 404, .env 404, vercel.json 404, img/ 404, css/ 404, ..%2f..%2fetc%2fpasswd 400, index.html.bak 404; sin listado de carpetas"
+        },
+        {
+          "id": "S-10",
+          "grupo": "Seguridad",
+          "nombre": "La política de seguridad (CSP) no rompe la página",
+          "ok": true,
+          "evidencia": "0 bloqueos de CSP en la consola; la página, el mapa y el formulario funcionan con la política activa"
+        },
+        {
+          "id": "F-01",
+          "grupo": "Fuerza bruta",
+          "nombre": "Envío masivo del formulario (70 clics de envío)",
+          "ok": true,
+          "evidencia": "50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: \"Ya recibimos una consulta tuya hace instantes. Esperá 19 segundos para enviar otra.\""
+        },
+        {
+          "id": "F-02",
+          "grupo": "Fuerza bruta",
+          "nombre": "Robot que completa todos los campos (campo trampa)",
+          "ok": true,
+          "evidencia": "con el campo trampa marcado: 0 envíos; el robot recibe un \"gracias\" falso"
+        },
+        {
+          "id": "F-03",
+          "grupo": "Fuerza bruta",
+          "nombre": "Ataque de diccionario al validador de correo",
+          "ok": true,
+          "evidencia": "20 correos inválidos → 20 rechazados; 5 válidos → 5 aceptados"
+        },
+        {
+          "id": "F-04",
+          "grupo": "Fuerza bruta",
+          "nombre": "Texto masivo (100.000 caracteres por campo)",
+          "ok": true,
+          "evidencia": "nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 87 ms"
+        },
+        {
+          "id": "F-05",
+          "grupo": "Fuerza bruta",
+          "nombre": "300 clics y cambios al azar en filtros, orden, buscador y carruseles",
+          "ok": true,
+          "evidencia": "61443 ms; 0 errores; tras \"Limpiar filtros\": \"Mostrando 9 de 34 productos\""
+        },
+        {
+          "id": "F-06",
+          "grupo": "Fuerza bruta",
+          "nombre": "Abrir y cerrar la ficha 40 veces (con productos relacionados)",
+          "ok": true,
+          "evidencia": "al final: ficha cerrada, 0 diálogos abiertos, 0 errores"
+        },
+        {
+          "id": "F-07",
+          "grupo": "Fuerza bruta",
+          "nombre": "60 cambios bruscos de tamaño de ventana con el menú abierto",
+          "ok": true,
+          "evidencia": "al volver a 1440 px el menú de escritorio se ve completo (8 enlaces) y la página no queda bloqueada; desborde 0 px (375) y 0 px (1440)"
+        },
+        {
+          "id": "F-08",
+          "grupo": "Fuerza bruta",
+          "nombre": "15 recargas seguidas",
+          "ok": true,
+          "evidencia": "las 15 recargas muestran los 7 destacados; 0 errores acumulados"
+        },
+        {
+          "id": "F-09",
+          "grupo": "Fuerza bruta",
+          "nombre": "260 pulsaciones de Tab (uso solo con teclado)",
+          "ok": true,
+          "evidencia": "50 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible"
+        }
+      ]
+    }
+  },
+  "edge": [
+    {
+      "id": "N-01",
+      "grupo": "Navegadores",
+      "nombre": "Microsoft Edge 158.0.4370.61 · local",
+      "ok": true,
+      "evidencia": "34 productos, 7 destacados, validación con 3 errores marcados, 0 errores de JavaScript"
+    },
+    {
+      "id": "N-02",
+      "grupo": "Navegadores",
+      "nombre": "Microsoft Edge 158.0.4370.61 · vercel",
+      "ok": true,
+      "evidencia": "34 productos, 7 destacados, validación con 3 errores marcados, 0 errores de JavaScript"
+    }
+  ]
+}

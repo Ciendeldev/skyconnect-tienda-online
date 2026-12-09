@@ -32,7 +32,7 @@ El producto es informativo. No incluye carrito, checkout, pago en línea, cuenta
 | 1.7 | 08/12/2026 | Cielo Monserrat Medina Giménez | Publicación de la landing en Vercel y registro de la URL de producción |
 | 1.8 | 08/12/2026 | Cielo Monserrat Medina Giménez | Ampliación de Redmi y POCO; requisitos de seguridad y protocolo de verificación funcional, visual, de privacidad y de enlaces |
 | 1.9 | 08/12/2026 | Cielo Monserrat Medina Giménez | Registro de ejecución de los 12 casos de aceptación en producción y corrección del favicon ausente |
-| 2.0 | 09/12/2026 | Cielo Monserrat Medina Giménez | Versión final alineada con el examen final: testimonios, formulario, correo, redes, RUC, paleta y estructura de entrega; tecnologías, estructura, funcionamiento y modelo de datos; pruebas T-13 y T-14 |
+| 2.0 | 09/12/2026 | Cielo Monserrat Medina Giménez | Versión final alineada con el examen final: testimonios, formulario, correo, redes, RUC, paleta y estructura de entrega; tecnologías, estructura, funcionamiento y modelo de datos; pruebas T-13 y T-14, de estrés y de seguridad |
 
 ## 1. Introducción
 
@@ -111,7 +111,7 @@ No se requieren cuentas ni autenticación.
 - Mostrar promociones, razones para elegir el negocio, garantía, pagos, envíos, cambios/devoluciones y FAQ.
 - Mostrar tres testimonios de clientes con nombre y ciudad.
 - Mostrar WhatsApp, teléfono fijo, correo, horario, ubicación y mapa aproximado, y un formulario de contacto (nombre, correo y mensaje) con validación y mensajes de error o de éxito.
-- Mostrar en el pie redes sociales, correo, RUC y © 2026.
+- Mostrar en el pie redes sociales, correo, RUC y 2026.
 
 ### 2.4 Entorno operativo
 
@@ -146,7 +146,7 @@ Recursos y servicios complementarios:
 | Recurso | Uso |
 |---|---|
 | Tipografías Poppins (títulos) e Inter (texto) | Incluidas en css/fuentes/ en formatos TTF y WOFF2 con licencia SIL Open Font License, para que la página se vea igual sin internet. |
-| Imágenes locales | 61 archivos en img/ (JPG, PNG, WEBP y SVG) con atributo alt descriptivo. |
+| Imágenes locales | 63 archivos en img/ (JPG, PNG, WEBP y SVG) con atributo alt descriptivo. |
 | WhatsApp (enlaces wa.me) | Abre una conversación con el número de la tienda y un mensaje precargado; no requiere integración ni cuentas. |
 | Web3Forms | Servicio gratuito que recibe el formulario de contacto mediante una petición POST en JSON y lo reenvía a skyconnect.ventas@gmail.com. |
 | Google Maps | Enlace de búsqueda que muestra la ubicación aproximada del local. |
@@ -159,23 +159,23 @@ Recursos y servicios complementarios:
 | Ruta | Contenido |
 |---|---|
 | Medina_Gimenez_Cielo_Monserrat_ExamenFinal/ | Carpeta de entrega con el nombre exigido (Apellido_Nombre_ExamenFinal). |
-| index.html | Única página del sitio (778 líneas): navegación, siete secciones, ficha de producto y copia de respaldo del catálogo. |
+| index.html | Única página del sitio (784 líneas): navegación, siete secciones, ficha de producto y copia de respaldo del catálogo. |
 | css/styles.css | Hoja de estilos única (unas 3.000 líneas), organizada por secciones: variables, base, componentes, secciones y diseño adaptable. |
 | css/fuentes/ | Archivos de Poppins e Inter y la licencia de Poppins. |
-| js/script.js | Script único (714 líneas), organizado en bloques numerados y comentados: utilidades, menú, catálogo, ficha y vitrina, formulario y animaciones. |
+| js/script.js | Script único (798 líneas), organizado en bloques numerados y comentados: utilidades, menú, catálogo con validación de datos, ficha y vitrina, formulario y animaciones. |
 | img/ | Fotografías de productos, logotipo, favicon e icono para dispositivos Apple. |
 | datos/productos.json | Catálogo de 34 productos leído con fetch. |
 
 ### 2.8 Funcionamiento de la página
 
 1. El navegador abre index.html y carga css/styles.css, las tipografías locales y js/script.js. No se necesita servidor ni instalación.
-2. El script intenta leer datos/productos.json con fetch. Si la página se abrió con doble clic, Chrome y Edge bloquean la lectura de archivos locales por seguridad; en ese caso el script usa la copia idéntica del catálogo incluida en index.html dentro de una etiqueta script de tipo application/json. Publicada por HTTPS, la lectura con fetch funciona directamente.
+2. El script intenta leer datos/productos.json con fetch. Si la página se abrió con doble clic, Chrome y Edge bloquean la lectura de archivos locales por seguridad; en ese caso el script usa la copia idéntica del catálogo incluida en index.html dentro de una etiqueta script de tipo application/json. Publicada por HTTPS, la lectura con fetch funciona directamente. Antes de usar los datos, el script los valida: descarta productos incompletos o inválidos, evita SKU repetidos y acepta solo imágenes locales de img/. Si ninguna fuente es válida, muestra un aviso con el WhatsApp de la tienda.
 3. Con los datos cargados, el script genera las tarjetas de los 7 productos destacados y del catálogo. Cada tarjeta muestra imagen, nombre, detalle breve y precio en guaraníes con separador de miles.
 4. Los filtros por categoría, la búsqueda por texto o SKU, el orden y el rango de precio se aplican sobre la lista en memoria, sin recargar la página.
 5. Al elegir «Ver detalles» se abre una ficha (elemento dialog) con la foto ampliable, la descripción general, la tabla de especificaciones y productos relacionados. Se cierra con el botón, haciendo clic fuera o con la tecla Escape.
 6. Los botones de WhatsApp arman el enlace wa.me con el número de la tienda y el nombre y SKU del producto.
-7. El formulario de contacto valida cada campo al salir de él y al enviar: nombre de al menos 2 letras, correo con formato válido y mensaje de al menos 10 caracteres. Si hay errores, los marca en rojo con un mensaje junto al campo. Si todo es válido, envía los datos a Web3Forms con fetch, muestra «Enviando…» mientras espera y luego un mensaje de éxito o de error.
-8. En pantallas de hasta 768 px el menú se reemplaza por un botón hamburguesa y las tarjetas y secciones se reorganizan en una o dos columnas. Si el sistema pide menos movimiento (prefers-reduced-motion), se desactivan las animaciones.
+7. El formulario de contacto valida cada campo al salir de él y al enviar: nombre de al menos 2 letras, correo con formato válido y mensaje de al menos 10 caracteres. Si hay errores, los marca en rojo con un mensaje junto al campo. Si todo es válido, envía los datos a Web3Forms con fetch, muestra «Enviando…» mientras espera y luego un mensaje de éxito o de error. Un campo trampa oculto descarta los envíos de robots y, tras una consulta enviada, hay que esperar 20 segundos para mandar otra.
+8. Las secciones aparecen con una animación suave al desplazarse; si JavaScript está desactivado, todo el contenido queda visible igualmente. En pantallas de hasta 768 px el menú se reemplaza por un botón hamburguesa y las tarjetas y secciones se reorganizan en una o dos columnas. Si el sistema pide menos movimiento (prefers-reduced-motion), se desactivan las animaciones.
 
 ### 2.9 Modelo de datos del catálogo
 
@@ -238,14 +238,14 @@ WhatsApp: 0994 222 542; mensaje de producto: «¡Hola SkyConnect! Me interesa el
 | RF-14 | Mostrar tres testimonios con nombre y ciudad de cada persona: Marcos R. (Hernandarias), Camila D. (Minga Guazú) y Luis A. (Encarnación). |
 | RF-15 | Mostrar FAQ de envíos, IVA/factura, medios de pago, monedas aceptadas, garantía y reserva. |
 | RF-16 | Mostrar ubicación en Galería Jebai Center, microcentro de Ciudad del Este, teléfono y WhatsApp 0994 222 542, correo skyconnect.ventas@gmail.com, horario y enlace de mapa aproximado, junto a un formulario con nombre, correo electrónico y mensaje. |
-| RF-17 | Mostrar en el pie redes sociales, secciones, contacto (dirección, WhatsApp, teléfono fijo y correo), horario, RUC 80123456-7 y el aviso © 2026 SkyConnect S.R.L. |
+| RF-17 | Mostrar en el pie redes sociales, secciones, contacto (dirección, WhatsApp, teléfono fijo y correo), horario, RUC 80123456-7 y el aviso 2026 SkyConnect S.R.L. |
 | RF-18 | Incluir SEO title, meta description y Open Graph title de SkyConnect. |
 | RF-19 | No implementar carrito, checkout, pagos, autenticación, inventario en vivo ni reserva automática. |
 | RF-20 | Mantener textos y catálogo legibles si falla un servicio externo. |
 | RF-21 | Mostrar fotos referenciales guardadas localmente en 34 fuentes y 25 versiones normalizadas incluidas en la entrega, con texto alternativo; conservar el producto visible si un archivo no carga. |
 | RF-22 | Usar el logotipo personalizado de SkyConnect, también como favicon, y la paleta del enunciado. |
 | RF-23 | Validar el formulario en el navegador: campos obligatorios, formato de correo, al menos 2 letras en el nombre y 10 caracteres en el mensaje; mostrar el error junto a cada campo y un mensaje general de error o de éxito. |
-| RF-24 | Enviar la consulta válida a skyconnect.ventas@gmail.com mediante Web3Forms sin abrir aplicaciones externas; si no hay conexión, conservar lo escrito y ofrecer WhatsApp. |
+| RF-24 | Enviar la consulta válida a skyconnect.ventas@gmail.com mediante Web3Forms sin abrir aplicaciones externas; desactivar el botón mientras envía, exigir 20 segundos entre envíos y descartar los envíos de robots mediante un campo trampa; si no hay conexión, conservar lo escrito y ofrecer WhatsApp. |
 | RF-25 | Leer datos/productos.json con fetch para mostrar destacados y catálogo; usar la copia embebida si la lectura falla. |
 | RF-26 | Ofrecer un menú hamburguesa en pantallas angostas que abra y cierre con toque o con la tecla Escape. |
 | RF-27 | Mostrar un botón flotante de WhatsApp y un botón para volver al inicio de la página. |
@@ -267,10 +267,11 @@ Las metas de esta sección son propuestas para el ejercicio, no datos de la empr
 | RNF-09 | Seguridad de enlaces | Los enlaces abiertos en otra pestaña deben usar `rel="noopener noreferrer"`; el dominio y mensaje de WhatsApp deben estar codificados y no enviar mensajes automáticamente. |
 | RNF-11 | Transporte seguro | La publicación debe cargar por HTTPS válido y no introducir recursos activos por HTTP. |
 | RNF-12 | Privacidad y datos | No guardar búsquedas, crear cookies, almacenamiento persistente ni analítica; WhatsApp, mapa y envío del formulario ocurren sólo tras una acción del visitante. |
-| RNF-13 | Superficie de ataque | Mantener la aplicación como sitio estático sin credenciales privadas, backend propio, pagos ni almacenamiento sensible. La clave de Web3Forms es pública por diseño y sólo permite enviar al correo configurado. No interpretar la búsqueda ni el formulario como HTML. |
+| RNF-13 | Superficie de ataque | Mantener la aplicación como sitio estático sin credenciales privadas, backend propio, pagos ni almacenamiento sensible. La clave de Web3Forms es pública por diseño y solo permite enviar al correo configurado. No interpretar la búsqueda, el formulario ni los datos del catálogo como HTML. En la publicación, enviar las cabeceras Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Strict-Transport-Security, Referrer-Policy y Permissions-Policy. |
 | RNF-10 | SEO | Incluir metadatos, encabezados semánticos y contenido en español. |
 | RNF-14 | Portabilidad | Abrir correctamente con doble clic en index.html, sin servidor web ni instalación; CSS, JavaScript, tipografías e imágenes son locales. |
-| RNF-15 | Calidad de código | HTML5 semántico (header, nav, main, section, article, footer); estilos sólo en css/styles.css, sin CSS en línea; JavaScript sólo en js/script.js; código indentado y nombres claros en español. |
+| RNF-15 | Calidad de código | HTML5 semántico (header, nav, main, section, article, footer) y válido en el validador del W3C; estilos sólo en css/styles.css, sin CSS en línea; JavaScript sólo en js/script.js; código indentado y nombres claros en español. |
+| RNF-16 | Robustez | Seguir funcionando ante datos dañados o manipulados, archivos faltantes (JSON, CSS, fuentes o imágenes), JavaScript desactivado y uso intensivo (clics, recargas o texto masivo), sin errores de JavaScript ni contenido ilegible. |
 
 ## 6. Casos de uso
 
@@ -306,26 +307,90 @@ Las pruebas son observables y apropiadas para una landing estática. Se ejecutan
 
 ### 6.2 Resultados de ejecución
 
-Ejecución: 9 de diciembre de 2026, con Google Chrome 158.0.8127.108 y Playwright, sobre la carpeta de entrega `Medina_Gimenez_Cielo_Monserrat_ExamenFinal` abierta con doble clic (`file://`) y, para T-12, sobre la versión publicada `https://skyconnect-tienda-online-snowy.vercel.app/`. Se revisaron anchos de 320, 360, 390, 768, 1024 y 1440 px. Resultado global: **14 de 14 casos aprobados**. Los resultados de la versión 1.9 siguen registrados en `documentacion/Registro-de-pruebas-de-aceptacion-08-12-2026.md`.
+Ejecución: 9 de diciembre de 2026, con Google Chrome 158.0.8127.108 y Playwright, en dos entornos: la carpeta de entrega Medina_Gimenez_Cielo_Monserrat_ExamenFinal abierta con doble clic (file://, sin servidor) y la versión publicada https://skyconnect-tienda-online-snowy.vercel.app/. Además de los casos T-01 a T-14 se verificó cada requerimiento del enunciado del examen final (pruebas A1 a A8, B1 a B6 y C). Resultado global: **local 31 de 31 y Vercel 31 de 31 aprobadas**. El detalle completo, con la evidencia de ambos entornos, está en Registro-de-pruebas-examen-final-09-12-2026.md; el script reproducible, en pruebas/examen-final.mjs.
 
-| Caso | Resultado | Evidencia observada |
-|---|---|---|
-| T-01 | Aprobada | Los 7 enlaces del menú llevan a secciones existentes; el menú móvil abre con toque y cierra con Escape. |
-| T-02 | Aprobada | 34 artículos: 13 celulares, 8 notebooks, 4 tablets y 9 accesorios; 7 destacados. |
-| T-03 | Aprobada | SKU PEP-CEL-007: 1 resultado; “samsung”: 5; “samsung” + Tablets: 2; una cadena inexistente muestra el mensaje sin resultados. |
-| T-04 | Aprobada | REDMAGIC 11 Pro (11 especificaciones), Redmi Note 15 Pro 5G (9), POCO X8 Pro 5G (9) y Acer Nitro V 15 (8); “Descripción general” precede a “Especificaciones técnicas”; fotos cargadas. |
-| T-05 | Aprobada | Enlaces `wa.me` con el teléfono 595994222542, nombre y SKU del producto y `rel="noopener noreferrer"`; no se envió mensaje. |
-| T-06 | Aprobada | Con la foto de PEP-CEL-001 bloqueada, la tarjeta sigue visible con su nombre y precio. |
-| T-07 | Aprobada | datos/productos.json y la copia embebida son idénticos: 34 registros, 34 SKU únicos y 0 rutas de imagen faltantes. |
-| T-08 | Aprobada | 0 px de desbordamiento entre 320 y 1440 px; la ficha mide 322 px de ancho en 360 px. |
-| T-09 | Aprobada | 0 imágenes sin texto alternativo (también en miniaturas de la ficha), 0 botones sin nombre, un solo h1; la ficha abre con Enter y cierra con Escape. |
-| T-10 | Aprobada | 0 enlaces externos sin `noopener`, 0 recursos por HTTP, 0 cookies y 0 datos en almacenamiento local; un formulario, el de contacto. |
-| T-11 | Aprobada | Sin conexión externa se muestran el catálogo, los 7 destacados y las tipografías locales; el formulario informa que no pudo enviar y conserva lo escrito. |
-| T-12 | Aprobada | Vercel responde HTTP 200 por HTTPS (TLS 1.3, certificado `*.vercel.app`); `fetch` lee datos/productos.json; 0 errores de consola, 0 recursos fallidos y 0 desbordamiento en 360, 768, 1024 y 1440 px. |
-| T-13 | Aprobada | Vacío: 3 campos marcados; correo inválido: “El correo no es válido. Ejemplo: nombre@correo.com”. Envío real del 09/12/2026, 12:11, recibido en skyconnect.ventas@gmail.com con asunto “Nueva consulta web de Cielo” (prueba manual de la estudiante). |
-| T-14 | Aprobada | Existen index.html, css/styles.css, js/script.js, img/ (61 archivos) y datos/productos.json; la página abre con doble clic; 0 estilos y 0 scripts en línea. |
+| Caso | Local | Vercel | Evidencia observada (local; Vercel coincide salvo T-12) |
+|---|---|---|---|
+| T-01 | Aprobada | Aprobada | 7 anclas sin destinos rotos; menú móvil abre y cierra |
+| T-02 | Aprobada | Aprobada | 34 productos: 13/8/4/9; 7 destacados |
+| T-03 | Aprobada | Aprobada | SKU: 1; "samsung": Mostrando 5 de 5 productos; samsung + tablets: 2; sin resultados muestra mensaje: sí |
+| T-04 | Aprobada | Aprobada | REDMAGIC 11 Pro (11 especificaciones); Xiaomi Redmi Note 15 Pro+ 5G (9 especificaciones); POCO F8 Ultra 5G (9 especificaciones); Acer Aspire 5 Core i5 (8 especificaciones); descripción antes de la tabla y foto cargada |
+| T-05 | Aprobada | Aprobada | 24 enlaces wa.me al 595994222542 con noopener; mensaje de tarjeta: "¡Hola SkyConnect! Me interesa el Samsung Galaxy S26 Ultra 5G (PEP-CEL-001). ¿Está disponible?" |
+| T-06 | Aprobada | Aprobada | con la foto de PEP-CEL-001 inexistente la tarjeta sigue visible, muestra "Foto no disponible" y conserva su precio Gs. 8.080.000 |
+| T-07 | Aprobada | Aprobada | productos.json y copia embebida idénticos: sí; 34 registros, 34 SKU únicos, 0 imágenes faltantes |
+| T-08 | Aprobada | Aprobada | 0 px de desborde en 320, 360, 375, 390, 414, 768, 1024, 1280, 1440 px; ficha de 322 px en pantalla de 360 px |
+| T-09 | Aprobada | Aprobada | 0 imágenes sin alt; 0 botones o enlaces sin nombre; 0 campos sin etiqueta; un h1; ficha abre con Enter (sí) y cierra con Escape (sí) |
+| T-10 | Aprobada | Aprobada | 0 enlaces externos sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos guardados; 1 formulario |
+| T-11 | Aprobada | Aprobada | sin conexión externa: catálogo, 7 destacados y tipografías locales visibles; formulario: "No pudimos enviar tu consulta. Revisá tu conexión e int…" y conserva lo escrito |
+| T-12 | Aprobada | Aprobada | HTTP 200 por HTTPS (TLS 1.3, certificado *.vercel.app); 0 errores de consola. En local: 0 errores propios de la página; el único aviso es el bloqueo de fetch sobre file:// que Chrome muestra al abrir con doble clic (se resuelve con la copia embebida) |
+| T-13 | Aprobada | Aprobada | validación correcta; la petición a api.web3forms.com lleva access_key, name, email, message y subject "Nueva consulta web de Prueba Automática" (interceptada, sin envío real) |
+| T-14 | Aprobada | Aprobada | Medina_Gimenez_Cielo_Monserrat_ExamenFinal/ con 5/5 elementos exigidos, 63 archivos en img…; 0 estilos y 0 scripts en línea |
 
-La comprobación no envió mensajes de WhatsApp ni realizó pagos. Al abrir la página con doble clic, Chrome bloquea el `fetch` de archivos locales y lo informa en la consola; la página usa entonces la copia embebida del catálogo. Publicada por HTTPS, la lectura con `fetch` funciona sin errores.
+Cumplimiento del enunciado del examen final:
+
+| Prueba | Requerimiento del enunciado | Local | Vercel |
+|---|---|---|---|
+| A1 | Navegación fija con logo, anclas a todas las secciones y WhatsApp con mensaje | Aprobada | Aprobada |
+| A2 | Hero #inicio: título, subtítulo, «Ver productos» a #productos y «Consultar por WhatsApp» | Aprobada | Aprobada |
+| A3 | Destacados #destacados: los 7 productos marcados en el catálogo, en tarjetas | Aprobada | Aprobada |
+| A4 | Catálogo #productos: 4 categorías con filtros; tarjeta con imagen, nombre, detalle y precio en Gs. | Aprobada | Aprobada |
+| A5 | Servicios #servicios: 4 razones más garantía, medios de pago y envíos | Aprobada | Aprobada |
+| A6 | Testimonios #testimonios: 3 testimonios con nombre y ciudad | Aprobada | Aprobada |
+| A7 | Preguntas frecuentes #faq: 5 preguntas | Aprobada | Aprobada |
+| A8 | Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y 2026 | Aprobada | Aprobada |
+| B1 | index.html único con HTML5 semántico, title, meta description y viewport | Aprobada | Aprobada |
+| B2 | css/styles.css externo con la paleta, Poppins/Inter y Flexbox/Grid, sin CSS en línea | Aprobada | Aprobada |
+| B3 | Responsive: media query max-width 768px que adapta menú, tarjetas y secciones | Aprobada | Aprobada |
+| B4a | JavaScript: menú hamburguesa en pantallas pequeñas | Aprobada | Aprobada |
+| B4b | JavaScript: lectura de productos.json con fetch para destacados y filtro | Aprobada | Aprobada |
+| B4c | JavaScript: validación del formulario (obligatorios y formato de correo) con mensajes de error o de éxito | Aprobada | Aprobada |
+| B5 | Imágenes locales en img/ con atributo alt descriptivo | Aprobada | Aprobada |
+| B6 | Código propio, ordenado e indentado, con nombres claros | Aprobada | Aprobada |
+| C | Estructura Apellido_Nombre_ExamenFinal con index.html, css/, js/, img/ y datos/productos.json; abre con doble clic | Aprobada | Aprobada |
+
+La comprobación no envió mensajes de WhatsApp ni correos reales: el envío del formulario se interceptó y se respondió como lo hace Web3Forms. La entrega real a skyconnect.ventas@gmail.com se comprobó manualmente el 09/12/2026 a las 12:11, con asunto «Nueva consulta web de Cielo». Al abrir la página con doble clic, Chrome bloquea el fetch de archivos locales y lo informa en la consola; la página usa entonces la copia embebida del catálogo. Publicada por HTTPS, la lectura con fetch funciona sin errores.
+
+### 6.3 Pruebas de estrés, corrupción, fuerza bruta y seguridad
+
+Además de los casos de aceptación, se intentó romper la página como lo haría un evaluador exigente, con el script pruebas/estres-seguridad.mjs, en los dos entornos. Resultado: **local 25/25 aprobadas (4 no aplican sin servidor) y Vercel 29/29 aprobadas**, además de Microsoft Edge en ambos entornos. La evidencia de cada prueba está en Registro-de-pruebas-examen-final-09-12-2026.md.
+
+| Prueba | Qué se intentó | Local | Vercel |
+|---|---|---|---|
+| C-01 | productos.json con sintaxis inválida | Aprobada | Aprobada |
+| C-02 | productos.json vacío o inexistente (404) | Aprobada | Aprobada |
+| C-03 | productos.json y copia embebida dañados a la vez | Aprobada | Aprobada |
+| C-04 | Catálogo con productos dañados o manipulados | Aprobada | Aprobada |
+| C-05 | JSON válido pero con estructura equivocada | Aprobada | Aprobada |
+| C-06 | Hoja de estilos ausente | Aprobada | Aprobada |
+| C-07 | Todas las fotos de productos ausentes | Aprobada | Aprobada |
+| C-08 | JavaScript desactivado en el navegador | Aprobada | Aprobada |
+| C-09 | Tipografías ausentes | Aprobada | Aprobada |
+| C-10 | Carpeta movida a una ruta con espacios y acentos, URL con parámetros | Aprobada | Aprobada |
+| S-01 | Inyección de código (XSS) en el buscador | Aprobada | Aprobada |
+| S-02 | Inyección de código (XSS) en el formulario | Aprobada | Aprobada |
+| S-03 | Inyección de código por la URL (hash) | Aprobada | Aprobada |
+| S-04 | Manipulación del enlace de WhatsApp de respaldo | Aprobada | Aprobada |
+| S-05 | Secretos expuestos y código de terceros | Aprobada | Aprobada |
+| S-06 | Enlaces externos, contenido mixto y datos guardados | Aprobada | Aprobada |
+| S-07 | Cabeceras de seguridad HTTP | No aplica | Aprobada |
+| S-08 | Clickjacking: incrustar el sitio en otra página | No aplica | Aprobada |
+| S-09 | HTTPS obligatorio y archivos ocultos o del sistema | No aplica | Aprobada |
+| S-10 | La política de seguridad (CSP) no rompe la página | No aplica | Aprobada |
+| F-01 | Envío masivo del formulario (70 clics de envío) | Aprobada | Aprobada |
+| F-02 | Robot que completa todos los campos (campo trampa) | Aprobada | Aprobada |
+| F-03 | Ataque de diccionario al validador de correo | Aprobada | Aprobada |
+| F-04 | Texto masivo (100.000 caracteres por campo) | Aprobada | Aprobada |
+| F-05 | 300 clics y cambios al azar en filtros, orden, buscador y carruseles | Aprobada | Aprobada |
+| F-06 | Abrir y cerrar la ficha 40 veces (con productos relacionados) | Aprobada | Aprobada |
+| F-07 | 60 cambios bruscos de tamaño de ventana con el menú abierto | Aprobada | Aprobada |
+| F-08 | 15 recargas seguidas | Aprobada | Aprobada |
+| F-09 | 260 pulsaciones de Tab (uso solo con teclado) | Aprobada | Aprobada |
+| N-01 | Microsoft Edge 158.0.4370.61 · local | Aprobada | — |
+| N-02 | Microsoft Edge 158.0.4370.61 · vercel | — | Aprobada |
+
+Calidad de código: el HTML pasa el validador oficial del W3C con 0 errores y 0 advertencias, el CSS pasa el validador de CSS del W3C con 0 errores, y el JavaScript no tiene errores de sintaxis, usa modo estricto, comparaciones estrictas y textContent en lugar de innerHTML.
+
+Estas pruebas encontraron y permitieron corregir: un producto dañado que detenía el catálogo, rutas de imagen "javascript:" en datos manipulados, contenido invisible con JavaScript desactivado, un validador de correo demasiado permisivo, la falta de defensa contra envíos masivos, 11 errores de validación HTML y la ausencia de cabeceras de seguridad en Vercel.
 
 ## 7. Criterios de aceptación
 
@@ -336,7 +401,7 @@ La comprobación no envió mensajes de WhatsApp ni realizó pagos. Al abrir la p
 5. Búsqueda por SKU encuentra el producto; búsqueda y filtro se combinan; una búsqueda vacía muestra estado sin resultados.
 6. WhatsApp recibe el modelo consultado en un mensaje breve y requiere acción del visitante; no hay compra ni reserva automática.
 7. Contacto, horario, promociones, garantías, pagos, entregas y cambios coinciden con los datos acordados por la responsable. Los medios de pago son transferencia bancaria; QR o efectivo al retirar. Se aceptan guaraníes, dólares y reales, con cotización confirmada al pagar.
-8. Se muestran tres testimonios con nombre y ciudad; el pie incluye redes sociales, correo, RUC 80123456-7 y © 2026 SkyConnect S.R.L.
+8. Se muestran tres testimonios con nombre y ciudad; el pie incluye redes sociales, correo, RUC 80123456-7 y 2026 SkyConnect S.R.L.
 9. A 360 y 1440 px no hay desbordamiento horizontal ni controles superpuestos.
 10. Ante fallo de fuentes o servicios externos, texto y catálogo siguen visibles.
 11. Las 34 fichas cargan sus fotos fuente locales referenciales con 25 versiones normalizadas para tarjetas; tarjetas con proporción común y producto sin recorte. Si un archivo no carga, ficha y descripción continúan visibles.
@@ -345,9 +410,10 @@ La comprobación no envió mensajes de WhatsApp ni realizó pagos. Al abrir la p
 14. El catálogo embebido y productos.json contienen los mismos 34 productos, 13 celulares (tres Redmi y tres POCO), ocho notebooks, cuatro tablets y nueve accesorios; los SKU son únicos y las siete tarjetas destacadas coinciden.
 15. Las consultas externas abren el producto adecuado con enlace seguro; no se envía WhatsApp sin acción final del visitante.
 16. La página carga por HTTPS sin recursos activos inseguros y no crea cookies, almacenamiento persistente ni solicitudes de analítica.
-17. Los catorce casos T-01 a T-14 cuentan con resultado y evidencia registrada en la sección 6.2.
+17. Los catorce casos T-01 a T-14 y las pruebas del enunciado cuentan con resultado y evidencia, en local y en Vercel, registrados en la sección 6.2.
 18. El formulario marca los campos vacíos o inválidos, y con datos válidos la consulta llega a skyconnect.ventas@gmail.com con un mensaje de éxito.
 19. La carpeta Medina_Gimenez_Cielo_Monserrat_ExamenFinal respeta la estructura del enunciado y la página abre con doble clic, sin servidor.
+20. La página resiste las pruebas de estrés, corrupción, fuerza bruta y seguridad de la sección 6.3, y su HTML y CSS pasan los validadores del W3C sin errores.
 
 ## 8. Trazabilidad
 
@@ -360,6 +426,7 @@ La comprobación no envió mensajes de WhatsApp ni realizó pagos. Al abrir la p
 | Testimonios (examen final) | RF-14 | 8 |
 | Contacto, formulario y pie (examen final) | RF-16, RF-17, RF-23, RF-24 | 7, 8, 18 |
 | Requerimientos técnicos y entrega (examen final) | RF-25 a RF-27, RNF-14, RNF-15 | 19 |
+| Robustez y seguridad | RF-24, RNF-12, RNF-13, RNF-16 | 16, 20 |
 | Disponibilidad no sincronizada | RN-04, RN-08, RF-19 | 2, 8 |
 
 ## 9. Apéndices

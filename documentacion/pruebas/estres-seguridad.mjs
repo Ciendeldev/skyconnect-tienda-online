@@ -277,7 +277,7 @@ async function probar(navegador, entorno) {
     const e = await estadoCatalogo(pagina);
     ok('C-10', 'Corrupción', entorno === 'local' ? 'Carpeta movida a una ruta con espacios y acentos, URL con parámetros' : 'URL con parámetros extraños y hash',
       e.total === 34 && !(await xssDisparado(pagina)) && !v.errores.length,
-      `${decodeURI(url).slice(0, 110)} → ${e.total} productos; XSS: no; ${v.errores.length} errores`);
+      `${(() => { try { return decodeURI(url); } catch { return url; } })().slice(0, 110)} → ${e.total} productos; XSS: no; ${v.errores.length} errores`);
     await contexto.close();
   }
 

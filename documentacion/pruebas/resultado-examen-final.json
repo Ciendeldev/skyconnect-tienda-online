@@ -1,0 +1,388 @@
+{
+  "fecha": "2026-12-09T16:21:02.380Z",
+  "navegador": "158.0.8127.108",
+  "entornos": {
+    "local": {
+      "url": "file:///C:/Users/mktel/Downloads/SkyConnect-github-sync/Medina_Gimenez_Cielo_Monserrat_ExamenFinal/index.html",
+      "resultados": [
+        {
+          "id": "A1",
+          "requisito": "Navegación fija con logo, anclas a todas las secciones y WhatsApp con mensaje",
+          "ok": true,
+          "evidencia": "position fixed, top 0px tras desplazar; 7 anclas, faltan 0, rotas 0; mensaje \"¡Hola SkyConnect! 👋 Quiero consultar por un producto 📱💻\""
+        },
+        {
+          "id": "A2",
+          "requisito": "Hero #inicio: título, subtítulo, «Ver productos» a #productos y «Consultar por WhatsApp»",
+          "ok": true,
+          "evidencia": "h1 \"Tecnología al precio justo.\"; subtítulo sí; Ver productos → #productos; WhatsApp → wa.me/595994222542"
+        },
+        {
+          "id": "A3",
+          "requisito": "Destacados #destacados: los 7 productos marcados en el catálogo, en tarjetas",
+          "ok": true,
+          "evidencia": "7 tarjetas; coinciden con los \"featured\" del JSON: sí"
+        },
+        {
+          "id": "A4",
+          "requisito": "Catálogo #productos: 4 categorías con filtros; tarjeta con imagen, nombre, detalle y precio en Gs.",
+          "ok": true,
+          "evidencia": "celulares 13, notebooks 8, tablets 4, accesorios 9; 9/9 tarjetas completas"
+        },
+        {
+          "id": "A5",
+          "requisito": "Servicios #servicios: 4 razones más garantía, medios de pago y envíos",
+          "ok": true,
+          "evidencia": "4 razones; políticas: Garantía, Medios de pago, Envíos, Cambios"
+        },
+        {
+          "id": "A6",
+          "requisito": "Testimonios #testimonios: 3 testimonios con nombre y ciudad",
+          "ok": true,
+          "evidencia": "MR Marcos R. Hernandarias | CD Camila D. Minga Guazú | LA Luis A. Encarnación"
+        },
+        {
+          "id": "A7",
+          "requisito": "Preguntas frecuentes #faq: 5 preguntas",
+          "ok": true,
+          "evidencia": "5 preguntas; la respuesta se despliega: sí"
+        },
+        {
+          "id": "A8",
+          "requisito": "Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y © 2026",
+          "ok": true,
+          "evidencia": "formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes www.instagram.com, www.facebook.com, www.tiktok.com; RUC 80123456-7; © 2026 sí"
+        },
+        {
+          "id": "B1",
+          "requisito": "index.html único con HTML5 semántico, title, meta description y viewport",
+          "ok": true,
+          "evidencia": "<!DOCTYPE html>, lang=\"es\"; header 7, nav 2, main 1, section 11, article 31, footer 4; 1 h1; ids duplicados 0; meta description de 182 caracteres"
+        },
+        {
+          "id": "B2",
+          "requisito": "css/styles.css externo con la paleta, Poppins/Inter y Flexbox/Grid, sin CSS en línea",
+          "ok": true,
+          "evidencia": "hoja css/styles.css; paleta 4/4; títulos Poppins, texto Inter (cargadas: sí); 180 elementos flex y 75 grid; atributos style 0, bloques <style> 0"
+        },
+        {
+          "id": "B3",
+          "requisito": "Responsive: media query max-width 768px que adapta menú, tarjetas y secciones",
+          "ok": true,
+          "evidencia": "@media (max-width: 768px) presente; a 375 px: botón hamburguesa visible, catálogo en 2 columnas, contacto en 1; desborde horizontal 320:0 360:0 375:0 390:0 414:0 768:0 1024:0 1280:0 1440:0 px"
+        },
+        {
+          "id": "B4a",
+          "requisito": "JavaScript: menú hamburguesa en pantallas pequeñas",
+          "ok": true,
+          "evidencia": "abre (aria-expanded=true), cierra con Escape (false) y al elegir un enlace (false); lleva a #contacto: sí"
+        },
+        {
+          "id": "B4b",
+          "requisito": "JavaScript: lectura de productos.json con fetch para destacados y filtro",
+          "ok": true,
+          "evidencia": "fetch(\"datos/productos.json\") se intenta; al abrir con doble clic Chrome lo bloquea (aviso en consola) y el script usa la copia embebida idéntica (ver T-07)"
+        },
+        {
+          "id": "B4c",
+          "requisito": "JavaScript: validación del formulario (obligatorios y formato de correo) con mensajes de error o de éxito",
+          "ok": true,
+          "evidencia": "vacío: 3 errores y \"Revisá los campos marcados en rojo para continuar.\"; correo inválido: \"El correo no es válido. Ejemplo: nombre@correo.com\"; válido: \"✅ ¡Gracias, Prueba Automática! Recibimos tu consulta y te re…\" y formulario limpio"
+        },
+        {
+          "id": "B5",
+          "requisito": "Imágenes locales en img/ con atributo alt descriptivo",
+          "ok": true,
+          "evidencia": "32 imágenes en pantalla: 0 sin alt, 0 externas, 0 fuera de img/, 0 rotas; 58/58 archivos del catálogo disponibles"
+        },
+        {
+          "id": "B6",
+          "requisito": "Código propio, ordenado e indentado, con nombres claros",
+          "ok": true,
+          "evidencia": "index.html 785 líneas, styles.css 2998, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN"
+        },
+        {
+          "id": "C",
+          "requisito": "Estructura Apellido_Nombre_ExamenFinal con index.html, css/, js/, img/ y datos/productos.json; abre con doble clic",
+          "ok": true,
+          "evidencia": "Medina_Gimenez_Cielo_Monserrat_ExamenFinal/ con 5/5 elementos exigidos, 63 archivos en img/, un solo .html; abierta con file:// sin servidor"
+        },
+        {
+          "id": "T-01",
+          "requisito": "Navegación",
+          "ok": true,
+          "evidencia": "7 anclas sin destinos rotos; menú móvil abre y cierra"
+        },
+        {
+          "id": "T-02",
+          "requisito": "Catálogo y categorías",
+          "ok": true,
+          "evidencia": "34 productos: 13/8/4/9; 7 destacados"
+        },
+        {
+          "id": "T-03",
+          "requisito": "Búsqueda y filtros combinados",
+          "ok": true,
+          "evidencia": "SKU: 1; \"samsung\": Mostrando 5 de 5 productos; samsung + tablets: 2; sin resultados muestra mensaje: sí"
+        },
+        {
+          "id": "T-04",
+          "requisito": "Ficha de producto",
+          "ok": true,
+          "evidencia": "REDMAGIC 11 Pro (11 especificaciones); Xiaomi Redmi Note 15 Pro+ 5G (9 especificaciones); POCO F8 Ultra 5G (9 especificaciones); Acer Aspire 5 Core i5 (8 especificaciones); descripción antes de la tabla y foto cargada"
+        },
+        {
+          "id": "T-05",
+          "requisito": "Consulta por WhatsApp",
+          "ok": true,
+          "evidencia": "24 enlaces wa.me al 595994222542 con noopener; mensaje de tarjeta: \"¡Hola SkyConnect! 👋 Me interesa el Samsung Galaxy S26 Ultra 5G 📱 (PEP-CEL-001). ¿Está disponible? 🙌\""
+        },
+        {
+          "id": "T-06",
+          "requisito": "Imagen no disponible",
+          "ok": true,
+          "evidencia": "con la foto de PEP-CEL-001 inexistente la tarjeta sigue visible, muestra \"Foto no disponible\" y conserva su precio Gs. 8.080.000"
+        },
+        {
+          "id": "T-07",
+          "requisito": "Consistencia de datos",
+          "ok": true,
+          "evidencia": "productos.json y copia embebida idénticos: sí; 34 registros, 34 SKU únicos, 0 imágenes faltantes"
+        },
+        {
+          "id": "T-08",
+          "requisito": "Diseño adaptable",
+          "ok": true,
+          "evidencia": "0 px de desborde en 320, 360, 375, 390, 414, 768, 1024, 1280, 1440 px; ficha de 322 px en pantalla de 360 px"
+        },
+        {
+          "id": "T-09",
+          "requisito": "Accesibilidad básica",
+          "ok": true,
+          "evidencia": "0 imágenes sin alt; 0 botones o enlaces sin nombre; 0 campos sin etiqueta; un h1; ficha abre con Enter (sí) y cierra con Escape (sí)"
+        },
+        {
+          "id": "T-10",
+          "requisito": "Seguridad y privacidad",
+          "ok": true,
+          "evidencia": "0 enlaces externos sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos guardados; 1 formulario"
+        },
+        {
+          "id": "T-11",
+          "requisito": "Dependencias externas",
+          "ok": true,
+          "evidencia": "sin conexión externa: catálogo, 7 destacados y tipografías locales visibles; formulario: \"No pudimos enviar tu consulta. Revisá tu conexión e int…\" y conserva lo escrito"
+        },
+        {
+          "id": "T-12",
+          "requisito": "Apertura local sin errores de la aplicación",
+          "ok": true,
+          "evidencia": "0 errores propios de la página; el único aviso es el bloqueo de fetch sobre file:// que Chrome muestra al abrir con doble clic (se resuelve con la copia embebida)"
+        },
+        {
+          "id": "T-13",
+          "requisito": "Formulario de contacto",
+          "ok": true,
+          "evidencia": "validación correcta; la petición a api.web3forms.com lleva access_key, name, email, message y subject \"Nueva consulta web de Prueba Automática\" (interceptada, sin envío real)"
+        },
+        {
+          "id": "T-14",
+          "requisito": "Estructura y calidad de entrega",
+          "ok": true,
+          "evidencia": "Medina_Gimenez_Cielo_Monserrat_ExamenFinal/ con 5/5 elementos exigidos, 63 archivos en img…; 0 estilos y 0 scripts en línea"
+        }
+      ]
+    },
+    "vercel": {
+      "url": "https://skyconnect-tienda-online-snowy.vercel.app/",
+      "resultados": [
+        {
+          "id": "A1",
+          "requisito": "Navegación fija con logo, anclas a todas las secciones y WhatsApp con mensaje",
+          "ok": true,
+          "evidencia": "position fixed, top 0px tras desplazar; 7 anclas, faltan 0, rotas 0; mensaje \"¡Hola SkyConnect! 👋 Quiero consultar por un producto 📱💻\""
+        },
+        {
+          "id": "A2",
+          "requisito": "Hero #inicio: título, subtítulo, «Ver productos» a #productos y «Consultar por WhatsApp»",
+          "ok": true,
+          "evidencia": "h1 \"Tecnología al precio justo.\"; subtítulo sí; Ver productos → #productos; WhatsApp → wa.me/595994222542"
+        },
+        {
+          "id": "A3",
+          "requisito": "Destacados #destacados: los 7 productos marcados en el catálogo, en tarjetas",
+          "ok": true,
+          "evidencia": "7 tarjetas; coinciden con los \"featured\" del JSON: sí"
+        },
+        {
+          "id": "A4",
+          "requisito": "Catálogo #productos: 4 categorías con filtros; tarjeta con imagen, nombre, detalle y precio en Gs.",
+          "ok": true,
+          "evidencia": "celulares 13, notebooks 8, tablets 4, accesorios 9; 9/9 tarjetas completas"
+        },
+        {
+          "id": "A5",
+          "requisito": "Servicios #servicios: 4 razones más garantía, medios de pago y envíos",
+          "ok": true,
+          "evidencia": "4 razones; políticas: Garantía, Medios de pago, Envíos, Cambios"
+        },
+        {
+          "id": "A6",
+          "requisito": "Testimonios #testimonios: 3 testimonios con nombre y ciudad",
+          "ok": true,
+          "evidencia": "MR Marcos R. Hernandarias | CD Camila D. Minga Guazú | LA Luis A. Encarnación"
+        },
+        {
+          "id": "A7",
+          "requisito": "Preguntas frecuentes #faq: 5 preguntas",
+          "ok": true,
+          "evidencia": "5 preguntas; la respuesta se despliega: sí"
+        },
+        {
+          "id": "A8",
+          "requisito": "Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y © 2026",
+          "ok": true,
+          "evidencia": "formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes www.instagram.com, www.facebook.com, www.tiktok.com; RUC 80123456-7; © 2026 sí"
+        },
+        {
+          "id": "B1",
+          "requisito": "index.html único con HTML5 semántico, title, meta description y viewport",
+          "ok": true,
+          "evidencia": "<!DOCTYPE html>, lang=\"es\"; header 7, nav 2, main 1, section 11, article 31, footer 4; 1 h1; ids duplicados 0; meta description de 182 caracteres"
+        },
+        {
+          "id": "B2",
+          "requisito": "css/styles.css externo con la paleta, Poppins/Inter y Flexbox/Grid, sin CSS en línea",
+          "ok": true,
+          "evidencia": "hoja css/styles.css; paleta 4/4; títulos Poppins, texto Inter (cargadas: sí); 180 elementos flex y 75 grid; atributos style 0, bloques <style> 0"
+        },
+        {
+          "id": "B3",
+          "requisito": "Responsive: media query max-width 768px que adapta menú, tarjetas y secciones",
+          "ok": true,
+          "evidencia": "@media (max-width: 768px) presente; a 375 px: botón hamburguesa visible, catálogo en 2 columnas, contacto en 1; desborde horizontal 320:0 360:0 375:0 390:0 414:0 768:0 1024:0 1280:0 1440:0 px"
+        },
+        {
+          "id": "B4a",
+          "requisito": "JavaScript: menú hamburguesa en pantallas pequeñas",
+          "ok": true,
+          "evidencia": "abre (aria-expanded=true), cierra con Escape (false) y al elegir un enlace (false); lleva a #contacto: sí"
+        },
+        {
+          "id": "B4b",
+          "requisito": "JavaScript: lectura de productos.json con fetch para destacados y filtro",
+          "ok": true,
+          "evidencia": "fetch(\"datos/productos.json\") respondió 200; destacados y filtros se generan con esos datos"
+        },
+        {
+          "id": "B4c",
+          "requisito": "JavaScript: validación del formulario (obligatorios y formato de correo) con mensajes de error o de éxito",
+          "ok": true,
+          "evidencia": "vacío: 3 errores y \"Revisá los campos marcados en rojo para continuar.\"; correo inválido: \"El correo no es válido. Ejemplo: nombre@correo.com\"; válido: \"✅ ¡Gracias, Prueba Automática! Recibimos tu consulta y te re…\" y formulario limpio"
+        },
+        {
+          "id": "B5",
+          "requisito": "Imágenes locales en img/ con atributo alt descriptivo",
+          "ok": true,
+          "evidencia": "32 imágenes en pantalla: 0 sin alt, 0 externas, 0 fuera de img/, 0 rotas; 58/58 archivos del catálogo disponibles"
+        },
+        {
+          "id": "B6",
+          "requisito": "Código propio, ordenado e indentado, con nombres claros",
+          "ok": true,
+          "evidencia": "index.html 785 líneas, styles.css 2998, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN"
+        },
+        {
+          "id": "C",
+          "requisito": "Estructura publicada: los mismos archivos de la carpeta de entrega responden en Vercel",
+          "ok": true,
+          "evidencia": "index.html 200, css/styles.css 200, js/script.js 200, datos/productos.json 200, img/logo-skyconnect.svg 200, css/fuentes/Poppins-Bold.ttf 200, css/fuentes/Inter-400.woff2 200, favicon.ico 200"
+        },
+        {
+          "id": "T-01",
+          "requisito": "Navegación",
+          "ok": true,
+          "evidencia": "7 anclas sin destinos rotos; menú móvil abre y cierra"
+        },
+        {
+          "id": "T-02",
+          "requisito": "Catálogo y categorías",
+          "ok": true,
+          "evidencia": "34 productos: 13/8/4/9; 7 destacados"
+        },
+        {
+          "id": "T-03",
+          "requisito": "Búsqueda y filtros combinados",
+          "ok": true,
+          "evidencia": "SKU: 1; \"samsung\": Mostrando 5 de 5 productos; samsung + tablets: 2; sin resultados muestra mensaje: sí"
+        },
+        {
+          "id": "T-04",
+          "requisito": "Ficha de producto",
+          "ok": true,
+          "evidencia": "REDMAGIC 11 Pro (11 especificaciones); Xiaomi Redmi Note 15 Pro+ 5G (9 especificaciones); POCO F8 Ultra 5G (9 especificaciones); Acer Aspire 5 Core i5 (8 especificaciones); descripción antes de la tabla y foto cargada"
+        },
+        {
+          "id": "T-05",
+          "requisito": "Consulta por WhatsApp",
+          "ok": true,
+          "evidencia": "24 enlaces wa.me al 595994222542 con noopener; mensaje de tarjeta: \"¡Hola SkyConnect! 👋 Me interesa el Samsung Galaxy S26 Ultra 5G 📱 (PEP-CEL-001). ¿Está disponible? 🙌\""
+        },
+        {
+          "id": "T-06",
+          "requisito": "Imagen no disponible",
+          "ok": true,
+          "evidencia": "con la foto de PEP-CEL-001 inexistente la tarjeta sigue visible, muestra \"Foto no disponible\" y conserva su precio Gs. 8.080.000"
+        },
+        {
+          "id": "T-07",
+          "requisito": "Consistencia de datos",
+          "ok": true,
+          "evidencia": "productos.json y copia embebida idénticos: sí; 34 registros, 34 SKU únicos, 0 imágenes faltantes"
+        },
+        {
+          "id": "T-08",
+          "requisito": "Diseño adaptable",
+          "ok": true,
+          "evidencia": "0 px de desborde en 320, 360, 375, 390, 414, 768, 1024, 1280, 1440 px; ficha de 322 px en pantalla de 360 px"
+        },
+        {
+          "id": "T-09",
+          "requisito": "Accesibilidad básica",
+          "ok": true,
+          "evidencia": "0 imágenes sin alt; 0 botones o enlaces sin nombre; 0 campos sin etiqueta; un h1; ficha abre con Enter (sí) y cierra con Escape (sí)"
+        },
+        {
+          "id": "T-10",
+          "requisito": "Seguridad y privacidad",
+          "ok": true,
+          "evidencia": "0 enlaces externos sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos guardados; 1 formulario"
+        },
+        {
+          "id": "T-11",
+          "requisito": "Dependencias externas",
+          "ok": true,
+          "evidencia": "sin conexión externa: catálogo, 7 destacados y tipografías locales visibles; formulario: \"No pudimos enviar tu consulta. Revisá tu conexión e int…\" y conserva lo escrito"
+        },
+        {
+          "id": "T-12",
+          "requisito": "Publicación en Vercel",
+          "ok": true,
+          "evidencia": "HTTP 200 por HTTPS (TLS 1.3, certificado *.vercel.app); 0 errores de consola"
+        },
+        {
+          "id": "T-13",
+          "requisito": "Formulario de contacto",
+          "ok": true,
+          "evidencia": "validación correcta; la petición a api.web3forms.com lleva access_key, name, email, message y subject \"Nueva consulta web de Prueba Automática\" (interceptada, sin envío real)"
+        },
+        {
+          "id": "T-14",
+          "requisito": "Estructura y calidad de entrega",
+          "ok": true,
+          "evidencia": "index.html 200, css/styles.css 200, js/script.js 200, datos/productos.json 200, img/logo-s…; 0 estilos y 0 scripts en línea"
+        }
+      ]
+    }
+  }
+}
