@@ -4,7 +4,7 @@
 
 ## Criterio
 
-Para configuraciones coincidentes se priorizaron precios publicados en comercios de Ciudad del Este y comparadores locales. Cuando hay más de una cotización comparable se usa su media aritmética y se redondea; con una sola publicación se toma como referencia puntual, y para artículos genéricos o variantes incompletas se usa un comparable. Por eso la cifra funciona como referencia de mercado y no como promedio estadístico verificable para los 29 productos. Se conserva en la página la indicación de precio referencial y la recomendación de confirmar por WhatsApp.
+Para configuraciones coincidentes se priorizaron precios publicados en comercios de Ciudad del Este y comparadores locales. Cuando hay más de una cotización comparable se usa su media aritmética y se redondea; con una sola publicación se toma como referencia puntual, y para artículos genéricos o variantes incompletas se usa un comparable. Por eso la cifra funciona como referencia de mercado y no como promedio estadístico verificable para los 34 productos. Se conserva en la página la indicación de precio referencial y la recomendación de confirmar por WhatsApp.
 
 REDMAGIC 11 Pro: referencia de 16 GB/512 GB. Tecnoga publica ₲6.980.000 por efectivo/transferencia; LD Comercial lista ₲7.900.000, pero indica que no tiene existencias. La media aritmética de esos dos precios publicados es ₲7.440.000; al incluir una publicación sin stock, debe tratarse sólo como referencia orientativa y confirmarse antes de comprar.
 
@@ -20,6 +20,11 @@ REDMAGIC 11 Pro: referencia de 16 GB/512 GB. Tecnoga publica ₲6.980.000 por ef
 | PEP-CEL-006 | Redmi Note 15, 8/256 GB | 1.500.000 | Listados de 256 GB; iCompras |
 | PEP-CEL-007 | REDMAGIC 11 Pro, 16/512 GB | 7.440.000 | Media aritmética Tecnoga + LD Comercial (publicación sin stock) |
 | PEP-CEL-008 | HONOR X7c, 8/128 GB | 1.190.000 | Aproximación según variante local comparable |
+| PEP-CEL-009 | Redmi Note 15 Pro 5G, 8/512 GB | 2.345.000 | Cellshop, una publicación local consultada; precio redondeado, no media de varias tiendas |
+| PEP-CEL-010 | Redmi Note 15 Pro+ 5G, 12/512 GB | 2.916.000 | Shopping China, configuración local publicada; referencia puntual |
+| PEP-CEL-011 | POCO F8 Pro 5G, 12/256 GB | 3.622.000 | Media redondeada de Shopping China (₲3.627.000/₲3.656.000) y Quari/Shopping China (₲3.583.000) |
+| PEP-CEL-012 | POCO F8 Ultra 5G, 12/256 GB | 4.946.000 | Media redondeada de Shopping China (negro ₲4.935.000 y azul ₲4.956.000) |
+| PEP-CEL-013 | POCO X8 Pro 5G, 8/256 GB | 2.859.000 | Shopping China, una publicación local consultada; precio redondeado |
 | PEP-NOT-001 | HP 15-fd0 Core i5, 16/512 GB | 3.950.000 | Referencia de notebooks i5 15,6″/512 GB |
 | PEP-NOT-002 | HP 17-cn0 Core i5, 8/512 GB | 4.250.000 | Referencia de notebooks i5 17,3″/512 GB |
 | PEP-NOT-003 | HP All-in-One 21,5″ Core i3, 8/256 GB | 3.450.000 | Publicación local de All-in-One 21,5″ comparable |
@@ -67,8 +72,14 @@ REDMAGIC 11 Pro: referencia de 16 GB/512 GB. Tecnoga publica ₲6.980.000 por ef
 - [Capivara: MicroSD en tiendas de CDE](https://capivaraparaguai.com/categoria/cartao-de-memoria/)
 - [Nissei: mochilas para notebook](https://nissei.com/py/notebooks-accesorios/accesorios/mochilas)
 
-Los demás accesorios genéricos y modelos con SKU incompleto son estimaciones comparables, no medias verificadas de varias publicaciones. Antes de vender, actualizar los importes con cotizaciones del producto y variante exactos.
+Para PEP-CEL-009, PEP-CEL-010 y PEP-CEL-013 se encontró una publicación local para la configuración indicada; no se presenta como promedio. Las demás cifras nuevas se basan en publicaciones comparables de la misma configuración y se redondean. Los demás accesorios genéricos y modelos con SKU incompleto son estimaciones comparables, no medias verificadas de varias publicaciones. Antes de vender, actualizar los importes con cotizaciones del producto y variante exactos.
 
 
 
 
+
+- [Cellshop: Redmi Note 15 Pro 5G, 8/512 GB](https://cellshop.com.py/5637270-smartphone-xiaomi-redmi-note-15-pro-5g-dual-sim-6-83-8gb-512gb-titanium-1)
+- [Shopping China: búsqueda de Xiaomi y Redmi con precios publicados](https://www.shoppingchina.com.py/site/search?filter=0&query=celular+xiaomi&subcats=%5B340%5D)
+- [Shopping China: búsqueda de POCO con precios publicados](https://www.shoppingchina.com.py/site/search?query=poco)
+- [Quari: comparativa local POCO F8 Pro 12/256 GB](https://quari.com.py/p/xiaomi-poco-f8-pro)
+- [Home Paraguay: POCO F8 Ultra en Ciudad del Este](https://homeparaguay.com/p/1307993/smartphone-xiaomi-poco-f8-ultra-5g-global-256gb-12gb-ram-dual-sim-pant)

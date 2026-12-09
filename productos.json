@@ -464,6 +464,271 @@
     "general_description": "El HONOR X7c combina una pantalla amplia de 6,77 pulgadas con cámara principal de 108 MP y batería de 6.000 mAh. La configuración publicada es de 8 GB de RAM y 128 GB de almacenamiento; conviene confirmar esa variante antes de la compra."
   },
   {
+    "brand": "Xiaomi",
+    "model": "Redmi Note 15 Pro 5G",
+    "featured": false,
+    "sku": "PEP-CEL-009",
+    "price_pyg": 2345000,
+    "description": "Pantalla AMOLED 1.5K de 120 Hz, cámara de 200 MP y batería de gran capacidad para fotos, videos y uso diario.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-009-normalizada.png",
+    "image_alt": "Xiaomi Redmi Note 15 Pro 5G, vistas frontal y trasera; foto referencial",
+    "image_source_url": "https://i02.appmifile.com/139_operatorx_operatorx_opx/08/01/2026/a277a33b5b40a10292c428d138853406.png",
+    "specifications": [
+      [
+        "Pantalla",
+        "AMOLED CrystalRes de 6,83 pulgadas · 1.5K · 120 Hz"
+      ],
+      [
+        "Procesador",
+        "MediaTek Dimensity 7400-Ultra · 4 nm"
+      ],
+      [
+        "Memoria",
+        "8 GB RAM · 512 GB"
+      ],
+      [
+        "Cámara trasera",
+        "200 MP con OIS + ultra gran angular de 8 MP"
+      ],
+      [
+        "Cámara frontal",
+        "20 MP"
+      ],
+      [
+        "Batería y carga",
+        "6.580 mAh · carga rápida de 45 W"
+      ],
+      [
+        "Protección",
+        "IP66/IP68 · Gorilla Glass Victus 2"
+      ],
+      [
+        "Sistema",
+        "Android 15 · Xiaomi HyperOS 2"
+      ],
+      [
+        "Conectividad",
+        "5G · Wi-Fi 6 · Bluetooth 5.4 · USB-C"
+      ]
+    ],
+    "spec_source_url": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+    "full_image_url": "./assets/productos/pep-cel-009.png",
+    "general_description": "El Redmi Note 15 Pro 5G combina pantalla AMOLED de 6,83 pulgadas con resolución 1.5K y 120 Hz, procesador Dimensity 7400-Ultra y cámara principal de 200 MP con estabilización óptica. Esta referencia usa 8 GB de RAM y 512 GB de almacenamiento; su batería de 6.580 mAh admite carga de 45 W."
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Redmi Note 15 Pro+ 5G",
+    "featured": false,
+    "sku": "PEP-CEL-010",
+    "price_pyg": 2916000,
+    "description": "Gama media premium con Snapdragon, cámara de 200 MP con estabilización y carga rápida de 100 W.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-010-normalizada.png",
+    "image_alt": "Xiaomi Redmi Note 15 Pro+ 5G, vistas frontal y trasera; foto referencial",
+    "image_source_url": "https://i02.appmifile.com/969_operatorx_operatorx_opx/08/01/2026/846cf46d605a9cee32cea412b301da00.png",
+    "specifications": [
+      [
+        "Pantalla",
+        "CrystalRes AMOLED de 6,83 pulgadas · 1.5K · 120 Hz"
+      ],
+      [
+        "Procesador",
+        "Qualcomm Snapdragon 7s Gen 4 · 4 nm"
+      ],
+      [
+        "Memoria",
+        "12 GB RAM · 512 GB"
+      ],
+      [
+        "Cámara trasera",
+        "200 MP con OIS + ultra gran angular de 8 MP"
+      ],
+      [
+        "Cámara frontal",
+        "32 MP"
+      ],
+      [
+        "Batería y carga",
+        "6.500 mAh · 100 W HyperCharge"
+      ],
+      [
+        "Protección",
+        "IP66/IP68/IP69/IP69K · Gorilla Glass Victus 2"
+      ],
+      [
+        "Sistema",
+        "Android 15 · Xiaomi HyperOS 2"
+      ],
+      [
+        "Conectividad",
+        "5G · Wi-Fi 6E · Bluetooth 5.4 · NFC"
+      ]
+    ],
+    "spec_source_url": "https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/specs/",
+    "full_image_url": "./assets/productos/pep-cel-010.png",
+    "general_description": "El Redmi Note 15 Pro+ 5G está pensado para quienes priorizan pantalla, cámara y carga veloz: ofrece panel AMOLED 1.5K de 6,83 pulgadas, Snapdragon 7s Gen 4 y cámara principal de 200 MP con OIS. La configuración referencial incluye 12 GB de RAM y 512 GB de almacenamiento, con batería de 6.500 mAh y carga de 100 W."
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F8 Pro 5G",
+    "featured": false,
+    "sku": "PEP-CEL-011",
+    "price_pyg": 3620000,
+    "description": "Equipo de alto rendimiento con Snapdragon 8 Elite, pantalla AMOLED 120 Hz, cámara teleobjetivo y carga de 100 W.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-011-normalizada.png",
+    "image_alt": "POCO F8 Pro 5G en verde menta, vistas frontal y trasera; foto oficial referencial",
+    "image_source_url": "https://i02.appmifile.com/869_item_ph/14/04/2026/1ece805f3e4a5f15bb8de219ae0932ec.png?q=85&thumb=1",
+    "specifications": [
+      [
+        "Pantalla",
+        "AMOLED de 6,59 pulgadas · 2510 × 1156 · hasta 120 Hz"
+      ],
+      [
+        "Procesador",
+        "Snapdragon 8 Elite · 3 nm"
+      ],
+      [
+        "Memoria",
+        "12 GB RAM · 256 GB"
+      ],
+      [
+        "Cámara trasera",
+        "50 MP principal con OIS + teleobjetivo de 50 MP + ultra gran angular de 8 MP"
+      ],
+      [
+        "Cámara frontal",
+        "20 MP"
+      ],
+      [
+        "Batería y carga",
+        "6.210 mAh · 100 W HyperCharge · carga inversa por cable de hasta 22,5 W"
+      ],
+      [
+        "Seguridad",
+        "Lector ultrasónico bajo pantalla · desbloqueo facial"
+      ],
+      [
+        "Sistema",
+        "Android 16 · Xiaomi HyperOS 3"
+      ],
+      [
+        "Conectividad",
+        "5G · Wi-Fi 7 · Bluetooth · NFC · USB-C"
+      ]
+    ],
+    "spec_source_url": "https://www.mi.com/global/product/poco-f8-pro/specs/",
+    "full_image_url": "./assets/productos/pep-cel-011.png",
+    "general_description": "El POCO F8 Pro 5G apunta a juegos y multitarea exigente con Snapdragon 8 Elite y pantalla AMOLED de 120 Hz. La referencia incluye 12 GB de RAM y 256 GB de almacenamiento, sistema de cámaras con teleobjetivo y batería de 6.210 mAh compatible con carga de 100 W. Confirmar variante y accesorios incluidos al consultar."
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F8 Ultra 5G",
+    "featured": false,
+    "sku": "PEP-CEL-012",
+    "price_pyg": 4946000,
+    "description": "Flagship con Snapdragon 8 Elite Gen 5, cámaras triples de 50 MP y audio estéreo afinado por Bose.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-012-normalizada.png",
+    "image_alt": "POCO F8 Ultra 5G azul, vistas frontal y trasera; foto oficial referencial",
+    "image_source_url": "https://i05.appmifile.com/75_item_rs/08/12/2025/9a0eeaeb9e7b1b938874c91e96ac97a5.png?q=85&thumb=1",
+    "specifications": [
+      [
+        "Pantalla",
+        "AMOLED de 6,9 pulgadas · 120 Hz"
+      ],
+      [
+        "Procesador",
+        "Snapdragon 8 Elite Gen 5"
+      ],
+      [
+        "Memoria",
+        "12 GB RAM · 256 GB"
+      ],
+      [
+        "Cámara trasera",
+        "50 MP principal con OIS + teleobjetivo periscópico de 50 MP + ultra gran angular de 50 MP"
+      ],
+      [
+        "Cámara frontal",
+        "32 MP"
+      ],
+      [
+        "Batería y carga",
+        "6.500 mAh · 100 W por cable · 50 W inalámbrica"
+      ],
+      [
+        "Audio",
+        "Altavoces estéreo con ajuste Bose"
+      ],
+      [
+        "Protección",
+        "IP68"
+      ],
+      [
+        "Sistema",
+        "Android 16 · Xiaomi HyperOS 3"
+      ]
+    ],
+    "spec_source_url": "https://www.mi.com/global/product/poco-f8-ultra/specs/",
+    "full_image_url": "./assets/productos/pep-cel-012.png",
+    "general_description": "El POCO F8 Ultra 5G reúne el procesador Snapdragon 8 Elite Gen 5, una pantalla AMOLED de 6,9 pulgadas y un conjunto de tres cámaras de 50 MP que incluye teleobjetivo periscópico. La ficha usa la variante 12/256 GB. Su batería de 6.500 mAh admite carga rápida por cable e inalámbrica, y el sistema de audio está afinado por Bose."
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X8 Pro 5G",
+    "featured": false,
+    "sku": "PEP-CEL-013",
+    "price_pyg": 2859000,
+    "description": "Alternativa equilibrada para juegos y multimedia con Dimensity 8500-Ultra, AMOLED 120 Hz y carga de 100 W.",
+    "category": "celulares",
+    "image_url": "./assets/productos/pep-cel-013-normalizada.png",
+    "image_alt": "POCO X8 Pro 5G verde menta, vistas frontal y trasera; foto oficial referencial",
+    "image_source_url": "https://i02.appmifile.com/679_operatorx_operatorx_xm/13/03/2026/0ffb8c8e38e2f48fa86dcab9f5fc3be9.png",
+    "specifications": [
+      [
+        "Pantalla",
+        "AMOLED de 6,59 pulgadas · 1.5K · 120 Hz"
+      ],
+      [
+        "Procesador",
+        "MediaTek Dimensity 8500-Ultra"
+      ],
+      [
+        "Memoria",
+        "8 GB RAM · 256 GB"
+      ],
+      [
+        "Cámara trasera",
+        "50 MP principal con OIS + ultra gran angular de 8 MP"
+      ],
+      [
+        "Cámara frontal",
+        "20 MP"
+      ],
+      [
+        "Batería y carga",
+        "6.500 mAh · 100 W HyperCharge"
+      ],
+      [
+        "Protección",
+        "IP68"
+      ],
+      [
+        "Sistema",
+        "Android 16 · Xiaomi HyperOS 3"
+      ],
+      [
+        "Conectividad",
+        "5G · Wi-Fi 6 · Bluetooth 6.0 · NFC · USB-C"
+      ]
+    ],
+    "spec_source_url": "https://www.mi.com/global/product/poco-x8-pro/specs/",
+    "full_image_url": "./assets/productos/pep-cel-013.png",
+    "general_description": "El POCO X8 Pro 5G ofrece un perfil equilibrado para juegos, streaming y uso diario: pantalla AMOLED 1.5K de 120 Hz, procesador Dimensity 8500-Ultra, 8 GB de RAM y 256 GB de almacenamiento. Incluye cámara principal de 50 MP con OIS y batería de 6.500 mAh con carga de 100 W."
+  },
+  {
     "brand": "HP",
     "model": "15-fd0 Core i5",
     "featured": true,

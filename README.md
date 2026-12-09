@@ -1,16 +1,17 @@
 # SkyConnect · Tienda Online
 
-Landing page académica de una tienda de tecnología en Paraguay.
+Landing page académica para una tienda de tecnología en Ciudad del Este, Paraguay.
 
-## Sitio publicado
+## Catálogo
 
-https://skyconnect-tienda-online.vercel.app
+La página presenta 34 productos: 13 celulares, 8 notebooks, 4 tablets y 9 accesorios. Incluye descripción general, ficha técnica, precio referencial en guaraníes e imágenes de producto. Precios y disponibilidad deben confirmarse por WhatsApp.
 
-## Contenido
+## Documentación
 
-- `index.html` y `productos.json`: sitio estático y catálogo de 29 productos.
-- `assets/productos/`: fotografías referenciales utilizadas por la página.
-- `logo-skyconnect.svg`: logotipo personalizado.
-- `documentacion/`: SRS final en PDF, Word y Markdown; referencias de precios e imágenes.
+En `documentacion/` se entrega el SRS en Markdown, Word y PDF, junto con las referencias consultadas para las imágenes y los precios. La versión final del SRS es v1.8 y contempla requisitos funcionales y no funcionales, privacidad, seguridad, criterios de aceptación y casos de verificación manual.
 
-La página puede abrirse directamente como archivo o publicarse como sitio estático en Vercel. No usa backend, carrito ni pago online. Los precios y la disponibilidad se consultan por WhatsApp.
+## Sitio
+
+Proyecto estático: `index.html`, `productos.json`, `assets/productos/` y `logo-skyconnect.svg`. No procesa pagos ni almacena datos de clientes; las consultas se realizan por WhatsApp. El pago se coordina en tienda según los medios descritos en la landing.
+
+Fecha de entrega académica: 9 de diciembre de 2026.

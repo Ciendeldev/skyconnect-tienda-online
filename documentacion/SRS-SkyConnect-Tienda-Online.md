@@ -3,7 +3,7 @@
 **Asignatura:** Computación Gráfica · **Trabajo práctico:** SRS sitio web · SkyConnect
 **Autora:** Cielo Monserrat Medina Giménez · **Modalidad:** Individual  
 **Fecha de elaboración:** 1 de diciembre de 2026 · **Última revisión:** 8 de diciembre de 2026 · **Fecha de entrega:** 9 de diciembre de 2026  
-**Versión:** 1.7 · **Estado:** Documento de requisitos del proyecto SkyConnect.
+**Versión:** 1.8 · **Estado:** Documento de requisitos del proyecto SkyConnect.
 
 ## Resumen
 
@@ -23,6 +23,7 @@ El producto es informativo. No incluye carrito, checkout, pago en línea, cuenta
 | 1.5 | 08/12/2026 | Cielo Monserrat Medina Giménez | Actualización de precios con referencias de Ciudad del Este y revisión de la identidad del proyecto |
 | 1.6 | 08/12/2026 | Cielo Monserrat Medina Giménez | Confirmación de la fecha de entrega para el 09/12/2026 |
 | 1.7 | 08/12/2026 | Cielo Monserrat Medina Giménez | Publicación de la landing en Vercel y registro de la URL de producción |
+| 1.8 | 08/12/2026 | Cielo Monserrat Medina Giménez | Ampliación de Redmi y POCO; requisitos de seguridad y protocolo de verificación funcional, visual, de privacidad y de enlaces |
 
 ## 1. Introducción
 
@@ -32,7 +33,7 @@ Este SRS define requisitos comprobables para diseñar, construir y evaluar la la
 
 ### 1.2 Alcance del producto
 
-Sitio en español, adaptable a móviles y computadoras, estructurado como una página con navegación a Inicio, Destacados, Productos, Servicios, FAQ y Contacto. Permitirá explorar un catálogo de 29 registros en cuatro categorías, buscar y filtrar productos, abrir una ficha ampliada con imagen completa, especificaciones y consulta por WhatsApp. Se presentarán condiciones comerciales, ubicación y formas de contacto de datos.md.
+Sitio en español, adaptable a móviles y computadoras, estructurado como una página con navegación a Inicio, Destacados, Productos, Servicios, FAQ y Contacto. Permitirá explorar un catálogo de 34 registros en cuatro categorías, incluidos tres modelos Redmi y tres POCO, buscar y filtrar productos, abrir una ficha ampliada con imagen completa, especificaciones y consulta por WhatsApp. Se presentarán condiciones comerciales, ubicación y formas de contacto de datos.md.
 
 La información comercial y funcional de base se adaptó a la identidad SkyConnect elegida por la estudiante; el número de WhatsApp 0994 222 542 fue proporcionado por ella. REDMAGIC 11 Pro se incorporó como producto solicitado; su ficha usa la variante de referencia 16 GB/512 GB y un precio derivado de publicaciones locales. Las fotos son referenciales y no confirman por sí solas la variante, disponibilidad o precio. La entrega incluye la landing ejecutable, productos.json, logo, imágenes del catálogo y sus fuentes.
 
@@ -56,7 +57,7 @@ La identidad aprobada para la página es “SkyConnect · Tienda Online”. La i
 2. Campus Virtual UNISAL, Computación Gráfica, enunciado “SRS sitio web”, sesión 6071: objetivo, estructura mínima, formatos aceptados y extensión orientativa de 8–15 páginas.
 3. Materiales entregados del curso: CompGraf-01_B-Fundamentos-de-la-Ingenieria-Web; CompGraf-20260909-ISO_9241-11_Usabilidad; CompGraf-20260909-Modelado_Web_CRUD_PHP_MySQL; CompGraf-20260819-HTML_DOM_Clase_Universitaria; CompGraf-20260819-Web_Components_Clase_Universitaria y CompGraf-20260812-JavaScript_Desarrollo_Web. Apoyo didáctico de interfaz y desarrollo; no son fuentes de hechos comerciales.
 4. El enunciado recomienda orientación IEEE 830 o ISO/IEC/IEEE 29148. La estructura usa requisitos identificados y verificables, sin reclamar certificación o conformidad normativa completa.
-5. fuentes-imagenes.md: procedencia de las 29 fotos fuente locales referenciales con 20 copias normalizadas para tarjetas; no es fuente de precios, stock o disponibilidad.
+5. fuentes-imagenes.md: procedencia de las 34 fotos fuente locales referenciales con 25 versiones normalizadas para tarjetas; no es fuente de precios, stock o disponibilidad.
 6. fuentes-precios-CDE.md: referencias de precios contrastadas con listados de comercios y comparadores de Ciudad del Este, consulta del 8 de diciembre de 2026; las aproximaciones y sus límites se explicitan en el archivo.
 7. Apple, “iPhone 17 — Technical Specifications”: https://www.apple.com/iphone-17/specs/; referencia de pantalla, almacenamiento y cámaras de la ficha PEP-CEL-005.
 
@@ -88,7 +89,7 @@ No se requieren cuentas ni autenticación.
 ### 2.3 Funciones del producto
 
 - Presentar identidad, eslogan y llamados a la acción.
-- Mostrar siete destacados y 29 productos: ocho celulares, ocho notebooks, cuatro tablets y nueve accesorios.
+- Mostrar siete destacados y 34 productos: 13 celulares (incluye tres Redmi y tres POCO), ocho notebooks, cuatro tablets y nueve accesorios.
 - Filtrar por categoría; buscar por SKU, marca, modelo y descripción; abrir ficha detallada y ampliar imagen.
 - Mostrar promociones, razones para elegir el negocio, garantía, pagos, envíos, cambios/devoluciones y FAQ.
 - No publicar testimonios: el archivo fuente los identifica explícitamente como inventados.
@@ -105,7 +106,7 @@ La landing funciona como una página estática en navegadores modernos de escrit
 - Precios referenciales en guaraníes, ajustados según referencias de Ciudad del Este y sujetos a confirmación por WhatsApp. Se muestran en PYG; la tienda acepta guaraníes, dólares y reales, y la cotización aplicable se confirma al pagar.
 - No mostrar cantidades ni alertas de “últimas unidades”; la disponibilidad se confirma por WhatsApp.
 - La reserva se solicita por WhatsApp indicando nombre y SKU, por 24 horas sin cargo; no se registra ni confirma en la página.
-- Las imágenes se sirven desde 29 archivos fuente y 20 versiones normalizadas para evitar bloqueos de enlaces externos. Se identifican como referenciales y su procedencia se registra en fuentes-imagenes.md.
+- Las imágenes se sirven desde 34 archivos fuente y 25 versiones normalizadas para evitar bloqueos de enlaces externos. Se identifican como referenciales y su procedencia se registra en fuentes-imagenes.md.
 - No están definidos hosting, dominio, analítica, cotizador USD real, políticas para operación comercial o sistema de inventario; quedan fuera de alcance.
 - WhatsApp, mapas y Google Fonts dependen de servicios externos. Se asume navegador moderno y, para abrirlos, conexión a internet.
 
@@ -139,7 +140,7 @@ WhatsApp: 0994 222 542; mensaje de producto: “¡Hola! ¿Tenés disponible el [
 | RF-01 | Mostrar el logotipo personalizado de SkyConnect: letra C abierta con un punto celeste centrado, nombre y descriptor Tienda Online; sin aviso académico en la interfaz pública. |
 | RF-02 | Mostrar navegación a Inicio, Destacados, Productos, Servicios, FAQ y Contacto, con enlaces funcionales. |
 | RF-03 | El hero debe incluir título, subtítulo, foto de producto y CTA “Ver productos” / “Consultar por WhatsApp”. |
-| RF-04 | Mostrar 29 registros con categoría, marca/modelo, detalle, SKU y precio de referencia en PYG; REDMAGIC 11 Pro corresponde a la variante de referencia 16 GB/512 GB. |
+| RF-04 | Mostrar 34 registros con categoría, marca/modelo, detalle, SKU y precio de referencia en PYG; incluir tres Redmi (Note 15, Note 15 Pro y Note 15 Pro+) y tres POCO (F8 Pro, F8 Ultra y X8 Pro), además de la variante REDMAGIC 11 Pro 16 GB/512 GB. |
 | RF-05 | Destacados debe contener exactamente los siete productos marcados Sí. |
 | RF-06 | Filtrar por Todos, Celulares, Notebooks, Tablets y Accesorios sin recarga. |
 | RF-07 | Buscar por SKU, marca, modelo o descripción; filtro y búsqueda deben combinarse. |
@@ -156,7 +157,7 @@ WhatsApp: 0994 222 542; mensaje de producto: “¡Hola! ¿Tenés disponible el [
 | RF-18 | Incluir SEO title, meta description y Open Graph title de SkyConnect. |
 | RF-19 | No implementar carrito, checkout, pagos, autenticación, inventario en vivo ni reserva automática. |
 | RF-20 | Mantener textos y catálogo legibles si falla un servicio externo. |
-| RF-21 | Mostrar fotos referenciales guardadas localmente en 29 fuentes y 20 versiones normalizadas incluidas en la entrega, con texto alternativo; conservar el producto visible si un archivo no carga. |
+| RF-21 | Mostrar fotos referenciales guardadas localmente en 34 fuentes y 25 versiones normalizadas incluidas en la entrega, con texto alternativo; conservar el producto visible si un archivo no carga. |
 | RF-22 | Usar el logotipo personalizado de SkyConnect y la paleta azul/celeste. |
 
 ## 5. Requisitos no funcionales
@@ -168,12 +169,15 @@ Las metas de esta sección son propuestas para el ejercicio, no datos de la empr
 | RNF-01 | Adaptabilidad | A 360, 768, 1024 y 1440 px no debe haber desplazamiento horizontal; tarjetas y controles deben seguir usables. |
 | RNF-02 | Usabilidad | Búsqueda y filtros deben operar con teclado y toque; controles con foco perceptible y rótulos. |
 | RNF-03 | Accesibilidad | HTML semántico, jerarquía de encabezados, texto alternativo informativo; no depender solo del color. |
-| RNF-04 | Rendimiento | Meta propuesta: representar los 29 registros en menos de un segundo después de cargar el script. |
+| RNF-04 | Rendimiento | Meta propuesta: representar los 34 registros en menos de un segundo después de cargar el script. |
 | RNF-05 | Compatibilidad | Operar en navegadores modernos de escritorio y móvil con HTML/CSS/JavaScript estándar. |
-| RNF-06 | Integridad | 29 registros, SKU únicos, cuatro categorías y siete destacados; precios iguales a productos.json. |
+| RNF-06 | Integridad | 34 registros, SKU únicos, cuatro categorías, 13 celulares, ocho notebooks, cuatro tablets, nueve accesorios y siete destacados; precios iguales a productos.json. |
 | RNF-07 | Mantenibilidad | Mantener contenido, estilo, comportamiento y catálogo en archivos identificables. |
 | RNF-08 | Privacidad | No almacenar búsquedas ni recoger información en formularios; visitante decide si envía datos por WhatsApp. |
-| RNF-09 | Seguridad de enlaces | Abrir links externos de forma que no puedan controlar la página de origen. |
+| RNF-09 | Seguridad de enlaces | Los enlaces abiertos en otra pestaña deben usar `rel="noopener noreferrer"`; el dominio y mensaje de WhatsApp deben estar codificados y no enviar mensajes automáticamente. |
+| RNF-11 | Transporte seguro | La publicación debe cargar por HTTPS válido y no introducir recursos activos por HTTP. |
+| RNF-12 | Privacidad y datos | No guardar búsquedas, recopilar datos personales, crear cookies ni enviar analítica; abrir WhatsApp/mapa sólo tras acción del visitante. |
+| RNF-13 | Superficie de ataque | Mantener la aplicación como sitio estático sin credenciales, backend, formularios, pagos ni almacenamiento sensible; no interpretar la búsqueda como HTML. |
 | RNF-10 | SEO | Incluir metadatos, encabezados semánticos y contenido en español. |
 
 ## 6. Casos de uso
@@ -186,11 +190,30 @@ Las metas de esta sección son propuestas para el ejercicio, no datos de la empr
 | CU-04 Revisar políticas | Visitante abre Servicios o FAQ. | Ve condiciones de garantía, pagos, envíos y devoluciones. |
 | CU-05 Ubicar el local | Visitante selecciona enlace de mapa en Contacto. | Se abre mapa con coordenadas aproximadas. |
 
+### 6.1 Protocolo de verificación y pruebas de aceptación
+
+Las pruebas son manuales y observables, apropiadas para una landing estática. Se ejecutan en una versión publicada de revisión, en navegadores modernos de escritorio y móvil. El evaluador registra resultado (Aprobada/Fallida), fecha, navegador, ancho de pantalla y observación. Las pruebas de WhatsApp se detienen antes de enviar mensajes. No se simulan compras ni pagos.
+
+| ID | Área / requisitos | Procedimiento | Resultado esperado |
+|---|---|---|---|
+| T-01 | Navegación · RF-02 | Activar cada enlace del menú y los CTA de secciones. | Cada enlace lleva a la sección correcta; el menú móvil abre/cierra y conserva acceso por teclado. |
+| T-02 | Catálogo · RF-04–06, RNF-06 | Contar resultados y filtrar por categoría; comprobar siete destacados. | 34 productos: 13 celulares, 8 notebooks, 4 tablets y 9 accesorios; siete destacados; categorías actualizan resultados sin recargar. |
+| T-03 | Búsqueda · RF-07–08 | Buscar por SKU, marca y modelo; combinar texto y categoría; buscar una cadena inexistente. | Coincidencias y contador correctos; filtros combinados; mensaje visible cuando no hay resultados. |
+| T-04 | Ficha · RF-09 | Abrir varias fichas, incluido REDMAGIC 11 Pro y los cinco modelos nuevos; revisar foto, descripción y tabla. | Imagen completa; título “Descripción general” precede a “Especificaciones”; configuración y valores coinciden con el catálogo; precio y SKU visibles. |
+| T-05 | WhatsApp · RF-10, RNF-09 | Activar consulta desde tarjeta y ficha; inspeccionar dirección/mensaje sin enviarlo. | Abre `api.whatsapp.com` con teléfono 595994222542 y producto correcto; mensaje legible, codificado y no enviado automáticamente. |
+| T-06 | Imágenes · RF-21 | Abrir tarjetas y ampliación de las 34 fotos; forzar el fallo de una copia en ambiente local de revisión. | Mismo marco y `object-fit: contain`; foto sin recorte; las demás siguen cargando; el fallo muestra alternativa comprensible y no rompe la ficha. |
+| T-07 | Integridad · RNF-06 | Comparar productos.json con JSON embebido en index.html; contar SKUs, precios y rutas de imagen. | Copias iguales; 34 SKU no vacíos y únicos; cada producto electrónico tiene precio, descripción general, al menos cinco especificaciones e imagen local; los accesorios conservan precio, detalle y sus especificaciones disponibles; todas las rutas locales existen. |
+| T-08 | Adaptabilidad · RNF-01 | Revisar anchos 360, 768, 1024 y 1440 px y el modal de detalle. | Sin desbordamiento horizontal, solapamientos ni controles inaccesibles; imagen y tabla se ajustan al ancho. |
+| T-09 | Teclado y accesibilidad · RNF-02–03 | Recorrer con Tab/Shift+Tab, abrir controles, cerrar diálogo con Escape y comprobar foco/alt. | Orden de foco lógico, foco visible, botones etiquetados, encabezados semánticos y textos alternativos presentes. |
+| T-10 | Seguridad y privacidad · RNF-09, RNF-11–13 | Inspeccionar enlaces externos, consola, almacenamiento local, cookies, formularios y solicitudes de red. | Enlaces externos seguros; HTTPS sin contenido mixto; no hay formularios, cookies, almacenamiento persistente, analítica ni solicitud inesperada de datos. |
+| T-11 | Dependencias externas · RF-20 | Bloquear Google Fonts y simular que WhatsApp/mapas no responden. | Texto y catálogo siguen legibles; se conserva tipografía alternativa; el fallo externo no oculta el contenido local. |
+| T-12 | Producción · RNF-11 | Abrir URL Vercel en navegador moderno y verificar certificado HTTPS y carga de recursos locales. | Certificado válido, página e imágenes disponibles por HTTPS y sin errores de recurso que impidan consultar el catálogo. |
+
 ## 7. Criterios de aceptación
 
 1. Documento SRS en español con introducción, alcance, definiciones, referencias, descripción, RF/RNF, restricciones, supuestos, aceptación y apéndices.
 2. La página no muestra avisos académicos ni testimonios de ejemplo; conserva navegación funcional a las secciones publicadas.
-3. Hay 29 artículos: 8 celulares, 8 notebooks, 4 tablets y 9 accesorios; SKU único y precios coincidentes con productos.json.
+3. Hay 34 artículos: 13 celulares (tres Redmi y tres POCO), 8 notebooks, 4 tablets y 9 accesorios; SKU único y precios coincidentes con productos.json.
 4. Destacados contiene exactamente siete productos marcados Sí.
 5. Búsqueda por SKU encuentra el producto; búsqueda y filtro se combinan; una búsqueda vacía muestra estado sin resultados.
 6. WhatsApp recibe el modelo consultado en un mensaje breve y requiere acción del visitante; no hay compra ni reserva automática.
@@ -198,9 +221,13 @@ Las metas de esta sección son propuestas para el ejercicio, no datos de la empr
 8. No hay avisos académicos ni testimonios publicados; no aparece RUC.
 9. A 360 y 1440 px no hay desbordamiento horizontal ni controles superpuestos.
 10. Ante fallo de fuentes o servicios externos, texto y catálogo siguen visibles.
-11. Las 29 fichas cargan sus fotos fuente locales referenciales con 20 copias normalizadas para tarjetas; tarjetas con proporción común y producto sin recorte. Si un archivo no carga, ficha y descripción continúan visibles.
+11. Las 34 fichas cargan sus fotos fuente locales referenciales con 25 versiones normalizadas para tarjetas; tarjetas con proporción común y producto sin recorte. Si un archivo no carga, ficha y descripción continúan visibles.
 12. Al abrir “Ver detalles”, se presenta la foto completa y, debajo de la imagen, una sección visible “Descripción” con contexto del producto; a continuación aparece la tabla “Especificaciones”. El diálogo permite ampliar la foto y se adapta a móvil.
 13. La ficha PEP-CEL-005 corresponde a iPhone 17 y su foto muestra el mismo modelo; pantalla, almacenamiento y cámaras se describen según la ficha técnica oficial.
+14. El catálogo embebido y productos.json contienen los mismos 34 productos, 13 celulares (tres Redmi y tres POCO), ocho notebooks, cuatro tablets y nueve accesorios; los SKU son únicos y las siete tarjetas destacadas coinciden.
+15. Las consultas externas abren el producto adecuado con enlace seguro; no se envía WhatsApp sin acción final del visitante.
+16. La página carga por HTTPS sin recursos activos inseguros y no crea cookies, almacenamiento persistente, formularios ni solicitudes de analítica.
+17. Las pruebas T-01 a T-12 se registran con resultado y ambiente de revisión; las fallidas se corrigen o se documentan antes de la entrega final.
 
 ## 8. Trazabilidad
 
@@ -218,7 +245,7 @@ Las metas de esta sección son propuestas para el ejercicio, no datos de la empr
 
 ### A. Catálogo
 
-El archivo productos.json acompaña la página como copia estructurada; los mismos 29 registros están embebidos en index.html para su apertura directa: SKU, categoría, marca, modelo, detalle, precio PYG, destacado e imagen referencial con texto alternativo. La distribución es 8 celulares, 8 notebooks/todo-en-uno, 4 tablets y 9 accesorios.
+El archivo productos.json acompaña la página como copia estructurada; los mismos 34 registros están embebidos en index.html para su apertura directa: SKU, categoría, marca, modelo, descripción, especificaciones, precio PYG, destacado e imagen referencial con texto alternativo. La distribución es 13 celulares (incluidos tres Redmi y tres POCO), 8 notebooks/todo-en-uno, 4 tablets y 9 accesorios.
 
 ### B. Contacto y SEO
 
@@ -235,42 +262,47 @@ La estudiante eligió Vercel como alojamiento estático gratuito. La landing se 
 
 ## Apéndice D. Catálogo completo de productos
 
-Los productos reproducen el catálogo de datos.md para esta especificación. Los precios se actualizaron como referencias del mercado de Ciudad del Este el 8 de diciembre de 2026; la metodología y las aproximaciones están en fuentes-precios-CDE.md.
+El catálogo toma como base datos.md y recoge las modificaciones solicitadas para la landing. Los requisitos y fotografías se detallan en productos.json y fuentes-imagenes.md; los precios de referencia y su método, en fuentes-precios-CDE.md.
 
-| SKU | Categoría | Producto | Detalle | Precio Gs. | Destacado |
-|---|---|---|---|---:|---:|---|
-| PEP-CEL-001 | Celulares | Samsung Galaxy S26 Ultra 5G | 12 GB RAM / 512 GB / pantalla 6.9 pulgadas / 200 MP | 8.080.000 | Sí |
-| PEP-CEL-002 | Celulares | Samsung Galaxy S26 5G | 12 GB RAM / 256 GB / pantalla 6.3 pulgadas | 5.230.000 | Sí |
-| PEP-CEL-003 | Celulares | Samsung Galaxy S25 5G | 12 GB RAM / 256 GB / pantalla 6.2 pulgadas | 4.450.000 | No |
-| PEP-CEL-004 | Celulares | Apple iPhone 18 Pro Max | 256 GB / pantalla 6.9 pulgadas | 9.600.000 | Sí |
-| PEP-CEL-005 | Celulares | Apple iPhone 17 | A19 / 256 GB / pantalla OLED de 6.3 pulgadas / cámara dual de 48 MP / cámara frontal Center Stage de 18 MP / 5G | 6.200.000 | No |
-| PEP-CEL-006 | Celulares | Xiaomi Redmi Note 15 | 8 GB RAM / 256 GB / pantalla AMOLED 6.7 pulgadas / 108 MP | 1.500.000 | Sí |
-| PEP-CEL-007 | Celulares | REDMAGIC 11 Pro | 16 GB RAM / 512 GB; precio referencial | 7.440.000 | No |
-| PEP-CEL-008 | Celulares | Honor X7c | 8 GB RAM / 128 GB / pantalla 6.8 pulgadas / batería 5.200 mAh | 1.190.000 | No |
-| PEP-NOT-001 | Notebooks | HP 15-fd0 Core i5 | 15.6 pulgadas / i5-1335U / 16 GB / SSD 512 GB | 3.950.000 | Sí |
-| PEP-NOT-002 | Notebooks | HP 17-cn0 Core i5 | 17.3 pulgadas / i5-1235U / 8 GB / SSD 512 GB | 4.250.000 | No |
-| PEP-NOT-003 | Notebooks | HP All-in-One 21.5 | PC todo en uno 21.5 pulgadas / i3 / 8 GB / SSD 256 GB | 3.450.000 | No |
-| PEP-NOT-004 | Notebooks | Acer Aspire 5 Core i5 | 15.6 pulgadas / i5-1335U / 8 GB / SSD 512 GB | 3.450.000 | No |
-| PEP-NOT-005 | Notebooks | Acer Aspire 3 Core i3 | 15.6 pulgadas / i3-N305 / 8 GB / SSD 256 GB | 2.900.000 | No |
-| PEP-NOT-006 | Notebooks | Acer Nitro V 15 Gamer | 15.6 pulgadas / i5-13420H / 16 GB / RTX 2050 / SSD 512 GB | 7.300.000 | Sí |
-| PEP-NOT-007 | Notebooks | Dell Inspiron 15 3520 | 15.6 pulgadas / i5-1235U / 8 GB / SSD 512 GB | 3.900.000 | No |
-| PEP-NOT-008 | Notebooks | Dell Inspiron 17 Core i7 | 17.3 pulgadas / i7-1355U / 16 GB / SSD 512 GB | 5.800.000 | No |
-| PEP-TAB-001 | Tablets | Samsung Galaxy Tab A11 | 8.7 pulgadas / 4 GB / 64 GB | 950.000 | No |
-| PEP-TAB-002 | Tablets | Samsung Galaxy Tab S10 FE | 10.9 pulgadas / 8 GB / 128 GB / con S Pen | 3.050.000 | No |
-| PEP-TAB-003 | Tablets | Apple iPad 11 (A16) | 11 pulgadas / 128 GB | 2.980.000 | No |
-| PEP-TAB-004 | Tablets | Xiaomi Redmi Pad SE | 11 pulgadas / 6 GB / 128 GB | 1.100.000 | Sí |
-| PEP-ACC-001 | Accesorios | Accesorios Cargador USB-C 25W | carga rápida, compatible Samsung / Xiaomi | 115.000 | No |
-| PEP-ACC-002 | Accesorios | Accesorios Power bank 20.000 mAh | 2 salidas USB / 1 USB-C / linterna | 220.000 | No |
-| PEP-ACC-003 | Accesorios | Accesorios Auriculares TWS Pro | Bluetooth 5.3 / estuche de carga | 150.000 | No |
-| PEP-ACC-004 | Accesorios | Accesorios Smartwatch Fit 2 | pantalla 1.85 pulgadas / llamadas / pulsómetro | 350.000 | No |
-| PEP-ACC-005 | Accesorios | Accesorios Mouse inalámbrico | 2.4 GHz / USB / 3 botones | 85.000 | No |
-| PEP-ACC-006 | Accesorios | Accesorios Mochila porta notebook | hasta 17 pulgadas / impermeable | 185.000 | No |
-| PEP-ACC-007 | Accesorios | Accesorios MicroSD 128 GB | clase 10 / adaptador incluido | 125.000 | No |
-| PEP-ACC-008 | Accesorios | Accesorios Cable USB-C a USB-C | 1 metro / 60W | 40.000 | No |
-| PEP-ACC-009 | Accesorios | Accesorios Fundas y vidrios templados | varios modelos, consultar disponibilidad | 65.000 | No |
+| SKU | Categoría | Producto | Precio referencial |
+|---|---|---|---:|
+| PEP-CEL-001 | Celulares | Samsung Galaxy S26 Ultra 5G | Gs. 8.080.000 |
+| PEP-CEL-002 | Celulares | Samsung Galaxy S26 5G | Gs. 5.230.000 |
+| PEP-CEL-003 | Celulares | Samsung Galaxy S25 5G | Gs. 4.450.000 |
+| PEP-CEL-004 | Celulares | Apple iPhone 18 Pro Max | Gs. 9.600.000 |
+| PEP-CEL-005 | Celulares | Apple iPhone 17 | Gs. 6.200.000 |
+| PEP-CEL-006 | Celulares | Xiaomi Redmi Note 15 | Gs. 1.500.000 |
+| PEP-CEL-007 | Celulares | REDMAGIC 11 Pro | Gs. 7.440.000 |
+| PEP-CEL-008 | Celulares | Honor X7c | Gs. 1.190.000 |
+| PEP-CEL-009 | Celulares | Xiaomi Redmi Note 15 Pro 5G | Gs. 2.345.000 |
+| PEP-CEL-010 | Celulares | Xiaomi Redmi Note 15 Pro+ 5G | Gs. 2.916.000 |
+| PEP-CEL-011 | Celulares | POCO F8 Pro 5G | Gs. 3.620.000 |
+| PEP-CEL-012 | Celulares | POCO F8 Ultra 5G | Gs. 4.946.000 |
+| PEP-CEL-013 | Celulares | POCO X8 Pro 5G | Gs. 2.859.000 |
+| PEP-NOT-001 | Notebooks | HP 15-fd0 Core i5 | Gs. 3.950.000 |
+| PEP-NOT-002 | Notebooks | HP 17-cn0 Core i5 | Gs. 4.250.000 |
+| PEP-NOT-003 | Notebooks | HP All-in-One 21.5 | Gs. 3.450.000 |
+| PEP-NOT-004 | Notebooks | Acer Aspire 5 Core i5 | Gs. 3.450.000 |
+| PEP-NOT-005 | Notebooks | Acer Aspire 3 Core i3 | Gs. 2.900.000 |
+| PEP-NOT-006 | Notebooks | Acer Nitro V 15 Gamer | Gs. 7.300.000 |
+| PEP-NOT-007 | Notebooks | Dell Inspiron 15 3520 | Gs. 3.900.000 |
+| PEP-NOT-008 | Notebooks | Dell Inspiron 17 Core i7 | Gs. 5.800.000 |
+| PEP-TAB-001 | Tablets | Samsung Galaxy Tab A11 | Gs. 950.000 |
+| PEP-TAB-002 | Tablets | Samsung Galaxy Tab S10 FE | Gs. 3.050.000 |
+| PEP-TAB-003 | Tablets | Apple iPad 11 (A16) | Gs. 2.980.000 |
+| PEP-TAB-004 | Tablets | Xiaomi Redmi Pad SE | Gs. 1.100.000 |
+| PEP-ACC-001 | Accesorios | Cargador USB-C 25W | Gs. 115.000 |
+| PEP-ACC-002 | Accesorios | Power bank 20.000 mAh | Gs. 220.000 |
+| PEP-ACC-003 | Accesorios | Auriculares TWS Pro | Gs. 150.000 |
+| PEP-ACC-004 | Accesorios | Smartwatch Fit 2 | Gs. 350.000 |
+| PEP-ACC-005 | Accesorios | Mouse inalámbrico | Gs. 85.000 |
+| PEP-ACC-006 | Accesorios | Mochila porta notebook | Gs. 185.000 |
+| PEP-ACC-007 | Accesorios | MicroSD 128 GB | Gs. 125.000 |
+| PEP-ACC-008 | Accesorios | Cable USB-C a USB-C | Gs. 40.000 |
+| PEP-ACC-009 | Accesorios | Fundas y vidrios templados | Gs. 65.000 |
 
 ## Apéndice E. Imágenes y alojamiento
-Las 29 fichas cargan fotografías locales desde assets/productos/, sin depender de hotlinks. La publicación en producción está disponible en https://skyconnect-tienda-online.vercel.app; las imágenes responden desde el mismo alojamiento y sus rutas conservan la estructura assets/productos/. Las fotos son referenciales y su procedencia se documenta en fuentes-imagenes.md. La URL de producción no configura un dominio propio.
+Las 34 fichas cargan fotografías locales desde assets/productos/, sin depender de hotlinks. La publicación en producción está disponible en https://skyconnect-tienda-online.vercel.app; las imágenes responden desde el mismo alojamiento y sus rutas conservan la estructura assets/productos/. Las fotos son referenciales y su procedencia se documenta en fuentes-imagenes.md. La URL de producción no configura un dominio propio.
 
 **Fin del SRS.**
 
