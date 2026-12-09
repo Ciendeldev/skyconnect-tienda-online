@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-09T16:21:02.380Z",
+  "fecha": "2026-12-09T16:43:35.016Z",
   "navegador": "158.0.8127.108",
   "entornos": {
     "local": {
@@ -51,7 +51,7 @@
           "id": "A8",
           "requisito": "Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y © 2026",
           "ok": true,
-          "evidencia": "formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes www.instagram.com, www.facebook.com, www.tiktok.com; RUC 80123456-7; © 2026 sí"
+          "evidencia": "formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes @skyconnect Instagram, SkyConnect Facebook, @skyconnect TikTok (sin enlace, perfiles ilustrativos); RUC 80123456-7; © 2026 sí"
         },
         {
           "id": "B1",
@@ -99,7 +99,7 @@
           "id": "B6",
           "requisito": "Código propio, ordenado e indentado, con nombres claros",
           "ok": true,
-          "evidencia": "index.html 785 líneas, styles.css 2998, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN"
+          "evidencia": "index.html 786 líneas, styles.css 2990, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN"
         },
         {
           "id": "C",
@@ -242,7 +242,7 @@
           "id": "A8",
           "requisito": "Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y © 2026",
           "ok": true,
-          "evidencia": "formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes www.instagram.com, www.facebook.com, www.tiktok.com; RUC 80123456-7; © 2026 sí"
+          "evidencia": "formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes @skyconnect Instagram, SkyConnect Facebook, @skyconnect TikTok (sin enlace, perfiles ilustrativos); RUC 80123456-7; © 2026 sí"
         },
         {
           "id": "B1",
@@ -290,7 +290,7 @@
           "id": "B6",
           "requisito": "Código propio, ordenado e indentado, con nombres claros",
           "ok": true,
-          "evidencia": "index.html 785 líneas, styles.css 2998, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN"
+          "evidencia": "index.html 786 líneas, styles.css 2990, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN"
         },
         {
           "id": "C",

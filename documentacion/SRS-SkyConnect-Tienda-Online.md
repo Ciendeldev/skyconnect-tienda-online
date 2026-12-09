@@ -111,7 +111,7 @@ No se requieren cuentas ni autenticación.
 - Mostrar promociones, razones para elegir el negocio, garantía, pagos, envíos, cambios/devoluciones y FAQ.
 - Mostrar tres testimonios de clientes con nombre y ciudad.
 - Mostrar WhatsApp, teléfono fijo, correo, horario, ubicación y mapa aproximado, y un formulario de contacto (nombre, correo y mensaje) con validación y mensajes de error o de éxito.
-- Mostrar en el pie redes sociales, correo, RUC y 2026.
+- Mostrar en el pie redes sociales, correo, RUC y © 2026.
 
 ### 2.4 Entorno operativo
 
@@ -203,7 +203,7 @@ Paleta del enunciado: azul primario #1D4ED8, naranja de acento #F59E0B, fondo cl
 
 ### 3.2 Interfaces externas y datos
 
-WhatsApp: 0994 222 542; mensaje de producto: «¡Hola SkyConnect! Me interesa el [marca/modelo] ([SKU]). ¿Está disponible?», acompañado de emojis. Correo: skyconnect.ventas@gmail.com. Formulario: envío POST en formato JSON a https://api.web3forms.com/submit con una clave de acceso pública; el servicio reenvía nombre, correo y mensaje al correo de la tienda, que puede responder directamente al visitante. Teléfono fijo ilustrativo: (061) 512 345. Redes ilustrativas: Instagram y TikTok @skyconnect; Facebook SkyConnect.
+WhatsApp: 0994 222 542; mensaje de producto: «¡Hola SkyConnect! Me interesa el [marca/modelo] ([SKU]). ¿Está disponible?», acompañado de emojis. Correo: skyconnect.ventas@gmail.com. Formulario: envío POST en formato JSON a https://api.web3forms.com/submit con una clave de acceso pública; el servicio reenvía nombre, correo y mensaje al correo de la tienda, que puede responder directamente al visitante. Teléfono fijo ilustrativo: (061) 512 345, sin enlace. Redes ilustrativas, mostradas sin enlace porque las cuentas son ficticias: Instagram y TikTok @skyconnect; Facebook SkyConnect.
 
 ### 3.3 Reglas de negocio
 
@@ -238,7 +238,7 @@ WhatsApp: 0994 222 542; mensaje de producto: «¡Hola SkyConnect! Me interesa el
 | RF-14 | Mostrar tres testimonios con nombre y ciudad de cada persona: Marcos R. (Hernandarias), Camila D. (Minga Guazú) y Luis A. (Encarnación). |
 | RF-15 | Mostrar FAQ de envíos, IVA/factura, medios de pago, monedas aceptadas, garantía y reserva. |
 | RF-16 | Mostrar ubicación en Galería Jebai Center, microcentro de Ciudad del Este, teléfono y WhatsApp 0994 222 542, correo skyconnect.ventas@gmail.com, horario y enlace de mapa aproximado, junto a un formulario con nombre, correo electrónico y mensaje. |
-| RF-17 | Mostrar en el pie redes sociales, secciones, contacto (dirección, WhatsApp, teléfono fijo y correo), horario, RUC 80123456-7 y el aviso 2026 SkyConnect S.R.L. |
+| RF-17 | Mostrar en el pie redes sociales, secciones, contacto (dirección, WhatsApp, teléfono fijo y correo), horario, RUC 80123456-7 y el aviso © 2026 SkyConnect S.R.L. Las redes sociales y el teléfono fijo son ilustrativos y se muestran sin enlace. |
 | RF-18 | Incluir SEO title, meta description y Open Graph title de SkyConnect. |
 | RF-19 | No implementar carrito, checkout, pagos, autenticación, inventario en vivo ni reserva automática. |
 | RF-20 | Mantener textos y catálogo legibles si falla un servicio externo. |
@@ -337,7 +337,7 @@ Cumplimiento del enunciado del examen final:
 | A5 | Servicios #servicios: 4 razones más garantía, medios de pago y envíos | Aprobada | Aprobada |
 | A6 | Testimonios #testimonios: 3 testimonios con nombre y ciudad | Aprobada | Aprobada |
 | A7 | Preguntas frecuentes #faq: 5 preguntas | Aprobada | Aprobada |
-| A8 | Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y 2026 | Aprobada | Aprobada |
+| A8 | Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y © 2026 | Aprobada | Aprobada |
 | B1 | index.html único con HTML5 semántico, title, meta description y viewport | Aprobada | Aprobada |
 | B2 | css/styles.css externo con la paleta, Poppins/Inter y Flexbox/Grid, sin CSS en línea | Aprobada | Aprobada |
 | B3 | Responsive: media query max-width 768px que adapta menú, tarjetas y secciones | Aprobada | Aprobada |
@@ -401,7 +401,7 @@ Estas pruebas encontraron y permitieron corregir: un producto dañado que deten�
 5. Búsqueda por SKU encuentra el producto; búsqueda y filtro se combinan; una búsqueda vacía muestra estado sin resultados.
 6. WhatsApp recibe el modelo consultado en un mensaje breve y requiere acción del visitante; no hay compra ni reserva automática.
 7. Contacto, horario, promociones, garantías, pagos, entregas y cambios coinciden con los datos acordados por la responsable. Los medios de pago son transferencia bancaria; QR o efectivo al retirar. Se aceptan guaraníes, dólares y reales, con cotización confirmada al pagar.
-8. Se muestran tres testimonios con nombre y ciudad; el pie incluye redes sociales, correo, RUC 80123456-7 y 2026 SkyConnect S.R.L.
+8. Se muestran tres testimonios con nombre y ciudad; el pie incluye redes sociales, correo, RUC 80123456-7 y © 2026 SkyConnect S.R.L.
 9. A 360 y 1440 px no hay desbordamiento horizontal ni controles superpuestos.
 10. Ante fallo de fuentes o servicios externos, texto y catálogo siguen visibles.
 11. Las 34 fichas cargan sus fotos fuente locales referenciales con 25 versiones normalizadas para tarjetas; tarjetas con proporción común y producto sin recorte. Si un archivo no carga, ficha y descripción continúan visibles.
@@ -438,7 +438,7 @@ El archivo datos/productos.json se lee con fetch; los mismos 34 registros están
 ### B. Contacto y SEO
 
 Ubicación propuesta: Galería Jebai Center, microcentro de Ciudad del Este. El mapa apunta a la galería y no a un local específico. Horario mostrado: lun-vie 08:00–16:00; sábados 08:00–13:00; domingos cerrado.  
-WhatsApp: 0994 222 542. Mensaje por producto: «¡Hola SkyConnect! Me interesa el [marca/modelo] ([SKU]). ¿Está disponible?». Mensaje general: «¡Hola SkyConnect! Quiero consultar por un producto». Teléfono fijo ilustrativo: (061) 512 345. Correo: skyconnect.ventas@gmail.com, que recibe el formulario mediante Web3Forms. Redes ilustrativas: Instagram y TikTok @skyconnect; Facebook SkyConnect. Razón social y RUC ilustrativos: SkyConnect S.R.L., RUC 80123456-7.
+WhatsApp: 0994 222 542. Mensaje por producto: «¡Hola SkyConnect! Me interesa el [marca/modelo] ([SKU]). ¿Está disponible?». Mensaje general: «¡Hola SkyConnect! Quiero consultar por un producto». Teléfono fijo ilustrativo: (061) 512 345. Correo: skyconnect.ventas@gmail.com, que recibe el formulario mediante Web3Forms. Redes ilustrativas, sin enlace: Instagram y TikTok @skyconnect; Facebook SkyConnect. Razón social y RUC ilustrativos: SkyConnect S.R.L., RUC 80123456-7.
   
 SEO title: SkyConnect | Tienda online de celulares, notebooks y tablets en Paraguay.
 Meta description: Celulares, notebooks, tablets y accesorios en SkyConnect · Tienda Online, Galería Jebai Center, Ciudad del Este. Garantía con factura y envíos a todo Paraguay. WhatsApp 0994 222 542.

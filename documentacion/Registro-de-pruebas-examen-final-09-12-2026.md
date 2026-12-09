@@ -33,7 +33,7 @@ No se enviaron mensajes de WhatsApp ni correos reales: el envío del formulario 
 | A5 | Servicios #servicios: 4 razones más garantía, medios de pago y envíos | Aprobada | Aprobada |
 | A6 | Testimonios #testimonios: 3 testimonios con nombre y ciudad | Aprobada | Aprobada |
 | A7 | Preguntas frecuentes #faq: 5 preguntas | Aprobada | Aprobada |
-| A8 | Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y 2026 | Aprobada | Aprobada |
+| A8 | Contacto #contacto y footer: formulario, dirección, teléfono, correo, horario; redes, correo, RUC y © 2026 | Aprobada | Aprobada |
 | B1 | index.html único con HTML5 semántico, title, meta description y viewport | Aprobada | Aprobada |
 | B2 | css/styles.css externo con la paleta, Poppins/Inter y Flexbox/Grid, sin CSS en línea | Aprobada | Aprobada |
 | B3 | Responsive: media query max-width 768px que adapta menú, tarjetas y secciones | Aprobada | Aprobada |
@@ -114,7 +114,7 @@ No se enviaron mensajes de WhatsApp ni correos reales: el envío del formulario 
 | A5 | 4 razones; políticas: Garantía, Medios de pago, Envíos, Cambios |
 | A6 | MR Marcos R. Hernandarias / CD Camila D. Minga Guazú / LA Luis A. Encarnación |
 | A7 | 5 preguntas; la respuesta se despliega: sí |
-| A8 | formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes www.instagram.com, www.facebook.com, www.tiktok.com; RUC 80123456-7; 2026 sí |
+| A8 | formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes @skyconnect Instagram, SkyConnect Facebook, @skyconnect TikTok (sin enlace, perfiles ilustrativos); RUC 80123456-7; © 2026 sí |
 | B1 | <!DOCTYPE html>, lang="es"; header 7, nav 2, main 1, section 11, article 31, footer 4; 1 h1; ids duplicados 0; meta description de 182 caracteres |
 | B2 | hoja css/styles.css; paleta 4/4; títulos Poppins, texto Inter (cargadas: sí); 180 elementos flex y 75 grid; atributos style 0, bloques <style> 0 |
 | B3 | @media (max-width: 768px) presente; a 375 px: botón hamburguesa visible, catálogo en 2 columnas, contacto en 1; desborde horizontal 320:0 360:0 375:0 390:0 414:0 768:0 1024:0 1280:0 1440:0 px |
@@ -122,7 +122,7 @@ No se enviaron mensajes de WhatsApp ni correos reales: el envío del formulario 
 | B4b | fetch("datos/productos.json") se intenta; al abrir con doble clic Chrome lo bloquea (aviso en consola) y el script usa la copia embebida idéntica (ver T-07) |
 | B4c | vacío: 3 errores y "Revisá los campos marcados en rojo para continuar."; correo inválido: "El correo no es válido. Ejemplo: nombre@correo.com"; válido: " ¡Gracias, Prueba Automática! Recibimos tu consulta y te re…" y formulario limpio |
 | B5 | 32 imágenes en pantalla: 0 sin alt, 0 externas, 0 fuera de img/, 0 rotas; 58/58 archivos del catálogo disponibles |
-| B6 | index.html 785 líneas, styles.css 2998, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN |
+| B6 | index.html 786 líneas, styles.css 2990, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN |
 | C | Medina_Gimenez_Cielo_Monserrat_ExamenFinal/ con 5/5 elementos exigidos, 63 archivos en img/, un solo .html; abierta con file:// sin servidor |
 | T-01 | 7 anclas sin destinos rotos; menú móvil abre y cierra |
 | T-02 | 34 productos: 13/8/4/9; 7 destacados |
@@ -153,20 +153,20 @@ No se enviaron mensajes de WhatsApp ni correos reales: el envío del formulario 
 | S-03 | hash malicioso en la dirección: 0 ejecutados, 0 errores |
 | S-04 | destino wa.me/595994222542; un solo parámetro "text" con los datos codificados; el número de la tienda no se puede cambiar |
 | S-05 | 0 contraseñas o tokens en el código; único script: js/script.js; 0 scripts de terceros o CDN. La clave de Web3Forms es pública por diseño (solo permite enviar al correo de la tienda) |
-| S-06 | 30 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador |
+| S-06 | 27 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador |
 | S-07 | no aplica: un archivo abierto con doble clic no pasa por un servidor; se verifican en Vercel |
 | S-08 | no aplica en file://; se verifica en Vercel |
 | S-09 | no aplica en file://; se verifica en Vercel |
 | S-10 | no aplica en file://; se verifica en Vercel |
-| F-01 | 50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: "Ya recibimos una consulta tuya hace instantes. Esperá 17 segundos para enviar otra." |
+| F-01 | 50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: "Ya recibimos una consulta tuya hace instantes. Esperá 8 segundos para enviar otra." |
 | F-02 | con el campo trampa marcado: 0 envíos; el robot recibe un "gracias" falso |
 | F-03 | 20 correos inválidos → 20 rechazados; 5 válidos → 5 aceptados |
-| F-04 | nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 102 ms |
-| F-05 | 90185 ms; 0 errores; tras "Limpiar filtros": "Mostrando 9 de 34 productos" |
+| F-04 | nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 98 ms |
+| F-05 | 60350 ms; 0 errores; tras "Limpiar filtros": "Mostrando 9 de 34 productos" |
 | F-06 | al final: ficha cerrada, 0 diálogos abiertos, 0 errores |
 | F-07 | al volver a 1440 px el menú de escritorio se ve completo (8 enlaces) y la página no queda bloqueada; desborde 0 px (375) y 0 px (1440) |
 | F-08 | las 15 recargas muestran los 7 destacados; 0 errores acumulados |
-| F-09 | 51 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible |
+| F-09 | 46 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible |
 
 ## 5. Evidencia · Vercel
 
@@ -179,7 +179,7 @@ No se enviaron mensajes de WhatsApp ni correos reales: el envío del formulario 
 | A5 | 4 razones; políticas: Garantía, Medios de pago, Envíos, Cambios |
 | A6 | MR Marcos R. Hernandarias / CD Camila D. Minga Guazú / LA Luis A. Encarnación |
 | A7 | 5 preguntas; la respuesta se despliega: sí |
-| A8 | formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes www.instagram.com, www.facebook.com, www.tiktok.com; RUC 80123456-7; 2026 sí |
+| A8 | formulario 3/3 campos; dirección, teléfono, correo y horario: sí; redes @skyconnect Instagram, SkyConnect Facebook, @skyconnect TikTok (sin enlace, perfiles ilustrativos); RUC 80123456-7; © 2026 sí |
 | B1 | <!DOCTYPE html>, lang="es"; header 7, nav 2, main 1, section 11, article 31, footer 4; 1 h1; ids duplicados 0; meta description de 182 caracteres |
 | B2 | hoja css/styles.css; paleta 4/4; títulos Poppins, texto Inter (cargadas: sí); 180 elementos flex y 75 grid; atributos style 0, bloques <style> 0 |
 | B3 | @media (max-width: 768px) presente; a 375 px: botón hamburguesa visible, catálogo en 2 columnas, contacto en 1; desborde horizontal 320:0 360:0 375:0 390:0 414:0 768:0 1024:0 1280:0 1440:0 px |
@@ -187,7 +187,7 @@ No se enviaron mensajes de WhatsApp ni correos reales: el envío del formulario 
 | B4b | fetch("datos/productos.json") respondió 200; destacados y filtros se generan con esos datos |
 | B4c | vacío: 3 errores y "Revisá los campos marcados en rojo para continuar."; correo inválido: "El correo no es válido. Ejemplo: nombre@correo.com"; válido: " ¡Gracias, Prueba Automática! Recibimos tu consulta y te re…" y formulario limpio |
 | B5 | 32 imágenes en pantalla: 0 sin alt, 0 externas, 0 fuera de img/, 0 rotas; 58/58 archivos del catálogo disponibles |
-| B6 | index.html 785 líneas, styles.css 2998, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN |
+| B6 | index.html 786 líneas, styles.css 2990, script.js 799; sangría uniforme de espacios; 0 scripts ni onclick en línea; sin librerías ni CDN |
 | C | index.html 200, css/styles.css 200, js/script.js 200, datos/productos.json 200, img/logo-skyconnect.svg 200, css/fuentes/Poppins-Bold.ttf 200, css/fuentes/Inter-400.woff2 200, favicon.ico 200 |
 | T-01 | 7 anclas sin destinos rotos; menú móvil abre y cierra |
 | T-02 | 34 productos: 13/8/4/9; 7 destacados |
@@ -218,20 +218,20 @@ No se enviaron mensajes de WhatsApp ni correos reales: el envío del formulario 
 | S-03 | hash malicioso en la dirección: 0 ejecutados, 0 errores |
 | S-04 | destino wa.me/595994222542; un solo parámetro "text" con los datos codificados; el número de la tienda no se puede cambiar |
 | S-05 | 0 contraseñas o tokens en el código; único script: js/script.js; 0 scripts de terceros o CDN. La clave de Web3Forms es pública por diseño (solo permite enviar al correo de la tienda) |
-| S-06 | 30 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador |
+| S-06 | 27 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador |
 | S-07 | 6/6 cabeceras: CSP (default-src 'self'; script-src 'self'; style-src 'self'; img…), X-Frame-Options DENY, nosniff, HSTS, Referrer-Policy y Permissions-Policy |
 | S-08 | el navegador se niega a mostrar el sitio dentro de un iframe ajeno (X-Frame-Options DENY y frame-ancestors 'none') |
 | S-09 | HTTP → 308 a HTTPS; .git/HEAD 404, .git/config 404, .env 404, vercel.json 404, img/ 404, css/ 404, ..%2f..%2fetc%2fpasswd 400, index.html.bak 404; sin listado de carpetas |
 | S-10 | 0 bloqueos de CSP en la consola; la página, el mapa y el formulario funcionan con la política activa |
-| F-01 | 50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: "Ya recibimos una consulta tuya hace instantes. Esperá 19 segundos para enviar otra." |
+| F-01 | 50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: "Ya recibimos una consulta tuya hace instantes. Esperá 17 segundos para enviar otra." |
 | F-02 | con el campo trampa marcado: 0 envíos; el robot recibe un "gracias" falso |
 | F-03 | 20 correos inválidos → 20 rechazados; 5 válidos → 5 aceptados |
-| F-04 | nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 87 ms |
-| F-05 | 61443 ms; 0 errores; tras "Limpiar filtros": "Mostrando 9 de 34 productos" |
+| F-04 | nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 85 ms |
+| F-05 | 71398 ms; 0 errores; tras "Limpiar filtros": "Mostrando 9 de 34 productos" |
 | F-06 | al final: ficha cerrada, 0 diálogos abiertos, 0 errores |
 | F-07 | al volver a 1440 px el menú de escritorio se ve completo (8 enlaces) y la página no queda bloqueada; desborde 0 px (375) y 0 px (1440) |
 | F-08 | las 15 recargas muestran los 7 destacados; 0 errores acumulados |
-| F-09 | 50 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible |
+| F-09 | 46 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible |
 
 ## 6. Correcciones surgidas de estas pruebas
 

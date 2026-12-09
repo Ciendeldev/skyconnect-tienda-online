@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-09T16:22:05.032Z",
+  "fecha": "2026-12-09T16:44:30.668Z",
   "navegador": "158.0.8127.108",
   "entornos": {
     "local": {
@@ -115,7 +115,7 @@
           "grupo": "Seguridad",
           "nombre": "Enlaces externos, contenido mixto y datos guardados",
           "ok": true,
-          "evidencia": "30 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador"
+          "evidencia": "27 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador"
         },
         {
           "id": "S-07",
@@ -150,7 +150,7 @@
           "grupo": "Fuerza bruta",
           "nombre": "Envío masivo del formulario (70 clics de envío)",
           "ok": true,
-          "evidencia": "50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: \"Ya recibimos una consulta tuya hace instantes. Esperá 17 segundos para enviar otra.\""
+          "evidencia": "50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: \"Ya recibimos una consulta tuya hace instantes. Esperá 8 segundos para enviar otra.\""
         },
         {
           "id": "F-02",
@@ -171,14 +171,14 @@
           "grupo": "Fuerza bruta",
           "nombre": "Texto masivo (100.000 caracteres por campo)",
           "ok": true,
-          "evidencia": "nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 102 ms"
+          "evidencia": "nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 98 ms"
         },
         {
           "id": "F-05",
           "grupo": "Fuerza bruta",
           "nombre": "300 clics y cambios al azar en filtros, orden, buscador y carruseles",
           "ok": true,
-          "evidencia": "90185 ms; 0 errores; tras \"Limpiar filtros\": \"Mostrando 9 de 34 productos\""
+          "evidencia": "60350 ms; 0 errores; tras \"Limpiar filtros\": \"Mostrando 9 de 34 productos\""
         },
         {
           "id": "F-06",
@@ -206,7 +206,7 @@
           "grupo": "Fuerza bruta",
           "nombre": "260 pulsaciones de Tab (uso solo con teclado)",
           "ok": true,
-          "evidencia": "51 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible"
+          "evidencia": "46 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible"
         }
       ]
     },
@@ -323,7 +323,7 @@
           "grupo": "Seguridad",
           "nombre": "Enlaces externos, contenido mixto y datos guardados",
           "ok": true,
-          "evidencia": "30 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador"
+          "evidencia": "27 enlaces externos, 0 sin noopener; 0 recursos por HTTP; 0 cookies; 0 datos en el navegador"
         },
         {
           "id": "S-07",
@@ -358,7 +358,7 @@
           "grupo": "Fuerza bruta",
           "nombre": "Envío masivo del formulario (70 clics de envío)",
           "ok": true,
-          "evidencia": "50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: \"Ya recibimos una consulta tuya hace instantes. Esperá 19 segundos para enviar otra.\""
+          "evidencia": "50 clics seguidos → 1 envío (el botón se desactiva mientras envía); 20 reenvíos más → bloqueados: \"Ya recibimos una consulta tuya hace instantes. Esperá 17 segundos para enviar otra.\""
         },
         {
           "id": "F-02",
@@ -379,14 +379,14 @@
           "grupo": "Fuerza bruta",
           "nombre": "Texto masivo (100.000 caracteres por campo)",
           "ok": true,
-          "evidencia": "nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 87 ms"
+          "evidencia": "nombre 80, correo 120 y mensaje 500 caracteres (límites 80/120/500); el buscador responde en 85 ms"
         },
         {
           "id": "F-05",
           "grupo": "Fuerza bruta",
           "nombre": "300 clics y cambios al azar en filtros, orden, buscador y carruseles",
           "ok": true,
-          "evidencia": "61443 ms; 0 errores; tras \"Limpiar filtros\": \"Mostrando 9 de 34 productos\""
+          "evidencia": "71398 ms; 0 errores; tras \"Limpiar filtros\": \"Mostrando 9 de 34 productos\""
         },
         {
           "id": "F-06",
@@ -414,7 +414,7 @@
           "grupo": "Fuerza bruta",
           "nombre": "260 pulsaciones de Tab (uso solo con teclado)",
           "ok": true,
-          "evidencia": "50 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible"
+          "evidencia": "46 elementos distintos alcanzados, incluidos menú, buscador y formulario; 98 % con indicador de foco visible"
         }
       ]
     }
