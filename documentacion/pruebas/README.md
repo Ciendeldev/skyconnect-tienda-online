@@ -1,11 +1,21 @@
-# Pruebas de aceptación SkyConnect
+# Pruebas automatizadas · SkyConnect
 
-`resultado-ejecucion-08-12-2026.json` es la evidencia fechada del sitio de producción: 12 casos aprobados.
+| Script | Qué prueba | Resultado del 9/12/2026 |
+|---|---|---|
+| `examen-final.mjs` | Cada requerimiento del enunciado del examen final y los casos T-01 a T-14 del SRS | Local 31/31 · Vercel 31/31 |
+| `estres-seguridad.mjs` | Corrupción de datos, seguridad (XSS, cabeceras, clickjacking), fuerza bruta y Microsoft Edge | Local 25/25 · Vercel 29/29 |
 
-## Requisitos
-- Node.js 18 o superior
-- Google Chrome en `C:/Program Files/Google/Chrome/Application/chrome.exe`
-- Conexión a internet para probar el sitio publicado
+Los resultados están en `resultado-examen-final.json` y `resultado-estres-seguridad.json`, y las capturas en `evidencias/`.
 
 ## Volver a ejecutar
-Desde esta carpeta, ejecutar `npm ci` y luego `npm test`. `SKYCONNECT_URL` permite cambiar el destino. El resultado nuevo queda en `resultado-ultima-ejecucion.json` y no reemplaza la evidencia fechada. T-06 provoca un 404 controlado para comprobar el mensaje alternativo. No se envían mensajes ni se realizan compras o pagos.
+
+Requisitos: Node.js 18 o superior, Google Chrome (y Microsoft Edge para la prueba de navegadores) y conexión a internet para el sitio publicado.
+
+```
+npm install
+npm test                      # examen-final.mjs en local y Vercel
+npm run estres                # estres-seguridad.mjs en local y Vercel
+node examen-final.mjs local   # un solo entorno
+```
+
+No se envían mensajes de WhatsApp ni correos reales: el envío del formulario se intercepta. Los casos de corrupción trabajan sobre copias temporales y no modifican la carpeta de entrega.

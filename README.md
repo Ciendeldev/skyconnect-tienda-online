@@ -31,4 +31,4 @@ Medios de pago informados: transferencia bancaria; QR o efectivo al retirar. Se 
 
 ## Documentación
 
-La versión vigente es el **SRS v2.0** (9/12/2026), alineado con el enunciado del examen final. Está en Markdown, HTML, Word y PDF dentro de `documentacion/`, junto con las versiones anteriores, el informe técnico, el registro de pruebas y las fuentes de imágenes y precios.
+El SRS final es **`documentacion/SRS-SkyConnect-Tienda-Online.pdf`** (versión 2.0, 9/12/2026), alineado con el enunciado del examen final. En `documentacion/` están también el registro de pruebas, las pruebas automatizadas y las fuentes de imágenes y precios. Las versiones anteriores del SRS quedan en el historial del repositorio.

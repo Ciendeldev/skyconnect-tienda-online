@@ -1,9 +1,10 @@
 {
-  "name": "skyconnect-acceptance-tests",
+  "name": "skyconnect-pruebas",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node aceptacion.mjs"
+    "test": "node examen-final.mjs",
+    "estres": "node estres-seguridad.mjs"
   },
   "devDependencies": {
     "playwright": "^1.57.0"
