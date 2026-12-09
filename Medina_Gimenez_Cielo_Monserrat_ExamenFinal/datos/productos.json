@@ -7,7 +7,7 @@
     "price_pyg": 8080000,
     "description": "Un celular premium para fotografía, productividad y entretenimiento con pantalla amplia y gran almacenamiento.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-001-normalizada.png",
+    "image_url": "img/pep-cel-001-normalizada.png",
     "image_alt": "Samsung Galaxy S26 Ultra 5G — foto referencial de producto real",
     "image_source_url": "https://f.fcdn.app/imgs/9bffe1/stienda.uy/sam/e332/original/catalogo/SM-S948B88060978968211/1500-1500/samsung-galaxy-s26-ultra-5g-512-gb-ultra-violet.jpg",
     "specifications": [
@@ -53,7 +53,7 @@
       ]
     ],
     "spec_source_url": "https://news.samsung.com/us/samsung-unveils-galaxy-s26-series-most-intuitive-galaxy-ai-phone-yet/",
-    "full_image_url": "./assets/productos/pep-cel-001.jpg",
+    "full_image_url": "img/pep-cel-001.jpg",
     "general_description": "El Galaxy S26 Ultra reúne una pantalla Dynamic AMOLED 2X de 6,9 pulgadas, 12 GB de RAM y 512 GB de almacenamiento. El S Pen integrado y sus cámaras de alta resolución con zoom óptico 3× y 5× lo convierten en una opción para fotografía, productividad, creación de contenido y entretenimiento."
   },
   {
@@ -64,7 +64,7 @@
     "price_pyg": 5230000,
     "description": "Formato compacto con pantalla fluida, cámara versátil y rendimiento de última generación.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-002-normalizada.png",
+    "image_url": "img/pep-cel-002-normalizada.png",
     "image_alt": "Samsung Galaxy S26 5G — foto referencial de producto real",
     "image_source_url": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/S26256BL_.jpg",
     "specifications": [
@@ -106,7 +106,7 @@
       ]
     ],
     "spec_source_url": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-differences-between-the-galaxy-s26-and-s25-series/",
-    "full_image_url": "./assets/productos/pep-cel-002.jpg",
+    "full_image_url": "img/pep-cel-002.jpg",
     "general_description": "El Galaxy S26 5G ofrece un formato más compacto con pantalla AMOLED de 6,3 pulgadas y tasa de refresco de hasta 120 Hz. Sus 12 GB de RAM, 256 GB de espacio y sistema de tres cámaras acompañan el uso diario, la fotografía y la multitarea."
   },
   {
@@ -117,7 +117,7 @@
     "price_pyg": 4450000,
     "description": "Un equipo compacto de la serie Galaxy S con pantalla AMOLED fluida y conjunto de cámaras versátil.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-003-normalizada.png",
+    "image_url": "img/pep-cel-003-normalizada.png",
     "image_alt": "Samsung Galaxy S25 5G — foto referencial de producto real",
     "image_source_url": "https://www.centar-tehnike.hr/upload/catalog/product/44022/download-5-_679224a7e5e8e.png",
     "specifications": [
@@ -163,7 +163,7 @@
       ]
     ],
     "spec_source_url": "https://www.samsungmobilepress.com/media-assets/galaxy-s25?tab=specs",
-    "full_image_url": "./assets/productos/pep-cel-003.png",
+    "full_image_url": "img/pep-cel-003.png",
     "general_description": "El Galaxy S25 5G combina una pantalla AMOLED de 6,2 pulgadas con 12 GB de RAM y 256 GB de almacenamiento. Su cámara principal de 50 MP, teleobjetivo y procesador Snapdragon 8 Elite for Galaxy están pensados para fotos, aplicaciones exigentes y uso cotidiano."
   },
   {
@@ -174,7 +174,7 @@
     "price_pyg": 9600000,
     "description": "iPhone de gran formato pensado para foto y video avanzados, con pantalla OLED y amplio espacio.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-004-v2-normalizada.png",
+    "image_url": "img/pep-cel-004-v2-normalizada.png",
     "image_alt": "Apple iPhone 18 Pro Max — foto referencial de producto real",
     "image_source_url": "https://www.phonebunch.com/phone-pictures/apple_iphone_18_pro_max-6142%20(1).jpg",
     "specifications": [
@@ -220,7 +220,7 @@
       ]
     ],
     "spec_source_url": "https://support.apple.com/es-la/148591",
-    "full_image_url": "./assets/productos/pep-cel-004-v2.jpg",
+    "full_image_url": "img/pep-cel-004-v2.jpg",
     "general_description": "El iPhone 18 Pro Max combina pantalla OLED de 6,9 pulgadas con ProMotion, chip A20 Pro y 256 GB de almacenamiento. Su sistema Pro Fusion de cámaras de 48 MP está orientado a fotografía y video avanzados, además de productividad y entretenimiento."
   },
   {
@@ -231,7 +231,7 @@
     "price_pyg": 6200000,
     "description": "iPhone de 6,3 pulgadas con chip A19, cámara frontal Center Stage y sistema de cámaras Fusion.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-005-normalizada.png",
+    "image_url": "img/pep-cel-005-normalizada.png",
     "image_alt": "Apple iPhone 17 en acabado lavanda — producto real",
     "image_source_url": "https://img-prd-pim.poorvika.com/cdn-cgi/image/width%3D500%2Cheight%3D500%2Cquality%3D75/product/Apple-iphone-17-lavender-256gb-Front-Back-View.png",
     "specifications": [
@@ -277,7 +277,7 @@
       ]
     ],
     "spec_source_url": "https://www.apple.com/iphone-17/specs/",
-    "full_image_url": "./assets/productos/pep-cel-005.png",
+    "full_image_url": "img/pep-cel-005.png",
     "general_description": "El iPhone 17 reúne pantalla OLED de 6,3 pulgadas, chip A19 y 256 GB de almacenamiento. El sistema Fusion de 48 MP y la cámara frontal Center Stage de 18 MP permiten capturar fotos y video y mantener encuadres cómodos en videollamadas."
   },
   {
@@ -288,7 +288,7 @@
     "price_pyg": 1500000,
     "description": "Redmi con pantalla AMOLED de alta resolución, cámara principal de 108 MP y batería de larga duración.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-006-normalizada.png",
+    "image_url": "img/pep-cel-006-normalizada.png",
     "image_alt": "Xiaomi Redmi Note 15 — foto referencial de producto real",
     "image_source_url": "https://axelrodphones.ke/wp-content/uploads/2026/01/458306ce2ebfe0825f658562465f2b91.webp",
     "specifications": [
@@ -334,7 +334,7 @@
       ]
     ],
     "spec_source_url": "https://www.mi.com/global/product/redmi-note-15/",
-    "full_image_url": "./assets/productos/pep-cel-006.webp",
+    "full_image_url": "img/pep-cel-006.webp",
     "general_description": "El Redmi Note 15 ofrece pantalla AMOLED de 6,77 pulgadas con resolución FHD+ y 120 Hz, junto con 8 GB de RAM y 256 GB de almacenamiento. Su cámara principal de 108 MP y batería de 6.000 mAh apuntan a fotografía, navegación y uso prolongado."
   },
   {
@@ -345,7 +345,7 @@
     "price_pyg": 7440000,
     "description": "16 GB RAM · 512 GB · 6,85″ AMOLED · 144 Hz · Snapdragon 8 Elite Gen 5",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-007-normalizada.png",
+    "image_url": "img/pep-cel-007.png",
     "image_alt": "Teléfono REDMAGIC 11 Pro Transparent White, vista frontal y trasera",
     "image_source_url": "https://redmagic.tech/cdn/shop/files/TransparentWhite-07_600x600.png?v=1773142186",
     "specifications": [
@@ -395,7 +395,7 @@
       ]
     ],
     "spec_source_url": "https://global.redmagic.gg/pages/redmagic-11-pro-specs",
-    "full_image_url": "./assets/productos/pep-cel-007.png",
+    "full_image_url": "img/pep-cel-007.png",
     "general_description": "El REDMAGIC 11 Pro combina pantalla AMOLED de 6,85 pulgadas y 144 Hz con refrigeración activa y ventilador integrado para sesiones de juego exigentes. Esta referencia corresponde a la configuración de 16 GB de RAM y 512 GB de almacenamiento."
   },
   {
@@ -406,7 +406,7 @@
     "price_pyg": 1190000,
     "description": "HONOR de pantalla amplia con batería de 6.000 mAh y cámara principal de 108 MP.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-008-normalizada.png",
+    "image_url": "img/pep-cel-008-normalizada.png",
     "image_alt": "Honor X7c — foto referencial de producto real",
     "image_source_url": "https://static.ee.ge/Elite/3c717343-63df-4828-b4a1-ff55acb53be9_Thumb.jpeg",
     "specifications": [
@@ -460,7 +460,7 @@
       ]
     ],
     "spec_source_url": "https://www.honor.com/global/phones/honor-x7c/spec/",
-    "full_image_url": "./assets/productos/pep-cel-008.jpg",
+    "full_image_url": "img/pep-cel-008.jpg",
     "general_description": "El HONOR X7c combina una pantalla amplia de 6,77 pulgadas con cámara principal de 108 MP y batería de 6.000 mAh. La configuración publicada es de 8 GB de RAM y 128 GB de almacenamiento; conviene confirmar esa variante antes de la compra."
   },
   {
@@ -471,7 +471,7 @@
     "price_pyg": 2345000,
     "description": "Pantalla AMOLED 1.5K de 120 Hz, cámara de 200 MP y batería de gran capacidad para fotos, videos y uso diario.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-009-normalizada.png",
+    "image_url": "img/pep-cel-009-normalizada.png",
     "image_alt": "Xiaomi Redmi Note 15 Pro 5G, vistas frontal y trasera; foto referencial",
     "image_source_url": "https://i02.appmifile.com/139_operatorx_operatorx_opx/08/01/2026/a277a33b5b40a10292c428d138853406.png",
     "specifications": [
@@ -513,7 +513,7 @@
       ]
     ],
     "spec_source_url": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
-    "full_image_url": "./assets/productos/pep-cel-009.png",
+    "full_image_url": "img/pep-cel-009.png",
     "general_description": "El Redmi Note 15 Pro 5G combina pantalla AMOLED de 6,83 pulgadas con resolución 1.5K y 120 Hz, procesador Dimensity 7400-Ultra y cámara principal de 200 MP con estabilización óptica. Esta referencia usa 8 GB de RAM y 512 GB de almacenamiento; su batería de 6.580 mAh admite carga de 45 W."
   },
   {
@@ -524,7 +524,7 @@
     "price_pyg": 2916000,
     "description": "Gama media premium con Snapdragon, cámara de 200 MP con estabilización y carga rápida de 100 W.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-010-normalizada.png",
+    "image_url": "img/pep-cel-010-normalizada.png",
     "image_alt": "Xiaomi Redmi Note 15 Pro+ 5G, vistas frontal y trasera; foto referencial",
     "image_source_url": "https://i02.appmifile.com/969_operatorx_operatorx_opx/08/01/2026/846cf46d605a9cee32cea412b301da00.png",
     "specifications": [
@@ -566,7 +566,7 @@
       ]
     ],
     "spec_source_url": "https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/specs/",
-    "full_image_url": "./assets/productos/pep-cel-010.png",
+    "full_image_url": "img/pep-cel-010.png",
     "general_description": "El Redmi Note 15 Pro+ 5G está pensado para quienes priorizan pantalla, cámara y carga veloz: ofrece panel AMOLED 1.5K de 6,83 pulgadas, Snapdragon 7s Gen 4 y cámara principal de 200 MP con OIS. La configuración referencial incluye 12 GB de RAM y 512 GB de almacenamiento, con batería de 6.500 mAh y carga de 100 W."
   },
   {
@@ -577,7 +577,7 @@
     "price_pyg": 3620000,
     "description": "Equipo de alto rendimiento con Snapdragon 8 Elite, pantalla AMOLED 120 Hz, cámara teleobjetivo y carga de 100 W.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-011-normalizada.png",
+    "image_url": "img/pep-cel-011-normalizada.png",
     "image_alt": "POCO F8 Pro 5G en verde menta, vistas frontal y trasera; foto oficial referencial",
     "image_source_url": "https://i02.appmifile.com/869_item_ph/14/04/2026/1ece805f3e4a5f15bb8de219ae0932ec.png?q=85&thumb=1",
     "specifications": [
@@ -619,7 +619,7 @@
       ]
     ],
     "spec_source_url": "https://www.mi.com/global/product/poco-f8-pro/specs/",
-    "full_image_url": "./assets/productos/pep-cel-011.png",
+    "full_image_url": "img/pep-cel-011.png",
     "general_description": "El POCO F8 Pro 5G apunta a juegos y multitarea exigente con Snapdragon 8 Elite y pantalla AMOLED de 120 Hz. La referencia incluye 12 GB de RAM y 256 GB de almacenamiento, sistema de cámaras con teleobjetivo y batería de 6.210 mAh compatible con carga de 100 W. Confirmar variante y accesorios incluidos al consultar."
   },
   {
@@ -630,7 +630,7 @@
     "price_pyg": 4946000,
     "description": "Flagship con Snapdragon 8 Elite Gen 5, cámaras triples de 50 MP y audio estéreo afinado por Bose.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-012-normalizada.png",
+    "image_url": "img/pep-cel-012-normalizada.png",
     "image_alt": "POCO F8 Ultra 5G azul, vistas frontal y trasera; foto oficial referencial",
     "image_source_url": "https://i05.appmifile.com/75_item_rs/08/12/2025/9a0eeaeb9e7b1b938874c91e96ac97a5.png?q=85&thumb=1",
     "specifications": [
@@ -672,7 +672,7 @@
       ]
     ],
     "spec_source_url": "https://www.mi.com/global/product/poco-f8-ultra/specs/",
-    "full_image_url": "./assets/productos/pep-cel-012.png",
+    "full_image_url": "img/pep-cel-012.png",
     "general_description": "El POCO F8 Ultra 5G reúne el procesador Snapdragon 8 Elite Gen 5, una pantalla AMOLED de 6,9 pulgadas y un conjunto de tres cámaras de 50 MP que incluye teleobjetivo periscópico. La ficha usa la variante 12/256 GB. Su batería de 6.500 mAh admite carga rápida por cable e inalámbrica, y el sistema de audio está afinado por Bose."
   },
   {
@@ -683,7 +683,7 @@
     "price_pyg": 2859000,
     "description": "Alternativa equilibrada para juegos y multimedia con Dimensity 8500-Ultra, AMOLED 120 Hz y carga de 100 W.",
     "category": "celulares",
-    "image_url": "./assets/productos/pep-cel-013-normalizada.png",
+    "image_url": "img/pep-cel-013-normalizada.png",
     "image_alt": "POCO X8 Pro 5G verde menta, vistas frontal y trasera; foto oficial referencial",
     "image_source_url": "https://i02.appmifile.com/679_operatorx_operatorx_xm/13/03/2026/0ffb8c8e38e2f48fa86dcab9f5fc3be9.png",
     "specifications": [
@@ -725,7 +725,7 @@
       ]
     ],
     "spec_source_url": "https://www.mi.com/global/product/poco-x8-pro/specs/",
-    "full_image_url": "./assets/productos/pep-cel-013.png",
+    "full_image_url": "img/pep-cel-013.png",
     "general_description": "El POCO X8 Pro 5G ofrece un perfil equilibrado para juegos, streaming y uso diario: pantalla AMOLED 1.5K de 120 Hz, procesador Dimensity 8500-Ultra, 8 GB de RAM y 256 GB de almacenamiento. Incluye cámara principal de 50 MP con OIS y batería de 6.500 mAh con carga de 100 W."
   },
   {
@@ -736,7 +736,7 @@
     "price_pyg": 3950000,
     "description": "Notebook HP de 15,6 pulgadas para estudio, oficina y multitarea cotidiana.",
     "category": "notebooks",
-    "image_url": "./assets/productos/pep-not-001-normalizada.png",
+    "image_url": "img/pep-not-001-normalizada.png",
     "image_alt": "HP 15-fd0 Core i5 — foto referencial de producto real",
     "image_source_url": "https://product.hstatic.net/200000631961/product/39284795723b48c78ea5ce5067385194_db85c3a9913c45e0bb4e5cd7a5b132fa_grande.png",
     "specifications": [
@@ -770,7 +770,7 @@
       ]
     ],
     "spec_source_url": "https://support.hp.com/bg-en/document/ish_7737544-7737589-16",
-    "full_image_url": "./assets/productos/pep-not-001.png",
+    "full_image_url": "img/pep-not-001.png",
     "general_description": "La HP 15-fd0 Core i5 es una notebook de 15,6 pulgadas Full HD para estudio, oficina y multitarea. Su procesador Intel Core i5-1335U, 16 GB de RAM y SSD NVMe de 512 GB permiten trabajar con varias aplicaciones y guardar documentos y proyectos."
   },
   {
@@ -781,7 +781,7 @@
     "price_pyg": 4250000,
     "description": "Notebook HP con pantalla amplia de 17,3 pulgadas y almacenamiento SSD para trabajo y estudio.",
     "category": "notebooks",
-    "image_url": "./assets/productos/pep-not-002-normalizada.png",
+    "image_url": "img/pep-not-002-normalizada.png",
     "image_alt": "HP 17-cn0 Core i5 — foto referencial de producto real",
     "image_source_url": "https://files.refurbed.com/pi/hp-17-cn-i5-1334u-17-3-1748248875.jpg",
     "specifications": [
@@ -815,7 +815,7 @@
       ]
     ],
     "spec_source_url": "https://media.flixcar.com/webp/synd-asset/hp-361110223-c08706410.pdf",
-    "full_image_url": "./assets/productos/pep-not-002.jpg",
+    "full_image_url": "img/pep-not-002.jpg",
     "general_description": "La HP 17-cn0 Core i5 ofrece una pantalla de 17,3 pulgadas Full HD para trabajar, estudiar o disfrutar contenido con más espacio visual. Incorpora Core i5-1235U, 8 GB de RAM y SSD NVMe de 512 GB; memoria y puertos pueden variar según la configuración exacta."
   },
   {
@@ -826,7 +826,7 @@
     "price_pyg": 3450000,
     "description": "Computadora HP todo en uno que integra pantalla y equipo en un formato compacto para escritorio.",
     "category": "notebooks",
-    "image_url": "./assets/productos/pep-not-003-normalizada.png",
+    "image_url": "img/pep-not-003-normalizada.png",
     "image_alt": "HP All-in-One 21.5 — foto referencial de producto real",
     "image_source_url": "https://cl-media.hptiendaenlinea.com/catalog/product/1/4/140R8AA-1_T1679630627.png",
     "specifications": [
@@ -860,7 +860,7 @@
       ]
     ],
     "spec_source_url": null,
-    "full_image_url": "./assets/productos/pep-not-003.png",
+    "full_image_url": "img/pep-not-003.png",
     "general_description": "Esta HP All-in-One integra la computadora y la pantalla de 21,5 pulgadas en un solo equipo de escritorio, con menos cables y una instalación ordenada. El registro disponible indica Core i3, 8 GB de RAM y SSD de 256 GB; la generación del procesador y el modelo exacto deben confirmarse."
   },
   {
@@ -871,7 +871,7 @@
     "price_pyg": 3450000,
     "description": "Acer Aspire 5 con pantalla Full HD, procesador Core i5 y SSD rápido para tareas diarias.",
     "category": "notebooks",
-    "image_url": "./assets/productos/pep-not-004-normalizada.png",
+    "image_url": "img/pep-not-004-normalizada.png",
     "image_alt": "Acer Aspire 5 Core i5 — foto referencial de producto real",
     "image_source_url": "https://static-ecpa.acer.com/media/catalog/product/a/c/acer-aspire-5-a515-58p-non-fingerprint-non-backlit-wallpaper-steel-gray-01-1000x1000_nx.khjaa.001.png",
     "specifications": [
@@ -909,7 +909,7 @@
       ]
     ],
     "spec_source_url": "https://www.acer.com/ae-en/laptops/aspire/aspire-5-intel/pdp/NX.KHJEM.006",
-    "full_image_url": "./assets/productos/pep-not-004.png",
+    "full_image_url": "img/pep-not-004.png",
     "general_description": "La Acer Aspire 5 combina pantalla Full HD de 15,6 pulgadas, Core i5-1335U, 8 GB de memoria LPDDR5 y SSD NVMe de 512 GB. Es una configuración versátil para clases, oficina, navegación y tareas de productividad."
   },
   {
@@ -920,7 +920,7 @@
     "price_pyg": 2900000,
     "description": "Acer Aspire 3 de uso diario con procesador Intel de 8 núcleos y almacenamiento SSD.",
     "category": "notebooks",
-    "image_url": "./assets/productos/pep-not-005-v2-normalizada.png",
+    "image_url": "img/pep-not-005-v2-normalizada.png",
     "image_alt": "Acer Aspire 3 Core i3 — foto referencial de producto real",
     "image_source_url": "https://media-cdn.bnn.in.th/307921/acer-aspire-a315-510p-39f9-content-2.jpg",
     "specifications": [
@@ -954,7 +954,7 @@
       ]
     ],
     "spec_source_url": "https://www.acer.com/ae-en/laptops/aspire/aspire-3-intel/pdp/NX.KDHEM.009",
-    "full_image_url": "./assets/productos/pep-not-005-v2.jpg",
+    "full_image_url": "img/pep-not-005-v2.jpg",
     "general_description": "La Acer Aspire 3 está preparada para tareas diarias, clases y trabajo de oficina con pantalla IPS Full HD de 15,6 pulgadas y procesador Intel Core i3-N305 de ocho núcleos. Sus 8 GB de RAM y SSD de 256 GB completan una configuración práctica para uso general."
   },
   {
@@ -965,7 +965,7 @@
     "price_pyg": 7300000,
     "description": "Notebook gamer Nitro V 15 con gráficos dedicados RTX y pantalla de alta frecuencia.",
     "category": "notebooks",
-    "image_url": "./assets/productos/pep-not-006-v2-normalizada.png",
+    "image_url": "img/pep-not-006-v2-normalizada.png",
     "image_alt": "Acer Nitro V 15 Gamer — foto referencial de producto real",
     "image_source_url": "https://media-cdn.bnn.in.th/457207/acer-notebook-nitro-v-15-anv15-51-52cb-black-08.jpg",
     "specifications": [
@@ -1003,7 +1003,7 @@
       ]
     ],
     "spec_source_url": "https://store.acer.com/en-us/nitro-v-15-gaming-laptop-anv15-51-57c8",
-    "full_image_url": "./assets/productos/pep-not-006-v2.jpg",
+    "full_image_url": "img/pep-not-006-v2.jpg",
     "general_description": "La Acer Nitro V 15 Gamer combina pantalla Full HD de 144 Hz, procesador Core i5-13420H y gráficos dedicados GeForce RTX 2050 de 4 GB. Con 16 GB de RAM DDR5 y SSD de 512 GB, está orientada a juegos y aplicaciones gráficas; la experiencia depende también de los ajustes y el título utilizado."
   },
   {
@@ -1014,7 +1014,7 @@
     "price_pyg": 3900000,
     "description": "Dell Inspiron de 15,6 pulgadas con Core i5, SSD y pantalla antirreflejo para uso diario.",
     "category": "notebooks",
-    "image_url": "./assets/productos/pep-not-007-normalizada.png",
+    "image_url": "img/pep-not-007-normalizada.png",
     "image_alt": "Dell Inspiron 15 3520 — foto referencial de producto real",
     "image_source_url": "https://ditech.com.py/files/resized/products/l8rp1fogznbmkdr7ukm9ylmhjgymw4er0hg.600x800.jpg",
     "specifications": [
@@ -1048,7 +1048,7 @@
       ]
     ],
     "spec_source_url": "https://www.dell.com/en-us/shop/dell-laptops/inspiron-15-laptop/spd/inspiron-15-3520%20-laptop/nn3520gmqch",
-    "full_image_url": "./assets/productos/pep-not-007.jpg",
+    "full_image_url": "img/pep-not-007.jpg",
     "general_description": "La Dell Inspiron 15 3520 ofrece pantalla Full HD de 15,6 pulgadas y procesador Core i5-1235U para estudio, oficina y uso cotidiano. La configuración publicada incluye 8 GB de RAM y SSD NVMe de 512 GB; el tipo de memoria, los puertos y las opciones de ampliación pueden variar por variante."
   },
   {
@@ -1059,7 +1059,7 @@
     "price_pyg": 5800000,
     "description": "Notebook Dell Inspiron de pantalla grande y procesador Core i7; configuración exacta a confirmar.",
     "category": "notebooks",
-    "image_url": "./assets/productos/pep-not-008-normalizada.png",
+    "image_url": "img/pep-not-008-normalizada.png",
     "image_alt": "Dell Inspiron 17 Core i7 — foto referencial de producto real",
     "image_source_url": "https://cdn.comparez-malin.fr/img/dell/2022/29313/dell-inspiron-17-7706-5.jpg",
     "specifications": [
@@ -1093,7 +1093,7 @@
       ]
     ],
     "spec_source_url": null,
-    "full_image_url": "./assets/productos/pep-not-008.jpg",
+    "full_image_url": "img/pep-not-008.jpg",
     "general_description": "La Dell Inspiron 17 ofrece una pantalla de 17,3 pulgadas y la configuración informada incluye procesador Core i7, 16 GB de RAM y SSD de 512 GB. Como no se confirmó el número de modelo, la generación del procesador, pantalla, gráficos y conexiones deben verificarse antes de la compra."
   },
   {
@@ -1104,7 +1104,7 @@
     "price_pyg": 950000,
     "description": "Tablet compacta de 8,7 pulgadas con almacenamiento ampliable y conector para auriculares.",
     "category": "tablets",
-    "image_url": "./assets/productos/pep-tab-001-normalizada.png",
+    "image_url": "img/pep-tab-001-normalizada.png",
     "image_alt": "Samsung Galaxy Tab A11 — foto referencial de producto real",
     "image_source_url": "https://f.fcdn.app/imgs/f9cc49/www.bristol.com.py/brispy/113c/original/catalogo/BS3084704_BS3084704_1/2000-2000/tablet-samsung-a11-128gb-8gb-wifi-gray-sm-x13-tablet-samsung-a11-128gb-8gb-wifi-gray-sm-x13.jpg",
     "specifications": [
@@ -1154,7 +1154,7 @@
       ]
     ],
     "spec_source_url": "https://www.samsung.com/uk/tablets/galaxy-tab-a/galaxy-tab-a11-grey-64gb-wi-fi-sm-x130nzaaeub/",
-    "full_image_url": "./assets/productos/pep-tab-001.jpg",
+    "full_image_url": "img/pep-tab-001.jpg",
     "general_description": "La Galaxy Tab A11 es una tablet compacta de 8,7 pulgadas y 90 Hz, adecuada para lectura, clases, navegación y video. Incluye 4 GB de RAM, 64 GB de almacenamiento ampliable por microSD y cámaras de 8 MP y 5 MP."
   },
   {
@@ -1165,7 +1165,7 @@
     "price_pyg": 3050000,
     "description": "Galaxy Tab con pantalla de 10,9 pulgadas, S Pen incluido y resistencia al agua y polvo IP68.",
     "category": "tablets",
-    "image_url": "./assets/productos/pep-tab-002-normalizada.png",
+    "image_url": "img/pep-tab-002-normalizada.png",
     "image_alt": "Samsung Galaxy Tab S10 FE — foto referencial de producto real",
     "image_source_url": "https://handy24.de/cdn/shop/files/Samsung-Galaxy-Tab-S10-FE-_10_9_-27_7-cm-_10.9_-2304-x-1440-Pixel_-128-GB_-8-GB_-497-g_-Grau-Handy24-Handy24-113429758.jpg?v=1762268774&width=1214",
     "specifications": [
@@ -1215,7 +1215,7 @@
       ]
     ],
     "spec_source_url": "https://www.samsung.com/us/tablets/galaxy-tab-s/galaxy-tab-s10-fe-blue-128gb-sm-x520nlbaxar/",
-    "full_image_url": "./assets/productos/pep-tab-002.jpg",
+    "full_image_url": "img/pep-tab-002.jpg",
     "general_description": "La Galaxy Tab S10 FE combina pantalla de 10,9 pulgadas y 90 Hz con procesador Exynos 1580, 8 GB de RAM y 128 GB de almacenamiento. Incluye S Pen, batería de 8.000 mAh y protección IP68; conectividad móvil y capacidad de memoria dependen de la variante."
   },
   {
@@ -1226,7 +1226,7 @@
     "price_pyg": 2980000,
     "description": "iPad de 11 pulgadas con chip A16, pantalla Liquid Retina y cámara frontal en orientación horizontal.",
     "category": "tablets",
-    "image_url": "./assets/productos/pep-tab-003-normalizada.png",
+    "image_url": "img/pep-tab-003-normalizada.png",
     "image_alt": "Apple iPad 11 (A16) — foto referencial de producto real",
     "image_source_url": "https://newtime.ua/upload/2025-03/planshet-apple-ipad-11-a16-2025-wi-fi-128gb-blue-md4a4.webp",
     "specifications": [
@@ -1272,7 +1272,7 @@
       ]
     ],
     "spec_source_url": "https://www.apple.com/ipad-11/specs/",
-    "full_image_url": "./assets/productos/pep-tab-003.webp",
+    "full_image_url": "img/pep-tab-003.webp",
     "general_description": "El iPad 11 (A16) incluye pantalla Liquid Retina de 11 pulgadas, chip A16 y 128 GB de almacenamiento. Sus cámaras de 12 MP, cámara frontal Center Stage en orientación horizontal, Wi-Fi 6 y compatibilidad con Apple Pencil lo hacen útil para estudiar, crear y consumir contenido."
   },
   {
@@ -1283,7 +1283,7 @@
     "price_pyg": 1100000,
     "description": "Redmi Pad SE con pantalla FHD+ de 90 Hz, cuatro parlantes y batería de 8.000 mAh.",
     "category": "tablets",
-    "image_url": "./assets/productos/pep-tab-004-normalizada.png",
+    "image_url": "img/pep-tab-004-normalizada.png",
     "image_alt": "Xiaomi Redmi Pad SE — foto referencial de producto real",
     "image_source_url": "https://media.zid.store/05eaac69-012b-4bae-a88b-f17cc84542dd/4b89a55b-9754-413d-8e9e-c3e94e53ef9a.jpg",
     "specifications": [
@@ -1333,7 +1333,7 @@
       ]
     ],
     "spec_source_url": "https://www.mi.com/global/product/redmi-pad-se/",
-    "full_image_url": "./assets/productos/pep-tab-004.jpg",
+    "full_image_url": "img/pep-tab-004.jpg",
     "general_description": "La Redmi Pad SE ofrece pantalla FHD+ de 11 pulgadas y 90 Hz, procesador Snapdragon 680 y 6 GB de RAM con 128 GB de almacenamiento. Sus cuatro parlantes con Dolby Atmos y batería de 8.000 mAh acompañan el uso de clases, lectura y entretenimiento."
   },
   {
@@ -1344,7 +1344,7 @@
     "price_pyg": 115000,
     "description": "Cargador USB-C compacto para recargar equipos compatibles con carga rápida.",
     "category": "accesorios",
-    "image_url": "./assets/productos/pep-acc-001.jpg",
+    "image_url": "img/pep-acc-001.jpg",
     "image_alt": "Accesorios Cargador USB-C 25W — foto referencial de producto real",
     "image_source_url": "https://s3.amazonaws.com/imagenes-sellers-mercado-ripley/2022/06/26220230/EP-TA800NBEGMX_2.jpg",
     "specifications": [
@@ -1360,7 +1360,8 @@
         "Compatibilidad",
         "Samsung y Xiaomi"
       ]
-    ]
+    ],
+    "full_image_url": "img/pep-acc-001.jpg"
   },
   {
     "brand": "Accesorios",
@@ -1370,7 +1371,7 @@
     "price_pyg": 220000,
     "description": "Batería portátil de alta capacidad para cargar dispositivos durante el día.",
     "category": "accesorios",
-    "image_url": "./assets/productos/pep-acc-002.png",
+    "image_url": "img/pep-acc-002.png",
     "image_alt": "Accesorios Power bank 20.000 mAh — foto referencial de producto real",
     "image_source_url": "https://uk.cygnett.com/cdn/shop/files/CY4345PBCHE-1_2835bd88-0f97-4a5b-9995-e76679fee60f_2376x.png?v=1737590386",
     "specifications": [
@@ -1386,7 +1387,8 @@
         "Extra",
         "Linterna integrada"
       ]
-    ]
+    ],
+    "full_image_url": "img/pep-acc-002.png"
   },
   {
     "brand": "Accesorios",
@@ -1396,7 +1398,7 @@
     "price_pyg": 150000,
     "description": "Auriculares inalámbricos TWS con conexión Bluetooth y estuche de carga.",
     "category": "accesorios",
-    "image_url": "./assets/productos/pep-acc-003.webp",
+    "image_url": "img/pep-acc-003.webp",
     "image_alt": "Accesorios Auriculares TWS Pro — foto referencial de producto real",
     "image_source_url": "https://image.made-in-china.com/202f0j00naqobgDGhZkL/Custom-Logo-New-Wireless-Earbuds-LED-Display-Audifonos-Bluetooth-5-0-Original-Tws-Lb-8-Stereo-Earphone.webp",
     "specifications": [
@@ -1412,7 +1414,8 @@
         "Incluye",
         "Estuche de carga"
       ]
-    ]
+    ],
+    "full_image_url": "img/pep-acc-003.webp"
   },
   {
     "brand": "Accesorios",
@@ -1422,7 +1425,7 @@
     "price_pyg": 350000,
     "description": "Reloj inteligente con pantalla táctil y funciones para actividad y llamadas.",
     "category": "accesorios",
-    "image_url": "./assets/productos/pep-acc-004.jpg",
+    "image_url": "img/pep-acc-004.jpg",
     "image_alt": "Accesorios Smartwatch Fit 2 — foto referencial de producto real",
     "image_source_url": "https://m.media-amazon.com/images/I/61KUCtwFklL.jpg",
     "specifications": [
@@ -1434,7 +1437,8 @@
         "Funciones",
         "Llamadas y pulsómetro"
       ]
-    ]
+    ],
+    "full_image_url": "img/pep-acc-004.jpg"
   },
   {
     "brand": "Accesorios",
@@ -1444,7 +1448,7 @@
     "price_pyg": 85000,
     "description": "Mouse inalámbrico sencillo para trabajar con notebook o computadora.",
     "category": "accesorios",
-    "image_url": "./assets/productos/pep-acc-005.webp",
+    "image_url": "img/pep-acc-005.webp",
     "image_alt": "Accesorios Mouse inalámbrico — foto referencial de producto real",
     "image_source_url": "https://www.kubii.com/12542-full_default/rii-wireless-mouse-with-usb-dongle.jpg",
     "specifications": [
@@ -1460,7 +1464,8 @@
         "Controles",
         "3 botones"
       ]
-    ]
+    ],
+    "full_image_url": "img/pep-acc-005.webp"
   },
   {
     "brand": "Accesorios",
@@ -1470,7 +1475,7 @@
     "price_pyg": 185000,
     "description": "Mochila porta notebook con protección para el uso diario y traslado.",
     "category": "accesorios",
-    "image_url": "./assets/productos/pep-acc-006.jpg",
+    "image_url": "img/pep-acc-006.jpg",
     "image_alt": "Accesorios Mochila porta notebook — foto referencial de producto real",
     "image_source_url": "https://m.media-amazon.com/images/I/41jzNj4Ly0L.jpg",
     "specifications": [
@@ -1482,7 +1487,8 @@
         "Protección",
         "Material impermeable"
       ]
-    ]
+    ],
+    "full_image_url": "img/pep-acc-006.jpg"
   },
   {
     "brand": "Accesorios",
@@ -1492,7 +1498,7 @@
     "price_pyg": 125000,
     "description": "Tarjeta microSD para ampliar el espacio de almacenamiento de equipos compatibles.",
     "category": "accesorios",
-    "image_url": "./assets/productos/pep-acc-007.jpg",
+    "image_url": "img/pep-acc-007.jpg",
     "image_alt": "Accesorios MicroSD 128 GB — foto referencial de producto real",
     "image_source_url": "https://i.ebayimg.com/images/g/UnMAAOSwz41g2hi0/s-l1200.jpg",
     "specifications": [
@@ -1508,7 +1514,8 @@
         "Incluye",
         "Adaptador"
       ]
-    ]
+    ],
+    "full_image_url": "img/pep-acc-007.jpg"
   },
   {
     "brand": "Accesorios",
@@ -1518,7 +1525,7 @@
     "price_pyg": 40000,
     "description": "Cable USB-C a USB-C para carga y conexión entre dispositivos compatibles.",
     "category": "accesorios",
-    "image_url": "./assets/productos/pep-acc-008.webp",
+    "image_url": "img/pep-acc-008.webp",
     "image_alt": "Accesorios Cable USB-C a USB-C — foto referencial de producto real",
     "image_source_url": "https://www.ktronix.com/medias/7705946478984-001-1400Wx1400H?context=bWFzdGVyfGltYWdlc3w5Nzk2fGltYWdlL3dlYnB8YURVM0wyZzFOQzh4TkRRNE56RXpNVEU1TXpNM05DODNOekExT1RRMk5EYzRPVGcwWHpBd01WOHhOREF3VjNneE5EQXdTQXwwODlhNjRjZmZjMTUzYjAyNTUwNDg1ZTcyZDc3M2NiMTdjMGNkZjRlZGY0NzFjZTEyMGIyZmJkYjcyYzhmMTI5",
     "specifications": [
@@ -1534,7 +1541,8 @@
         "Potencia admitida",
         "Hasta 60 W"
       ]
-    ]
+    ],
+    "full_image_url": "img/pep-acc-008.webp"
   },
   {
     "brand": "Accesorios",
@@ -1544,7 +1552,7 @@
     "price_pyg": 65000,
     "description": "Fundas y protectores de pantalla para varios modelos; consultá cuál está disponible.",
     "category": "accesorios",
-    "image_url": "./assets/productos/pep-acc-009.jpg",
+    "image_url": "img/pep-acc-009.jpg",
     "image_alt": "Accesorios Fundas y vidrios templados — foto referencial de producto real",
     "image_source_url": "https://cdn.reebelo.com/pim/products/P-NZCLOUD3IN1COMBOSCREENPROTECTORX2CLEARPHONECASEFORIPHONE13PROMAX/CLE-image-0.jpg",
     "specifications": [
@@ -1560,6 +1568,7 @@
         "Disponibilidad",
         "Consultar modelo"
       ]
-    ]
+    ],
+    "full_image_url": "img/pep-acc-009.jpg"
   }
 ]

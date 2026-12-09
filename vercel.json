@@ -1,0 +1,9 @@
+{
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/", "destination": "/Medina_Gimenez_Cielo_Monserrat_ExamenFinal/index.html" },
+    { "source": "/favicon.ico", "destination": "/Medina_Gimenez_Cielo_Monserrat_ExamenFinal/img/favicon.ico" },
+    { "source": "/apple-touch-icon.png", "destination": "/Medina_Gimenez_Cielo_Monserrat_ExamenFinal/img/apple-touch-icon.png" },
+    { "source": "/:ruta((?!Medina_Gimenez_Cielo_Monserrat_ExamenFinal/|documentacion/).*)", "destination": "/Medina_Gimenez_Cielo_Monserrat_ExamenFinal/:ruta" }
+  ]
+}

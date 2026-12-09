@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyConnect | Tienda online de celulares, notebooks y tablets en Paraguay</title>
+  <meta name="description" content="Celulares, notebooks, tablets y accesorios en SkyConnect · Tienda Online, Galería Jebai Center, Ciudad del Este. Garantía con factura y envíos a todo Paraguay. WhatsApp 0994 222 542.">
+  <meta name="keywords" content="celulares Ciudad del Este, notebooks Paraguay, tablets, accesorios, REDMAGIC, Xiaomi, iPhone, SkyConnect">
+  <meta property="og:title" content="SkyConnect · Tienda Online de tecnología">
+  <meta property="og:description" content="Tecnología al precio justo en Ciudad del Este. Consultá por WhatsApp.">
+  <meta name="theme-color" content="#1D4ED8">
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Íconos reutilizables (se usan con <use href="#icono-...">) -->
+  <svg class="iconos" aria-hidden="true" focusable="false">
+    <symbol id="icono-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></symbol>
+    <symbol id="icono-flecha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icono-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="icono-escudo" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6L12 3Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8.8 12 2.2 2.2 4.2-4.4"/></symbol>
+    <symbol id="icono-etiqueta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 12V4.5A1.5 1.5 0 0 1 4.5 3H12l9 9-9 9-9-9Z"/><circle cx="8" cy="8" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="icono-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5v-9Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8.5 9h7M8.5 12h4.5"/></symbol>
+    <symbol id="icono-camion" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2.5 6h11v10h-11zM13.5 9.5h4l3 3.5V16h-7z"/><circle cx="6.5" cy="17.5" r="1.8" fill="#fff" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="17.5" r="1.8" fill="#fff" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="icono-tarjeta" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M3 10h18M7 15h3"/></symbol>
+    <symbol id="icono-cambio" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 9a8 8 0 0 1 14.5-3.5L20 7M20 3v4h-4M20 15a8 8 0 0 1-14.5 3.5L4 17m0 4v-4h4"/></symbol>
+    <symbol id="icono-ubicacion" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="icono-telefono" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5L16 14l4 1.5V19a1.5 1.5 0 0 1-1.5 1.5A15.5 15.5 0 0 1 3.5 5.5 1.5 1.5 0 0 1 5 4Z"/></symbol>
+    <symbol id="icono-correo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+    <symbol id="icono-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="icono-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="icono-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4a20 20 0 0 0-2.3-.1c-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.4V21h3.1Z"/></symbol>
+    <symbol id="icono-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3h-3.1v12.3a2.8 2.8 0 1 1-2-2.7V9.4a6 6 0 1 0 5.1 5.9V9.1a7.6 7.6 0 0 0 4.4 1.4V7.4a4.5 4.5 0 0 1-4.4-4.4Z"/></symbol>
+    <symbol id="icono-buscar" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="icono-arriba" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="icono-estrella" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></symbol>
+  </svg>
+
+  <div class="progreso" id="progreso" aria-hidden="true"></div>
+
+  <!-- ===== Barra de navegación fija ===== -->
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado__barra">
+      <a class="marca" href="#inicio" aria-label="SkyConnect · Tienda Online, ir al inicio">
+        <img class="marca__icono" src="img/favicon.svg" alt="Logotipo de SkyConnect" width="42" height="42">
+        <span class="marca__texto">
+          <strong>SkyConnect</strong>
+          <small>Tienda Online</small>
+        </span>
+      </a>
+
+      <button class="menu-boton" id="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="navegacion" id="menu-principal" aria-label="Navegación principal">
+        <ul class="navegacion__lista">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#destacados">Destacados</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <a class="boton boton--whatsapp boton--chico"
+           href="https://wa.me/595994222542?text=%C2%A1Hola%20SkyConnect!%20%F0%9F%91%8B%20Quiero%20consultar%20por%20un%20producto%20%F0%9F%93%B1%F0%9F%92%BB"
+           target="_blank" rel="noopener noreferrer">
+          <svg class="icono" aria-hidden="true"><use href="#icono-whatsapp"></use></svg>
+          WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero__adorno hero__adorno--uno" aria-hidden="true"></div>
+      <div class="hero__adorno hero__adorno--dos" aria-hidden="true"></div>
+
+      <div class="contenedor hero__contenido">
+        <div class="hero__texto">
+          <p class="pastilla"><span class="pastilla__punto"></span> Galería Jebai Center · Ciudad del Este</p>
+          <h1>Tecnología al <span class="degradado">precio justo.</span></h1>
+          <p class="hero__subtitulo">Celulares, notebooks, tablets y accesorios con garantía oficial. Retirá en el local o recibilo en tu casa, en todo el Paraguay.</p>
+
+          <div class="hero__acciones">
+            <a class="boton boton--primario boton--grande" href="#productos">
+              Ver productos
+              <svg class="icono" aria-hidden="true"><use href="#icono-flecha"></use></svg>
+            </a>
+            <a class="boton boton--whatsapp boton--grande"
+               href="https://wa.me/595994222542?text=%C2%A1Hola%20SkyConnect!%20%F0%9F%91%8B%20Quiero%20consultar%20por%20un%20producto%20%F0%9F%93%B1%F0%9F%92%BB"
+               target="_blank" rel="noopener noreferrer">
+              <svg class="icono" aria-hidden="true"><use href="#icono-whatsapp"></use></svg>
+              Consultar por WhatsApp
+            </a>
+          </div>
+
+          <ul class="hero__beneficios">
+            <li><svg class="icono" aria-hidden="true"><use href="#icono-check"></use></svg> Garantía con factura</li>
+            <li><svg class="icono" aria-hidden="true"><use href="#icono-check"></use></svg> Envíos a todo el país</li>
+            <li><svg class="icono" aria-hidden="true"><use href="#icono-check"></use></svg> Pagás en Gs., USD o R$</li>
+          </ul>
+        </div>
+
+        <div class="hero__vitrina">
+          <div class="hero__circulo" aria-hidden="true"></div>
+          <div class="vitrina" id="vitrina" role="region" aria-roledescription="carrusel" aria-label="Equipos destacados">
+            <figure class="vitrina__slide activa" data-sku="PEP-CEL-007" aria-roledescription="diapositiva" aria-label="1 de 6: REDMAGIC 11 Pro">
+              <img class="hero__producto" src="img/pep-cel-007.png" alt="Celular REDMAGIC 11 Pro plateado, vista trasera con anillo de luz azul y pantalla" width="600" height="600">
+              <figcaption>
+                <span class="chip-flotante chip-flotante--arriba"><span class="chip-flotante__icono"><svg class="icono" aria-hidden="true"><use href="#icono-etiqueta"></use></svg></span><span><small>Selección gamer</small><strong>REDMAGIC 11 Pro</strong></span></span>
+                <span class="chip-flotante chip-flotante--abajo"><span class="chip-flotante__icono chip-flotante__icono--naranja"><svg class="icono" aria-hidden="true"><use href="#icono-escudo"></use></svg></span><span><small>144 Hz y ventilador</small><strong>Gs. 7.440.000</strong></span></span>
+              </figcaption>
+            </figure>
+            <figure class="vitrina__slide" data-sku="PEP-CEL-001" aria-roledescription="diapositiva" aria-label="2 de 6: Galaxy S26 Ultra" aria-hidden="true">
+              <img class="hero__producto" src="img/pep-cel-001-normalizada.png" alt="Samsung Galaxy S26 Ultra violeta con S Pen, vista trasera y frontal" width="600" height="600" loading="lazy">
+              <figcaption>
+                <span class="chip-flotante chip-flotante--arriba"><span class="chip-flotante__icono"><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg></span><span><small>Cámara de 200 MP</small><strong>Galaxy S26 Ultra</strong></span></span>
+                <span class="chip-flotante chip-flotante--abajo"><span class="chip-flotante__icono chip-flotante__icono--naranja"><svg class="icono" aria-hidden="true"><use href="#icono-escudo"></use></svg></span><span><small>Pantalla de 6,9″</small><strong>Gs. 8.080.000</strong></span></span>
+              </figcaption>
+            </figure>
+            <figure class="vitrina__slide" data-sku="PEP-CEL-004" aria-roledescription="diapositiva" aria-label="3 de 6: iPhone 18 Pro Max" aria-hidden="true">
+              <img class="hero__producto" src="img/pep-cel-004-v2-normalizada.png" alt="Apple iPhone 18 Pro Max color bordó, vista trasera y frontal" width="600" height="600" loading="lazy">
+              <figcaption>
+                <span class="chip-flotante chip-flotante--arriba"><span class="chip-flotante__icono"><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg></span><span><small>Foto y video pro</small><strong>iPhone 18 Pro Max</strong></span></span>
+                <span class="chip-flotante chip-flotante--abajo"><span class="chip-flotante__icono chip-flotante__icono--naranja"><svg class="icono" aria-hidden="true"><use href="#icono-escudo"></use></svg></span><span><small>Chip A20 Pro</small><strong>Gs. 9.600.000</strong></span></span>
+              </figcaption>
+            </figure>
+            <figure class="vitrina__slide" data-sku="PEP-NOT-006" aria-roledescription="diapositiva" aria-label="4 de 6: Acer Nitro V 15" aria-hidden="true">
+              <img class="hero__producto" src="img/pep-not-006-v2-normalizada.png" alt="Notebook gamer Acer Nitro V 15 abierta, color negro" width="600" height="600" loading="lazy">
+              <figcaption>
+                <span class="chip-flotante chip-flotante--arriba"><span class="chip-flotante__icono"><svg class="icono" aria-hidden="true"><use href="#icono-etiqueta"></use></svg></span><span><small>Notebook gamer</small><strong>Acer Nitro V 15</strong></span></span>
+                <span class="chip-flotante chip-flotante--abajo"><span class="chip-flotante__icono chip-flotante__icono--naranja"><svg class="icono" aria-hidden="true"><use href="#icono-escudo"></use></svg></span><span><small>RTX 2050 · 144 Hz</small><strong>Gs. 7.300.000</strong></span></span>
+              </figcaption>
+            </figure>
+            <figure class="vitrina__slide" data-sku="PEP-TAB-003" aria-roledescription="diapositiva" aria-label="5 de 6: iPad 11 (A16)" aria-hidden="true">
+              <img class="hero__producto" src="img/pep-tab-003-normalizada.png" alt="Tablet Apple iPad 11 azul con pantalla colorida" width="600" height="600" loading="lazy">
+              <figcaption>
+                <span class="chip-flotante chip-flotante--arriba"><span class="chip-flotante__icono"><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg></span><span><small>Para estudiar y crear</small><strong>iPad 11 (A16)</strong></span></span>
+                <span class="chip-flotante chip-flotante--abajo"><span class="chip-flotante__icono chip-flotante__icono--naranja"><svg class="icono" aria-hidden="true"><use href="#icono-escudo"></use></svg></span><span><small>Liquid Retina de 11″</small><strong>Gs. 2.980.000</strong></span></span>
+              </figcaption>
+            </figure>
+            <figure class="vitrina__slide" data-sku="PEP-ACC-002" aria-roledescription="diapositiva" aria-label="6 de 6: Power bank 20.000 mAh" aria-hidden="true">
+              <img class="hero__producto" src="img/pep-acc-002.png" alt="Power bank negro de 20.000 mAh con pantalla de carga y puertos USB" width="600" height="600" loading="lazy">
+              <figcaption>
+                <span class="chip-flotante chip-flotante--arriba"><span class="chip-flotante__icono"><svg class="icono" aria-hidden="true"><use href="#icono-etiqueta"></use></svg></span><span><small>Más energía</small><strong>Power bank 20.000 mAh</strong></span></span>
+                <span class="chip-flotante chip-flotante--abajo"><span class="chip-flotante__icono chip-flotante__icono--naranja"><svg class="icono" aria-hidden="true"><use href="#icono-escudo"></use></svg></span><span><small>2 USB + 1 USB-C</small><strong>Gs. 220.000</strong></span></span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="vitrina__controles">
+            <div class="vitrina__puntos" id="vitrina-puntos" aria-label="Elegir equipo"></div>
+            <button class="vitrina__ver" id="vitrina-ver" type="button">Ver detalles</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Categorías (atajos al catálogo) ===== -->
+    <section class="categorias" aria-labelledby="titulo-categorias">
+      <div class="contenedor">
+        <h2 class="oculto" id="titulo-categorias">Explorá por categoría</h2>
+        <div class="categorias__grilla">
+          <a class="categoria" href="#productos" data-filtro-rapido="celulares">
+            <span class="categoria__texto">
+              <strong>Celulares</strong>
+              <small data-resumen="celulares">Samsung, iPhone, Xiaomi, POCO</small>
+            </span>
+            <img src="img/pep-cel-005-normalizada.png" alt="Celular Apple iPhone 17" width="96" height="96">
+          </a>
+          <a class="categoria" href="#productos" data-filtro-rapido="notebooks">
+            <span class="categoria__texto">
+              <strong>Notebooks</strong>
+              <small data-resumen="notebooks">HP, Acer y Dell</small>
+            </span>
+            <img src="img/pep-not-001-normalizada.png" alt="Notebook HP 15-fd0 Core i5" width="96" height="96">
+          </a>
+          <a class="categoria" href="#productos" data-filtro-rapido="tablets">
+            <span class="categoria__texto">
+              <strong>Tablets</strong>
+              <small data-resumen="tablets">Samsung, iPad y Xiaomi</small>
+            </span>
+            <img src="img/pep-tab-003-normalizada.png" alt="Tablet Apple iPad 11 (A16)" width="96" height="96">
+          </a>
+          <a class="categoria" href="#productos" data-filtro-rapido="accesorios">
+            <span class="categoria__texto">
+              <strong>Accesorios</strong>
+              <small data-resumen="accesorios">Cargadores, audio y más</small>
+            </span>
+            <img src="img/pep-acc-003.webp" alt="Auriculares inalámbricos TWS Pro" width="96" height="96">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Marcas ===== -->
+    <section class="marcas" aria-label="Marcas que trabajamos">
+      <div class="marcas__pista">
+        <ul class="marcas__lista">
+          <li>Samsung</li><li>Apple</li><li>Xiaomi</li><li>REDMAGIC</li><li>POCO</li><li>Honor</li><li>HP</li><li>Acer</li><li>Dell</li>
+        </ul>
+        <ul class="marcas__lista" aria-hidden="true">
+          <li>Samsung</li><li>Apple</li><li>Xiaomi</li><li>REDMAGIC</li><li>POCO</li><li>Honor</li><li>HP</li><li>Acer</li><li>Dell</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Oportunidades ===== -->
+    <section class="seccion seccion--sin-borde" aria-labelledby="titulo-oportunidades">
+      <div class="contenedor">
+        <header class="encabezado-seccion revelar">
+          <div>
+            <p class="antetitulo">Oportunidades</p>
+            <h2 id="titulo-oportunidades">Elegí tu próximo <span class="degradado">equipo.</span></h2>
+          </div>
+          <p>Promociones vigentes en la tienda. Consultá disponibilidad por WhatsApp.</p>
+        </header>
+
+        <div class="cupones">
+          <article class="cupon revelar">
+            <div class="cupon__cuerpo">
+              <p class="cupon__tipo">Vuelta a clases</p>
+              <h3>Notebooks desde <span>Gs. 2.900.000</span></h3>
+              <p>Acer Aspire 3 con SSD, ideal para la facultad.</p>
+            </div>
+            <a class="cupon__accion" href="#productos" data-filtro-rapido="notebooks">Ver notebooks</a>
+          </article>
+          <article class="cupon cupon--naranja revelar">
+            <div class="cupon__cuerpo">
+              <p class="cupon__tipo">Delivery en CDE</p>
+              <h3>Envío gratis desde <span>Gs. 500.000</span></h3>
+              <p>Te lo llevamos en moto dentro de Ciudad del Este.</p>
+            </div>
+            <a class="cupon__accion" href="#servicios">Ver condiciones</a>
+          </article>
+          <article class="cupon cupon--celeste revelar">
+            <div class="cupon__cuerpo">
+              <p class="cupon__tipo">Combo accesorios</p>
+              <h3>Power bank + cable USB-C <span>Gs. 190.000</span></h3>
+              <p>Más energía para tu día, todo en un solo combo.</p>
+            </div>
+            <a class="cupon__accion" href="#productos" data-filtro-rapido="accesorios">Ver accesorios</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Productos destacados (desde datos/productos.json) ===== -->
+    <section class="seccion seccion--blanca" id="destacados">
+      <div class="contenedor">
+        <header class="encabezado-seccion revelar">
+          <div>
+            <p class="antetitulo">SkyConnect · Lo más buscado</p>
+            <h2>Los más <span class="degradado">destacados.</span></h2>
+          </div>
+          <div class="carrusel__controles">
+            <button class="boton-circular" id="destacados-anterior" type="button" aria-label="Ver destacados anteriores">
+              <svg class="icono icono--invertido" aria-hidden="true"><use href="#icono-flecha"></use></svg>
+            </button>
+            <button class="boton-circular" id="destacados-siguiente" type="button" aria-label="Ver más destacados">
+              <svg class="icono" aria-hidden="true"><use href="#icono-flecha"></use></svg>
+            </button>
+          </div>
+        </header>
+
+        <div class="carrusel" id="lista-destacados" tabindex="0" aria-label="Productos destacados">
+          <p class="mensaje-vacio">Cargando productos…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Catálogo por categorías ===== -->
+    <section class="seccion" id="productos">
+      <div class="contenedor">
+        <header class="encabezado-seccion revelar">
+          <div>
+            <p class="antetitulo">Catálogo</p>
+            <h2>Encontrá lo que <span class="degradado">buscás.</span></h2>
+          </div>
+          <p>Filtrá por categoría, ordená por precio y elegí tu próximo equipo.</p>
+        </header>
+
+        <div class="catalogo">
+          <aside class="panel" aria-label="Filtros del catálogo">
+            <label class="buscador">
+              <span class="oculto">Buscar productos</span>
+              <svg class="icono" aria-hidden="true"><use href="#icono-buscar"></use></svg>
+              <input type="search" id="buscador" placeholder="Marca, modelo o SKU" autocomplete="off">
+            </label>
+
+            <div class="panel__grupo">
+              <h3 class="panel__titulo">Categorías</h3>
+              <div class="filtros" role="group" aria-label="Filtrar por categoría">
+                <button class="filtro activo" type="button" data-categoria="todos" aria-pressed="true">Todos <span data-cantidad="todos"></span></button>
+                <button class="filtro" type="button" data-categoria="celulares" aria-pressed="false">Celulares <span data-cantidad="celulares"></span></button>
+                <button class="filtro" type="button" data-categoria="notebooks" aria-pressed="false">Notebooks <span data-cantidad="notebooks"></span></button>
+                <button class="filtro" type="button" data-categoria="tablets" aria-pressed="false">Tablets <span data-cantidad="tablets"></span></button>
+                <button class="filtro" type="button" data-categoria="accesorios" aria-pressed="false">Accesorios <span data-cantidad="accesorios"></span></button>
+              </div>
+            </div>
+
+            <div class="panel__grupo">
+              <label class="panel__titulo" for="orden">Ordenar por</label>
+              <select class="selector" id="orden">
+                <option value="destacados">Destacados primero</option>
+                <option value="precio-menor">Menor precio</option>
+                <option value="precio-mayor">Mayor precio</option>
+                <option value="nombre">Nombre (A–Z)</option>
+              </select>
+            </div>
+
+            <div class="panel__grupo">
+              <label class="panel__titulo" for="precio-maximo">Precio máximo</label>
+              <input class="rango" type="range" id="precio-maximo" min="0" max="10000000" step="50000" value="10000000">
+              <p class="panel__valor" id="precio-maximo-valor">Sin límite</p>
+            </div>
+
+            <button class="enlace-boton" id="limpiar-filtros" type="button">Limpiar filtros</button>
+          </aside>
+
+          <div class="catalogo__resultados">
+            <p class="catalogo__contador" id="contador" aria-live="polite"></p>
+            <div class="grilla-productos" id="lista-productos"></div>
+            <p class="mensaje-vacio" id="sin-resultados" hidden>No encontramos productos con esos filtros. Probá con otra búsqueda.</p>
+            <div class="catalogo__mas">
+              <button class="boton boton--contorno" id="ver-mas" type="button" hidden>Ver más productos</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Servicios / ¿Por qué elegirnos? ===== -->
+    <section class="seccion seccion--blanca" id="servicios">
+      <div class="contenedor">
+
+        <div class="nosotros">
+          <article class="nosotros__tarjeta revelar">
+            <p class="antetitulo">Sobre SkyConnect · Desde 2015</p>
+            <h2>Tu tienda de tecnología en el microcentro de CDE</h2>
+            <p>SkyConnect empezó como un pequeño local en el microcentro de Ciudad del Este y hoy atiende a clientes de todo el país desde la Galería Jebai Center.</p>
+            <p>Trabajamos con <strong>Samsung, Apple, Xiaomi, REDMAGIC, HP, Acer y Dell</strong>, con equipos nuevos, factura y garantía real. Te asesoramos por WhatsApp para que elijas según tu presupuesto y te lo enviamos a donde estés.</p>
+            <ul class="nosotros__cifras">
+              <li><strong data-contar="10">10</strong><span>años en CDE</span></li>
+              <li><strong data-contar="34">34</strong><span>equipos en catálogo</span></li>
+              <li><strong data-contar="12">12</strong><span>meses de garantía</span></li>
+            </ul>
+          </article>
+
+          <div class="nosotros__razones">
+            <header class="revelar">
+              <p class="antetitulo antetitulo--naranja">Nuestros diferenciales</p>
+              <h2>¿Por qué elegirnos?</h2>
+            </header>
+            <div class="razones">
+              <article class="razon revelar">
+                <span class="razon__icono"><svg class="icono" aria-hidden="true"><use href="#icono-etiqueta"></use></svg></span>
+                <h3>Precios de frontera</h3>
+                <p>Compramos directo y trasladamos el ahorro al precio final.</p>
+              </article>
+              <article class="razon revelar">
+                <span class="razon__icono razon__icono--naranja"><svg class="icono" aria-hidden="true"><use href="#icono-escudo"></use></svg></span>
+                <h3>Garantía real</h3>
+                <p>12 meses con factura en equipos nuevos.</p>
+              </article>
+              <article class="razon revelar">
+                <span class="razon__icono"><svg class="icono" aria-hidden="true"><use href="#icono-chat"></use></svg></span>
+                <h3>Atención personalizada</h3>
+                <p>Te ayudamos a elegir por WhatsApp según tu presupuesto.</p>
+              </article>
+              <article class="razon revelar">
+                <span class="razon__icono razon__icono--naranja"><svg class="icono" aria-hidden="true"><use href="#icono-camion"></use></svg></span>
+                <h3>Envíos a todo el país</h3>
+                <p>Retiro en el local, delivery en CDE o encomienda nacional.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="politicas">
+          <article class="politica revelar">
+            <svg class="icono politica__icono" aria-hidden="true"><use href="#icono-escudo"></use></svg>
+            <h3>Garantía</h3>
+            <p>12 meses en celulares, notebooks y tablets. 6 meses en accesorios. Siempre con factura.</p>
+          </article>
+          <article class="politica revelar">
+            <svg class="icono politica__icono" aria-hidden="true"><use href="#icono-tarjeta"></use></svg>
+            <h3>Medios de pago</h3>
+            <p>Transferencia bancaria. Al retirar en el local, también QR o efectivo en guaraníes, dólares o reales.</p>
+          </article>
+          <article class="politica revelar">
+            <svg class="icono politica__icono" aria-hidden="true"><use href="#icono-camion"></use></svg>
+            <h3>Envíos</h3>
+            <p>Retiro sin costo. Delivery gratis en CDE desde Gs. 500.000. Encomienda nacional a cargo del cliente.</p>
+          </article>
+          <article class="politica revelar">
+            <svg class="icono politica__icono" aria-hidden="true"><use href="#icono-cambio"></use></svg>
+            <h3>Cambios</h3>
+            <p>Hasta 7 días con factura, producto sin uso y en su caja original.</p>
+          </article>
+        </div>
+
+        <div class="pasos revelar">
+          <h3 class="pasos__titulo">Comprar en SkyConnect es así de simple</h3>
+          <ol class="pasos__lista">
+            <li>
+              <span class="pasos__numero">1</span>
+              <strong>Elegí tu equipo</strong>
+              <p>Mirá el catálogo y las fichas técnicas de cada modelo.</p>
+            </li>
+            <li>
+              <span class="pasos__numero">2</span>
+              <strong>Consultá por WhatsApp</strong>
+              <p>Confirmamos precio y stock, y te lo reservamos 24 horas.</p>
+            </li>
+            <li>
+              <span class="pasos__numero">3</span>
+              <strong>Retirá o recibilo</strong>
+              <p>Pasá por Jebai Center o te lo enviamos a todo el país.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonios ===== -->
+    <section class="seccion" id="testimonios">
+      <div class="contenedor">
+        <header class="encabezado-seccion revelar">
+          <div>
+            <p class="antetitulo">Experiencias</p>
+            <h2>Lo que cuentan nuestros <span class="degradado">clientes.</span></h2>
+          </div>
+          <div class="calificacion">
+            <strong>5,0</strong>
+            <span>
+              <span class="estrellas" aria-label="5 de 5 estrellas">
+                <svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg>
+              </span>
+              <small>Promedio de nuestros clientes</small>
+            </span>
+          </div>
+        </header>
+
+        <div class="testimonios">
+          <article class="testimonio revelar">
+            <p class="estrellas" aria-label="5 de 5 estrellas">
+              <svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg>
+            </p>
+            <blockquote>Compré el Redmi Note 15 y llegó al día siguiente a Hernandarias. Excelente precio.</blockquote>
+            <footer class="testimonio__autor">
+              <span class="avatar" aria-hidden="true">MR</span>
+              <span><strong>Marcos R.</strong><small>Hernandarias</small></span>
+            </footer>
+          </article>
+          <article class="testimonio revelar">
+            <p class="estrellas" aria-label="5 de 5 estrellas">
+              <svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg>
+            </p>
+            <blockquote>Me ayudaron a elegir la notebook para la facultad por WhatsApp. Muy buena atención.</blockquote>
+            <footer class="testimonio__autor">
+              <span class="avatar" aria-hidden="true">CD</span>
+              <span><strong>Camila D.</strong><small>Minga Guazú</small></span>
+            </footer>
+          </article>
+          <article class="testimonio revelar">
+            <p class="estrellas" aria-label="5 de 5 estrellas">
+              <svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg>
+            </p>
+            <blockquote>Garantía de verdad: me cambiaron el cargador sin hacer problema.</blockquote>
+            <footer class="testimonio__autor">
+              <span class="avatar" aria-hidden="true">LA</span>
+              <span><strong>Luis A.</strong><small>Encarnación</small></span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Preguntas frecuentes ===== -->
+    <section class="seccion seccion--blanca" id="faq">
+      <div class="contenedor faq">
+        <div class="faq__intro revelar">
+          <p class="antetitulo">Todo claro</p>
+          <h2>Preguntas <span class="degradado">frecuentes.</span></h2>
+          <p>¿Tenés otra duda? Te respondemos por WhatsApp en horario de atención.</p>
+          <a class="boton boton--whatsapp"
+             href="https://wa.me/595994222542?text=%C2%A1Hola%20SkyConnect!%20%F0%9F%91%8B%20Tengo%20una%20consulta%20%F0%9F%99%8B"
+             target="_blank" rel="noopener noreferrer">
+            <svg class="icono" aria-hidden="true"><use href="#icono-whatsapp"></use></svg>
+            Preguntar por WhatsApp
+          </a>
+        </div>
+
+        <div class="preguntas revelar">
+          <details class="pregunta" open>
+            <summary>¿Hacen envíos a otras ciudades?</summary>
+            <p>Sí, enviamos a todo el Paraguay por encomienda. Dentro de Ciudad del Este el delivery es gratis desde Gs. 500.000.</p>
+          </details>
+          <details class="pregunta">
+            <summary>¿Los precios incluyen IVA?</summary>
+            <p>Sí, todos los precios publicados son finales e incluyen factura.</p>
+          </details>
+          <details class="pregunta">
+            <summary>¿Puedo pagar en dólares?</summary>
+            <p>Sí. Aceptamos guaraníes, dólares y reales; la cotización se confirma al momento de pagar.</p>
+          </details>
+          <details class="pregunta">
+            <summary>¿Qué garantía tienen los equipos?</summary>
+            <p>12 meses en celulares, notebooks y tablets; 6 meses en accesorios, siempre con factura.</p>
+          </details>
+          <details class="pregunta">
+            <summary>¿Cómo reservo un producto?</summary>
+            <p>Escribinos por WhatsApp con tu nombre y el SKU del producto; lo reservamos 24 horas sin cargo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contacto ===== -->
+    <section class="seccion" id="contacto">
+      <div class="contenedor">
+        <header class="encabezado-seccion revelar">
+          <div>
+            <p class="antetitulo">Visitanos o escribinos</p>
+            <h2>Contacto y <span class="degradado">ubicación.</span></h2>
+          </div>
+          <p>Estamos en el microcentro de Ciudad del Este, listos para asesorarte.</p>
+        </header>
+
+        <address class="datos-grilla">
+          <div class="dato-tarjeta revelar">
+            <span class="dato__icono"><svg class="icono" aria-hidden="true"><use href="#icono-ubicacion"></use></svg></span>
+            <h3>Dirección</h3>
+            <p>Galería Jebai Center, Av. Carlos Antonio López c/ Av. Adrián Jara, microcentro de Ciudad del Este, Alto Paraná.</p>
+            <a class="dato-tarjeta__accion" href="https://www.google.com/maps/search/?api=1&amp;query=Galer%C3%ADa+Jebai+Center%2C+Ciudad+del+Este%2C+Paraguay" target="_blank" rel="noopener noreferrer">Cómo llegar <svg class="icono" aria-hidden="true"><use href="#icono-flecha"></use></svg></a>
+          </div>
+          <div class="dato-tarjeta revelar">
+            <span class="dato__icono dato__icono--verde"><svg class="icono" aria-hidden="true"><use href="#icono-whatsapp"></use></svg></span>
+            <h3>Teléfono y WhatsApp</h3>
+            <p><strong>0994 222 542</strong><br>Consultas de precio, stock y reservas.</p>
+            <a class="dato-tarjeta__accion" href="https://wa.me/595994222542?text=%C2%A1Hola%20SkyConnect!%20%F0%9F%91%8B%20Quiero%20consultar%20por%20un%20producto%20%F0%9F%93%B1%F0%9F%92%BB" target="_blank" rel="noopener noreferrer">Escribir ahora <svg class="icono" aria-hidden="true"><use href="#icono-flecha"></use></svg></a>
+          </div>
+          <div class="dato-tarjeta revelar">
+            <span class="dato__icono dato__icono--naranja"><svg class="icono" aria-hidden="true"><use href="#icono-correo"></use></svg></span>
+            <h3>Correo electrónico</h3>
+            <p><strong>skyconnect.ventas@gmail.com</strong><br>Presupuestos para empresas y facturas.</p>
+            <a class="dato-tarjeta__accion" href="mailto:skyconnect.ventas@gmail.com">Enviar correo <svg class="icono" aria-hidden="true"><use href="#icono-flecha"></use></svg></a>
+          </div>
+          <div class="dato-tarjeta revelar">
+            <span class="dato__icono"><svg class="icono" aria-hidden="true"><use href="#icono-reloj"></use></svg></span>
+            <h3>Horario de atención</h3>
+            <ul class="horario">
+              <li><span>Lunes a viernes</span><strong>08:00 – 16:00</strong></li>
+              <li><span>Sábados</span><strong>08:00 – 13:00</strong></li>
+              <li><span>Domingos</span><strong>Cerrado</strong></li>
+            </ul>
+          </div>
+        </address>
+
+        <div class="contacto">
+          <div class="tarjeta-contacto revelar">
+            <h3>Envianos tu consulta</h3>
+            <p class="tarjeta-contacto__nota">Completá tus datos y te respondemos a tu correo en horario de atención.</p>
+            <form class="formulario" id="formulario-contacto" novalidate>
+              <div class="formulario__fila">
+                <div class="campo">
+                  <label for="nombre">Nombre</label>
+                  <input type="text" id="nombre" name="nombre" autocomplete="name" maxlength="80" placeholder="Tu nombre" aria-describedby="error-nombre">
+                  <p class="campo__error" id="error-nombre"></p>
+                </div>
+                <div class="campo">
+                  <label for="correo">Correo electrónico</label>
+                  <input type="email" id="correo" name="correo" autocomplete="email" maxlength="120" placeholder="nombre@correo.com" aria-describedby="error-correo">
+                  <p class="campo__error" id="error-correo"></p>
+                </div>
+              </div>
+              <div class="campo">
+                <label for="mensaje">Mensaje <span class="campo__contador" id="contador-mensaje">0/500</span></label>
+                <textarea id="mensaje" name="mensaje" rows="4" maxlength="500" placeholder="Contanos qué equipo buscás" aria-describedby="error-mensaje"></textarea>
+                <p class="campo__error" id="error-mensaje"></p>
+              </div>
+              <button class="boton boton--primario boton--ancho" type="submit">
+                <svg class="icono" aria-hidden="true"><use href="#icono-correo"></use></svg><span> Enviar consulta</span>
+              </button>
+              <div class="formulario__estado" id="estado-formulario" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="mapa revelar">
+            <iframe
+              title="Mapa de ubicación de Galería Jebai Center, Ciudad del Este"
+              src="https://maps.google.com/maps?q=Galer%C3%ADa%20Jebai%20Center%2C%20Ciudad%20del%20Este%2C%20Paraguay&amp;z=16&amp;output=embed"
+              loading="lazy" referrerpolicy="no-referrer"></iframe>
+            <a class="mapa__enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Galer%C3%ADa+Jebai+Center%2C+Ciudad+del+Este%2C+Paraguay" target="_blank" rel="noopener noreferrer">
+              <span><strong>Galería Jebai Center</strong><small>Microcentro de Ciudad del Este</small></span>
+              <svg class="icono" aria-hidden="true"><use href="#icono-flecha"></use></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__aviso">
+        <div>
+          <h2>¿Buscás un equipo en particular?</h2>
+          <p>Escribinos y te pasamos precio y disponibilidad al instante.</p>
+        </div>
+        <a class="boton boton--verde-claro"
+           href="https://wa.me/595994222542?text=%C2%A1Hola%20SkyConnect!%20%F0%9F%91%8B%20Quiero%20consultar%20por%20un%20producto%20%F0%9F%93%B1%F0%9F%92%BB"
+           target="_blank" rel="noopener noreferrer">
+          <svg class="icono" aria-hidden="true"><use href="#icono-whatsapp"></use></svg>
+          Escribinos
+        </a>
+      </div>
+
+      <div class="pie__cabecera">
+        <div class="pie__marca">
+          <a class="marca marca--clara" href="#inicio">
+            <img class="marca__icono" src="img/favicon.svg" alt="Logotipo de SkyConnect" width="42" height="42">
+            <span class="marca__texto"><strong>SkyConnect</strong><small>Tienda Online</small></span>
+          </a>
+          <p>Celulares, notebooks, tablets y accesorios con garantía, en el microcentro de Ciudad del Este desde 2015.</p>
+        </div>
+
+        <ul class="redes" aria-label="Redes sociales">
+          <li><a href="https://www.instagram.com/skyconnect" target="_blank" rel="noopener noreferrer"><span class="redes__icono"><svg class="icono" aria-hidden="true"><use href="#icono-instagram"></use></svg></span><span class="redes__texto"><strong>@skyconnect</strong><small>Instagram</small></span></a></li>
+          <li><a href="https://www.facebook.com/skyconnect" target="_blank" rel="noopener noreferrer"><span class="redes__icono"><svg class="icono" aria-hidden="true"><use href="#icono-facebook"></use></svg></span><span class="redes__texto"><strong>SkyConnect</strong><small>Facebook</small></span></a></li>
+          <li><a href="https://www.tiktok.com/@skyconnect" target="_blank" rel="noopener noreferrer"><span class="redes__icono"><svg class="icono" aria-hidden="true"><use href="#icono-tiktok"></use></svg></span><span class="redes__texto"><strong>@skyconnect</strong><small>TikTok</small></span></a></li>
+        </ul>
+      </div>
+
+      <div class="pie__grilla">
+        <nav aria-label="Secciones del sitio">
+          <h3>Secciones</h3>
+          <ul class="pie__lista">
+            <li><a href="#destacados">Productos destacados</a></li>
+            <li><a href="#productos">Catálogo</a></li>
+            <li><a href="#servicios">Garantía, pagos y envíos</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </nav>
+
+        <address class="pie__contacto">
+          <h3>Contacto</h3>
+          <ul class="pie__lista pie__lista--iconos">
+            <li><svg class="icono" aria-hidden="true"><use href="#icono-ubicacion"></use></svg> <span>Galería Jebai Center, microcentro de Ciudad del Este</span></li>
+            <li><svg class="icono" aria-hidden="true"><use href="#icono-whatsapp"></use></svg> <a href="https://wa.me/595994222542?text=%C2%A1Hola%20SkyConnect!%20%F0%9F%91%8B%20Quiero%20consultar%20por%20un%20producto%20%F0%9F%93%B1%F0%9F%92%BB" target="_blank" rel="noopener noreferrer">0994 222 542</a></li>
+            <li><svg class="icono" aria-hidden="true"><use href="#icono-telefono"></use></svg> <a href="tel:+59561512345">(061) 512 345</a></li>
+            <li><svg class="icono" aria-hidden="true"><use href="#icono-correo"></use></svg> <a href="mailto:skyconnect.ventas@gmail.com">skyconnect.ventas@gmail.com</a></li>
+          </ul>
+        </address>
+
+        <div class="pie__horario">
+          <h3>Horario</h3>
+          <ul class="pie__lista">
+            <li><span>Lun a vie</span><strong>08:00 – 16:00</strong></li>
+            <li><span>Sábados</span><strong>08:00 – 13:00</strong></li>
+            <li><span>Domingos</span><strong>Cerrado</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pie__base">
+        <p>© 2026 <strong>SkyConnect S.R.L.</strong> · RUC <strong>80123456-7</strong> · Todos los derechos reservados.</p>
+        <p>Ciudad del Este · Paraguay</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-flotante" href="https://wa.me/595994222542?text=%C2%A1Hola%20SkyConnect!%20%F0%9F%91%8B%20Quiero%20consultar%20por%20un%20producto%20%F0%9F%93%B1%F0%9F%92%BB" target="_blank" rel="noopener noreferrer" aria-label="Escribinos por WhatsApp">
+
+    <svg class="icono" aria-hidden="true"><use href="#icono-whatsapp"></use></svg>
+
+    <span class="whatsapp-flotante__texto">¿Dudas? Escribinos</span>
+
+  </a>
+
+  <button class="volver-arriba" id="volver-arriba" type="button" aria-label="Volver arriba">
+    <svg class="icono" aria-hidden="true"><use href="#icono-arriba"></use></svg>
+  </button>
+
+  <!-- ===== Ficha de producto ===== -->
+  <dialog class="dialogo ficha" id="ficha" aria-labelledby="ficha-titulo">
+    <button class="dialogo__cerrar" type="button" data-cerrar aria-label="Cerrar ficha">×</button>
+    <div class="ficha__contenido">
+      <figure class="ficha__imagen">
+        <img id="ficha-imagen" src="img/favicon.svg" alt="Foto del producto seleccionado">
+        <a id="ficha-ampliar" href="img/favicon.svg" target="_blank" rel="noopener noreferrer">Ver foto ampliada</a>
+      </figure>
+      <div class="ficha__texto">
+        <p class="antetitulo" id="ficha-categoria"></p>
+        <h2 id="ficha-titulo"></h2>
+        <p class="ficha__precio" id="ficha-precio"></p>
+        <p class="ficha__sku" id="ficha-sku"></p>
+        <h3>Descripción general</h3>
+        <p id="ficha-descripcion"></p>
+        <a class="boton boton--whatsapp boton--ancho" id="ficha-whatsapp" href="https://wa.me/595994222542?text=%C2%A1Hola%20SkyConnect!%20%F0%9F%91%8B%20Quiero%20consultar%20por%20un%20producto%20%F0%9F%93%B1%F0%9F%92%BB" target="_blank" rel="noopener noreferrer">
+          <svg class="icono" aria-hidden="true"><use href="#icono-whatsapp"></use></svg>
+          Consultar disponibilidad
+        </a>
+      </div>
+    </div>
+    <section class="ficha__especificaciones" aria-labelledby="ficha-especificaciones-titulo">
+      <div class="ficha__caja">
+        <h3 class="ficha__caja-titulo" id="ficha-especificaciones-titulo">
+          <svg class="icono" aria-hidden="true"><use href="#icono-check"></use></svg>
+          Especificaciones técnicas
+        </h3>
+        <table class="tabla-especificaciones">
+          <tbody id="ficha-especificaciones"></tbody>
+        </table>
+      </div>
+    </section>
+    <div class="ficha__relacionados">
+      <h3>También te puede interesar</h3>
+      <div class="relacionados" id="ficha-relacionados"></div>
+    </div>
+  </dialog>
+
+  <!--
+    Copia de respaldo del catálogo (igual a datos/productos.json).
+    Al abrir index.html con doble clic, el navegador bloquea fetch()
+    sobre archivos locales; en ese caso script.js usa esta copia.
+  -->
+  <script type="application/json" id="catalogo-respaldo">
+    [
+      {"brand":"Samsung","model":"Galaxy S26 Ultra 5G","featured":true,"sku":"PEP-CEL-001","price_pyg":8080000,"description":"Un celular premium para fotografía, productividad y entretenimiento con pantalla amplia y gran almacenamiento.","category":"celulares","image_url":"img/pep-cel-001-normalizada.png","image_alt":"Samsung Galaxy S26 Ultra 5G — foto referencial de producto real","image_source_url":"https://f.fcdn.app/imgs/9bffe1/stienda.uy/sam/e332/original/catalogo/SM-S948B88060978968211/1500-1500/samsung-galaxy-s26-ultra-5g-512-gb-ultra-violet.jpg","specifications":[["Pantalla","Dynamic AMOLED 2X de 6,9″"],["Memoria","12 GB RAM"],["Almacenamiento","512 GB"],["Cámara principal","200 MP"],["Batería","5.000 mAh"],["Resolución","QHD+ · 3120 × 1440 · hasta 120 Hz"],["Cámara ultra gran angular","50 MP"],["Teleobjetivos","10 MP con zoom óptico 3× · 50 MP con zoom óptico 5×"],["Cámara frontal","12 MP"],["Extras","S Pen integrado · resistencia IP68"]],"spec_source_url":"https://news.samsung.com/us/samsung-unveils-galaxy-s26-series-most-intuitive-galaxy-ai-phone-yet/","full_image_url":"img/pep-cel-001.jpg","general_description":"El Galaxy S26 Ultra reúne una pantalla Dynamic AMOLED 2X de 6,9 pulgadas, 12 GB de RAM y 512 GB de almacenamiento. El S Pen integrado y sus cámaras de alta resolución con zoom óptico 3× y 5× lo convierten en una opción para fotografía, productividad, creación de contenido y entretenimiento."},
+      {"brand":"Samsung","model":"Galaxy S26 5G","featured":true,"sku":"PEP-CEL-002","price_pyg":5230000,"description":"Formato compacto con pantalla fluida, cámara versátil y rendimiento de última generación.","category":"celulares","image_url":"img/pep-cel-002-normalizada.png","image_alt":"Samsung Galaxy S26 5G — foto referencial de producto real","image_source_url":"https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/S26256BL_.jpg","specifications":[["Pantalla","Dynamic AMOLED 2X de 6,3″ · 120 Hz"],["Memoria","12 GB RAM"],["Almacenamiento","256 GB"],["Cámaras traseras","50 MP + 10 MP + 12 MP"],["Batería","4.300 mAh"],["Resolución","FHD+ · 2340 × 1080 · hasta 120 Hz"],["Cámara frontal","12 MP"],["Conectividad","5G · Wi-Fi · Bluetooth"],["Seguridad","Lector de huellas y reconocimiento facial"]],"spec_source_url":"https://www.samsung.com/uk/support/mobile-devices/what-are-the-differences-between-the-galaxy-s26-and-s25-series/","full_image_url":"img/pep-cel-002.jpg","general_description":"El Galaxy S26 5G ofrece un formato más compacto con pantalla AMOLED de 6,3 pulgadas y tasa de refresco de hasta 120 Hz. Sus 12 GB de RAM, 256 GB de espacio y sistema de tres cámaras acompañan el uso diario, la fotografía y la multitarea."},
+      {"brand":"Samsung","model":"Galaxy S25 5G","featured":false,"sku":"PEP-CEL-003","price_pyg":4450000,"description":"Un equipo compacto de la serie Galaxy S con pantalla AMOLED fluida y conjunto de cámaras versátil.","category":"celulares","image_url":"img/pep-cel-003-normalizada.png","image_alt":"Samsung Galaxy S25 5G — foto referencial de producto real","image_source_url":"https://www.centar-tehnike.hr/upload/catalog/product/44022/download-5-_679224a7e5e8e.png","specifications":[["Pantalla","Dynamic AMOLED 2X de 6,2″ · hasta 120 Hz"],["Memoria","12 GB RAM"],["Almacenamiento","256 GB"],["Cámaras traseras","50 MP + 10 MP + 12 MP"],["Procesador","Snapdragon 8 Elite for Galaxy"],["Resolución","FHD+ · 2340 × 1080 · hasta 120 Hz"],["Cámara frontal","12 MP"],["Batería","4.000 mAh típicos"],["Conectividad","5G · Wi-Fi · Bluetooth"],["Protección","IP68"]],"spec_source_url":"https://www.samsungmobilepress.com/media-assets/galaxy-s25?tab=specs","full_image_url":"img/pep-cel-003.png","general_description":"El Galaxy S25 5G combina una pantalla AMOLED de 6,2 pulgadas con 12 GB de RAM y 256 GB de almacenamiento. Su cámara principal de 50 MP, teleobjetivo y procesador Snapdragon 8 Elite for Galaxy están pensados para fotos, aplicaciones exigentes y uso cotidiano."},
+      {"brand":"Apple","model":"iPhone 18 Pro Max","featured":true,"sku":"PEP-CEL-004","price_pyg":9600000,"description":"iPhone de gran formato pensado para foto y video avanzados, con pantalla OLED y amplio espacio.","category":"celulares","image_url":"img/pep-cel-004-v2-normalizada.png","image_alt":"Apple iPhone 18 Pro Max — foto referencial de producto real","image_source_url":"https://www.phonebunch.com/phone-pictures/apple_iphone_18_pro_max-6142%20(1).jpg","specifications":[["Pantalla","Super Retina XDR OLED de 6,9″ · ProMotion hasta 120 Hz"],["Procesador","Apple A20 Pro"],["Almacenamiento","256 GB"],["Cámaras traseras","Sistema Pro Fusion de 48 MP"],["Resistencia","IP68"],["Resolución","2868 × 1320 · 460 ppi"],["Zoom","Teleobjetivo 4× · calidad óptica 8×"],["Cámara frontal","18 MP Center Stage"],["Video","ProRes hasta 4K a 120 fps"],["Batería","Hasta 45 h de reproducción de video según fabricante"]],"spec_source_url":"https://support.apple.com/es-la/148591","full_image_url":"img/pep-cel-004-v2.jpg","general_description":"El iPhone 18 Pro Max combina pantalla OLED de 6,9 pulgadas con ProMotion, chip A20 Pro y 256 GB de almacenamiento. Su sistema Pro Fusion de cámaras de 48 MP está orientado a fotografía y video avanzados, además de productividad y entretenimiento."},
+      {"brand":"Apple","model":"iPhone 17","featured":false,"sku":"PEP-CEL-005","price_pyg":6200000,"description":"iPhone de 6,3 pulgadas con chip A19, cámara frontal Center Stage y sistema de cámaras Fusion.","category":"celulares","image_url":"img/pep-cel-005-normalizada.png","image_alt":"Apple iPhone 17 en acabado lavanda — producto real","image_source_url":"https://img-prd-pim.poorvika.com/cdn-cgi/image/width%3D500%2Cheight%3D500%2Cquality%3D75/product/Apple-iphone-17-lavender-256gb-Front-Back-View.png","specifications":[["Pantalla","Super Retina XDR OLED de 6,3″ · ProMotion hasta 120 Hz"],["Procesador","Apple A19"],["Almacenamiento","256 GB"],["Cámaras traseras","48 MP Fusion principal + 48 MP ultra gran angular"],["Cámara frontal","18 MP Center Stage"],["Resolución","2622 × 1206 · 460 ppi"],["Frecuencia","ProMotion adaptativo hasta 120 Hz"],["Batería","Hasta 30 h de reproducción de video según fabricante"],["Conectividad","5G · Wi-Fi 7 · USB-C"],["Protección","IP68"]],"spec_source_url":"https://www.apple.com/iphone-17/specs/","full_image_url":"img/pep-cel-005.png","general_description":"El iPhone 17 reúne pantalla OLED de 6,3 pulgadas, chip A19 y 256 GB de almacenamiento. El sistema Fusion de 48 MP y la cámara frontal Center Stage de 18 MP permiten capturar fotos y video y mantener encuadres cómodos en videollamadas."},
+      {"brand":"Xiaomi","model":"Redmi Note 15","featured":true,"sku":"PEP-CEL-006","price_pyg":1500000,"description":"Redmi con pantalla AMOLED de alta resolución, cámara principal de 108 MP y batería de larga duración.","category":"celulares","image_url":"img/pep-cel-006-normalizada.png","image_alt":"Xiaomi Redmi Note 15 — foto referencial de producto real","image_source_url":"https://axelrodphones.ke/wp-content/uploads/2026/01/458306ce2ebfe0825f658562465f2b91.webp","specifications":[["Pantalla","AMOLED FHD+ de 6,77″"],["Procesador","MediaTek Helio G100-Ultra"],["Memoria y almacenamiento","8 GB RAM · 256 GB"],["Cámara principal","108 MP"],["Batería y carga","6.000 mAh · carga de 33 W"],["Protección","IP64"],["Resolución y fluidez","2392 × 1080 · hasta 120 Hz"],["Cámara frontal","20 MP"],["Conectividad","Wi-Fi de doble banda · Bluetooth 5.3"],["Dimensiones y peso","164,03 × 75,42 × 7,94 mm · 183,7 g"]],"spec_source_url":"https://www.mi.com/global/product/redmi-note-15/","full_image_url":"img/pep-cel-006.webp","general_description":"El Redmi Note 15 ofrece pantalla AMOLED de 6,77 pulgadas con resolución FHD+ y 120 Hz, junto con 8 GB de RAM y 256 GB de almacenamiento. Su cámara principal de 108 MP y batería de 6.000 mAh apuntan a fotografía, navegación y uso prolongado."},
+      {"brand":"REDMAGIC","model":"REDMAGIC 11 Pro","featured":false,"sku":"PEP-CEL-007","price_pyg":7440000,"description":"16 GB RAM · 512 GB · 6,85″ AMOLED · 144 Hz · Snapdragon 8 Elite Gen 5","category":"celulares","image_url":"img/pep-cel-007.png","image_alt":"Teléfono REDMAGIC 11 Pro Transparent White, vista frontal y trasera","image_source_url":"https://redmagic.tech/cdn/shop/files/TransparentWhite-07_600x600.png?v=1773142186","specifications":[["Pantalla","AMOLED FHD+ de 6,85″ · hasta 144 Hz"],["Procesador","Snapdragon 8 Elite Gen 5"],["Memoria","16 GB RAM"],["Refrigeración","Cámara de vapor 3D y ventilador integrado"],["Batería","7.500 mAh · carga cableada de 80 W"],["Cámaras traseras","50 MP + 50 MP + 2 MP"],["Memoria de almacenamiento","512 GB"],["Cámara frontal","16 MP bajo pantalla"],["Conectividad","Wi-Fi 6 de triple banda · Bluetooth 5.4 · NFC"],["Protección","IPX8"],["Dimensiones y peso","163,82 × 76,54 × 8,9 mm · aprox. 230 g"]],"spec_source_url":"https://global.redmagic.gg/pages/redmagic-11-pro-specs","full_image_url":"img/pep-cel-007.png","general_description":"El REDMAGIC 11 Pro combina pantalla AMOLED de 6,85 pulgadas y 144 Hz con refrigeración activa y ventilador integrado para sesiones de juego exigentes. Esta referencia corresponde a la configuración de 16 GB de RAM y 512 GB de almacenamiento."},
+      {"brand":"Honor","model":"X7c","featured":false,"sku":"PEP-CEL-008","price_pyg":1190000,"description":"HONOR de pantalla amplia con batería de 6.000 mAh y cámara principal de 108 MP.","category":"celulares","image_url":"img/pep-cel-008-normalizada.png","image_alt":"Honor X7c — foto referencial de producto real","image_source_url":"https://static.ee.ge/Elite/3c717343-63df-4828-b4a1-ff55acb53be9_Thumb.jpeg","specifications":[["Pantalla","TFT LCD de 6,77″ · 1610 × 720"],["Procesador","Snapdragon 685"],["Memoria y almacenamiento","8 GB RAM · 128 GB"],["Cámaras traseras","108 MP principal + 2 MP profundidad"],["Cámara frontal","8 MP"],["Batería y carga","6.000 mAh · carga de hasta 35 W"],["Sistema","MagicOS 8 basado en Android 14"],["Conectividad","4G LTE · Wi-Fi · Bluetooth 5.0"],["Audio","Conector para auriculares de 3,5 mm"],["Dimensiones y peso","166,9 × 76,8 × aprox. 8,1 mm · 199–201 g según versión"],["Protección","IP64"],["Variante del catálogo","8 GB + 128 GB: confirmar esta configuración antes de la compra"]],"spec_source_url":"https://www.honor.com/global/phones/honor-x7c/spec/","full_image_url":"img/pep-cel-008.jpg","general_description":"El HONOR X7c combina una pantalla amplia de 6,77 pulgadas con cámara principal de 108 MP y batería de 6.000 mAh. La configuración publicada es de 8 GB de RAM y 128 GB de almacenamiento; conviene confirmar esa variante antes de la compra."},
+      {"brand":"Xiaomi","model":"Redmi Note 15 Pro 5G","featured":false,"sku":"PEP-CEL-009","price_pyg":2345000,"description":"Pantalla AMOLED 1.5K de 120 Hz, cámara de 200 MP y batería de gran capacidad para fotos, videos y uso diario.","category":"celulares","image_url":"img/pep-cel-009-normalizada.png","image_alt":"Xiaomi Redmi Note 15 Pro 5G, vistas frontal y trasera; foto referencial","image_source_url":"https://i02.appmifile.com/139_operatorx_operatorx_opx/08/01/2026/a277a33b5b40a10292c428d138853406.png","specifications":[["Pantalla","AMOLED CrystalRes de 6,83 pulgadas · 1.5K · 120 Hz"],["Procesador","MediaTek Dimensity 7400-Ultra · 4 nm"],["Memoria","8 GB RAM · 512 GB"],["Cámara trasera","200 MP con OIS + ultra gran angular de 8 MP"],["Cámara frontal","20 MP"],["Batería y carga","6.580 mAh · carga rápida de 45 W"],["Protección","IP66/IP68 · Gorilla Glass Victus 2"],["Sistema","Android 15 · Xiaomi HyperOS 2"],["Conectividad","5G · Wi-Fi 6 · Bluetooth 5.4 · USB-C"]],"spec_source_url":"https://www.mi.com/global/product/redmi-note-15-pro/specs/","full_image_url":"img/pep-cel-009.png","general_description":"El Redmi Note 15 Pro 5G combina pantalla AMOLED de 6,83 pulgadas con resolución 1.5K y 120 Hz, procesador Dimensity 7400-Ultra y cámara principal de 200 MP con estabilización óptica. Esta referencia usa 8 GB de RAM y 512 GB de almacenamiento; su batería de 6.580 mAh admite carga de 45 W."},
+      {"brand":"Xiaomi","model":"Redmi Note 15 Pro+ 5G","featured":false,"sku":"PEP-CEL-010","price_pyg":2916000,"description":"Gama media premium con Snapdragon, cámara de 200 MP con estabilización y carga rápida de 100 W.","category":"celulares","image_url":"img/pep-cel-010-normalizada.png","image_alt":"Xiaomi Redmi Note 15 Pro+ 5G, vistas frontal y trasera; foto referencial","image_source_url":"https://i02.appmifile.com/969_operatorx_operatorx_opx/08/01/2026/846cf46d605a9cee32cea412b301da00.png","specifications":[["Pantalla","CrystalRes AMOLED de 6,83 pulgadas · 1.5K · 120 Hz"],["Procesador","Qualcomm Snapdragon 7s Gen 4 · 4 nm"],["Memoria","12 GB RAM · 512 GB"],["Cámara trasera","200 MP con OIS + ultra gran angular de 8 MP"],["Cámara frontal","32 MP"],["Batería y carga","6.500 mAh · 100 W HyperCharge"],["Protección","IP66/IP68/IP69/IP69K · Gorilla Glass Victus 2"],["Sistema","Android 15 · Xiaomi HyperOS 2"],["Conectividad","5G · Wi-Fi 6E · Bluetooth 5.4 · NFC"]],"spec_source_url":"https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/specs/","full_image_url":"img/pep-cel-010.png","general_description":"El Redmi Note 15 Pro+ 5G está pensado para quienes priorizan pantalla, cámara y carga veloz: ofrece panel AMOLED 1.5K de 6,83 pulgadas, Snapdragon 7s Gen 4 y cámara principal de 200 MP con OIS. La configuración referencial incluye 12 GB de RAM y 512 GB de almacenamiento, con batería de 6.500 mAh y carga de 100 W."},
+      {"brand":"POCO","model":"POCO F8 Pro 5G","featured":false,"sku":"PEP-CEL-011","price_pyg":3620000,"description":"Equipo de alto rendimiento con Snapdragon 8 Elite, pantalla AMOLED 120 Hz, cámara teleobjetivo y carga de 100 W.","category":"celulares","image_url":"img/pep-cel-011-normalizada.png","image_alt":"POCO F8 Pro 5G en verde menta, vistas frontal y trasera; foto oficial referencial","image_source_url":"https://i02.appmifile.com/869_item_ph/14/04/2026/1ece805f3e4a5f15bb8de219ae0932ec.png?q=85&thumb=1","specifications":[["Pantalla","AMOLED de 6,59 pulgadas · 2510 × 1156 · hasta 120 Hz"],["Procesador","Snapdragon 8 Elite · 3 nm"],["Memoria","12 GB RAM · 256 GB"],["Cámara trasera","50 MP principal con OIS + teleobjetivo de 50 MP + ultra gran angular de 8 MP"],["Cámara frontal","20 MP"],["Batería y carga","6.210 mAh · 100 W HyperCharge · carga inversa por cable de hasta 22,5 W"],["Seguridad","Lector ultrasónico bajo pantalla · desbloqueo facial"],["Sistema","Android 16 · Xiaomi HyperOS 3"],["Conectividad","5G · Wi-Fi 7 · Bluetooth · NFC · USB-C"]],"spec_source_url":"https://www.mi.com/global/product/poco-f8-pro/specs/","full_image_url":"img/pep-cel-011.png","general_description":"El POCO F8 Pro 5G apunta a juegos y multitarea exigente con Snapdragon 8 Elite y pantalla AMOLED de 120 Hz. La referencia incluye 12 GB de RAM y 256 GB de almacenamiento, sistema de cámaras con teleobjetivo y batería de 6.210 mAh compatible con carga de 100 W. Confirmar variante y accesorios incluidos al consultar."},
+      {"brand":"POCO","model":"POCO F8 Ultra 5G","featured":false,"sku":"PEP-CEL-012","price_pyg":4946000,"description":"Flagship con Snapdragon 8 Elite Gen 5, cámaras triples de 50 MP y audio estéreo afinado por Bose.","category":"celulares","image_url":"img/pep-cel-012-normalizada.png","image_alt":"POCO F8 Ultra 5G azul, vistas frontal y trasera; foto oficial referencial","image_source_url":"https://i05.appmifile.com/75_item_rs/08/12/2025/9a0eeaeb9e7b1b938874c91e96ac97a5.png?q=85&thumb=1","specifications":[["Pantalla","AMOLED de 6,9 pulgadas · 120 Hz"],["Procesador","Snapdragon 8 Elite Gen 5"],["Memoria","12 GB RAM · 256 GB"],["Cámara trasera","50 MP principal con OIS + teleobjetivo periscópico de 50 MP + ultra gran angular de 50 MP"],["Cámara frontal","32 MP"],["Batería y carga","6.500 mAh · 100 W por cable · 50 W inalámbrica"],["Audio","Altavoces estéreo con ajuste Bose"],["Protección","IP68"],["Sistema","Android 16 · Xiaomi HyperOS 3"]],"spec_source_url":"https://www.mi.com/global/product/poco-f8-ultra/specs/","full_image_url":"img/pep-cel-012.png","general_description":"El POCO F8 Ultra 5G reúne el procesador Snapdragon 8 Elite Gen 5, una pantalla AMOLED de 6,9 pulgadas y un conjunto de tres cámaras de 50 MP que incluye teleobjetivo periscópico. La ficha usa la variante 12/256 GB. Su batería de 6.500 mAh admite carga rápida por cable e inalámbrica, y el sistema de audio está afinado por Bose."},
+      {"brand":"POCO","model":"POCO X8 Pro 5G","featured":false,"sku":"PEP-CEL-013","price_pyg":2859000,"description":"Alternativa equilibrada para juegos y multimedia con Dimensity 8500-Ultra, AMOLED 120 Hz y carga de 100 W.","category":"celulares","image_url":"img/pep-cel-013-normalizada.png","image_alt":"POCO X8 Pro 5G verde menta, vistas frontal y trasera; foto oficial referencial","image_source_url":"https://i02.appmifile.com/679_operatorx_operatorx_xm/13/03/2026/0ffb8c8e38e2f48fa86dcab9f5fc3be9.png","specifications":[["Pantalla","AMOLED de 6,59 pulgadas · 1.5K · 120 Hz"],["Procesador","MediaTek Dimensity 8500-Ultra"],["Memoria","8 GB RAM · 256 GB"],["Cámara trasera","50 MP principal con OIS + ultra gran angular de 8 MP"],["Cámara frontal","20 MP"],["Batería y carga","6.500 mAh · 100 W HyperCharge"],["Protección","IP68"],["Sistema","Android 16 · Xiaomi HyperOS 3"],["Conectividad","5G · Wi-Fi 6 · Bluetooth 6.0 · NFC · USB-C"]],"spec_source_url":"https://www.mi.com/global/product/poco-x8-pro/specs/","full_image_url":"img/pep-cel-013.png","general_description":"El POCO X8 Pro 5G ofrece un perfil equilibrado para juegos, streaming y uso diario: pantalla AMOLED 1.5K de 120 Hz, procesador Dimensity 8500-Ultra, 8 GB de RAM y 256 GB de almacenamiento. Incluye cámara principal de 50 MP con OIS y batería de 6.500 mAh con carga de 100 W."},
+      {"brand":"HP","model":"15-fd0 Core i5","featured":true,"sku":"PEP-NOT-001","price_pyg":3950000,"description":"Notebook HP de 15,6 pulgadas para estudio, oficina y multitarea cotidiana.","category":"notebooks","image_url":"img/pep-not-001-normalizada.png","image_alt":"HP 15-fd0 Core i5 — foto referencial de producto real","image_source_url":"https://product.hstatic.net/200000631961/product/39284795723b48c78ea5ce5067385194_db85c3a9913c45e0bb4e5cd7a5b132fa_grande.png","specifications":[["Pantalla","15,6″ Full HD antirreflejo"],["Procesador","Intel Core i5-1335U · 10 núcleos"],["Memoria","16 GB RAM"],["Almacenamiento","SSD NVMe de 512 GB"],["Gráficos","Intel Iris Xe"],["Conexiones","USB-A · USB-C · HDMI · Wi-Fi · Bluetooth"],["Cámara y audio","Cámara integrada · micrófonos y salida de auriculares"]],"spec_source_url":"https://support.hp.com/bg-en/document/ish_7737544-7737589-16","full_image_url":"img/pep-not-001.png","general_description":"La HP 15-fd0 Core i5 es una notebook de 15,6 pulgadas Full HD para estudio, oficina y multitarea. Su procesador Intel Core i5-1335U, 16 GB de RAM y SSD NVMe de 512 GB permiten trabajar con varias aplicaciones y guardar documentos y proyectos."},
+      {"brand":"HP","model":"17-cn0 Core i5","featured":false,"sku":"PEP-NOT-002","price_pyg":4250000,"description":"Notebook HP con pantalla amplia de 17,3 pulgadas y almacenamiento SSD para trabajo y estudio.","category":"notebooks","image_url":"img/pep-not-002-normalizada.png","image_alt":"HP 17-cn0 Core i5 — foto referencial de producto real","image_source_url":"https://files.refurbed.com/pi/hp-17-cn-i5-1334u-17-3-1748248875.jpg","specifications":[["Pantalla","17,3″ Full HD"],["Procesador","Intel Core i5-1235U"],["Memoria","8 GB RAM"],["Almacenamiento","SSD NVMe de 512 GB"],["Gráficos","Intel Iris Xe"],["Conexiones","USB-A · USB-C para datos · HDMI · RJ-45 · audio 3,5 mm"],["Cámara","HD 720p con micrófonos duales"]],"spec_source_url":"https://media.flixcar.com/webp/synd-asset/hp-361110223-c08706410.pdf","full_image_url":"img/pep-not-002.jpg","general_description":"La HP 17-cn0 Core i5 ofrece una pantalla de 17,3 pulgadas Full HD para trabajar, estudiar o disfrutar contenido con más espacio visual. Incorpora Core i5-1235U, 8 GB de RAM y SSD NVMe de 512 GB; memoria y puertos pueden variar según la configuración exacta."},
+      {"brand":"HP","model":"All-in-One 21.5","featured":false,"sku":"PEP-NOT-003","price_pyg":3450000,"description":"Computadora HP todo en uno que integra pantalla y equipo en un formato compacto para escritorio.","category":"notebooks","image_url":"img/pep-not-003-normalizada.png","image_alt":"HP All-in-One 21.5 — foto referencial de producto real","image_source_url":"https://cl-media.hptiendaenlinea.com/catalog/product/1/4/140R8AA-1_T1679630627.png","specifications":[["Pantalla","21,5″"],["Procesador","Intel Core i3 · generación por confirmar"],["Memoria","8 GB RAM"],["Almacenamiento","SSD de 256 GB"],["Formato","Todo en uno"],["Conectividad y puertos","Varían según el modelo exacto; confirmar antes de compra"],["Nota de variante","El SKU/modelo preciso no fue informado"]],"spec_source_url":null,"full_image_url":"img/pep-not-003.png","general_description":"Esta HP All-in-One integra la computadora y la pantalla de 21,5 pulgadas en un solo equipo de escritorio, con menos cables y una instalación ordenada. El registro disponible indica Core i3, 8 GB de RAM y SSD de 256 GB; la generación del procesador y el modelo exacto deben confirmarse."},
+      {"brand":"Acer","model":"Aspire 5 Core i5","featured":false,"sku":"PEP-NOT-004","price_pyg":3450000,"description":"Acer Aspire 5 con pantalla Full HD, procesador Core i5 y SSD rápido para tareas diarias.","category":"notebooks","image_url":"img/pep-not-004-normalizada.png","image_alt":"Acer Aspire 5 Core i5 — foto referencial de producto real","image_source_url":"https://static-ecpa.acer.com/media/catalog/product/a/c/acer-aspire-5-a515-58p-non-fingerprint-non-backlit-wallpaper-steel-gray-01-1000x1000_nx.khjaa.001.png","specifications":[["Pantalla","15,6″ Full HD · 1920 × 1080"],["Procesador","Intel Core i5-1335U"],["Memoria","8 GB LPDDR5"],["Almacenamiento","SSD NVMe de 512 GB"],["Gráficos","Intel Iris Xe"],["Conectividad","Wi-Fi 6 · Bluetooth 5.1 o superior según variante"],["Puertos","USB-A · USB-C · HDMI · salida de auriculares"],["Batería","3 celdas · aprox. 50 Wh según variante"]],"spec_source_url":"https://www.acer.com/ae-en/laptops/aspire/aspire-5-intel/pdp/NX.KHJEM.006","full_image_url":"img/pep-not-004.png","general_description":"La Acer Aspire 5 combina pantalla Full HD de 15,6 pulgadas, Core i5-1335U, 8 GB de memoria LPDDR5 y SSD NVMe de 512 GB. Es una configuración versátil para clases, oficina, navegación y tareas de productividad."},
+      {"brand":"Acer","model":"Aspire 3 Core i3","featured":false,"sku":"PEP-NOT-005","price_pyg":2900000,"description":"Acer Aspire 3 de uso diario con procesador Intel de 8 núcleos y almacenamiento SSD.","category":"notebooks","image_url":"img/pep-not-005-v2-normalizada.png","image_alt":"Acer Aspire 3 Core i3 — foto referencial de producto real","image_source_url":"https://media-cdn.bnn.in.th/307921/acer-aspire-a315-510p-39f9-content-2.jpg","specifications":[["Pantalla","15,6″ Full HD"],["Procesador","Intel Core i3-N305 · 8 núcleos"],["Memoria","8 GB RAM"],["Almacenamiento","SSD de 256 GB"],["Gráficos","Intel UHD"],["Conexiones","USB-A · USB-C · HDMI · Wi-Fi · Bluetooth"],["Batería","Aprox. 40 Wh según variante"]],"spec_source_url":"https://www.acer.com/ae-en/laptops/aspire/aspire-3-intel/pdp/NX.KDHEM.009","full_image_url":"img/pep-not-005-v2.jpg","general_description":"La Acer Aspire 3 está preparada para tareas diarias, clases y trabajo de oficina con pantalla IPS Full HD de 15,6 pulgadas y procesador Intel Core i3-N305 de ocho núcleos. Sus 8 GB de RAM y SSD de 256 GB completan una configuración práctica para uso general."},
+      {"brand":"Acer","model":"Nitro V 15 Gamer","featured":true,"sku":"PEP-NOT-006","price_pyg":7300000,"description":"Notebook gamer Nitro V 15 con gráficos dedicados RTX y pantalla de alta frecuencia.","category":"notebooks","image_url":"img/pep-not-006-v2-normalizada.png","image_alt":"Acer Nitro V 15 Gamer — foto referencial de producto real","image_source_url":"https://media-cdn.bnn.in.th/457207/acer-notebook-nitro-v-15-anv15-51-52cb-black-08.jpg","specifications":[["Pantalla","15,6″ Full HD · 144 Hz"],["Procesador","Intel Core i5-13420H"],["Memoria","16 GB DDR5"],["Gráficos","NVIDIA GeForce RTX 2050 · 4 GB"],["Almacenamiento","SSD de 512 GB"],["Conexiones","USB-A · USB-C · HDMI 2.1 · RJ-45 · audio"],["Batería","Aprox. 57 Wh según variante · cargador de 65 W"],["Red inalámbrica","Wi-Fi 6 · Bluetooth; versión según SKU"]],"spec_source_url":"https://store.acer.com/en-us/nitro-v-15-gaming-laptop-anv15-51-57c8","full_image_url":"img/pep-not-006-v2.jpg","general_description":"La Acer Nitro V 15 Gamer combina pantalla Full HD de 144 Hz, procesador Core i5-13420H y gráficos dedicados GeForce RTX 2050 de 4 GB. Con 16 GB de RAM DDR5 y SSD de 512 GB, está orientada a juegos y aplicaciones gráficas; la experiencia depende también de los ajustes y el título utilizado."},
+      {"brand":"Dell","model":"Inspiron 15 3520","featured":false,"sku":"PEP-NOT-007","price_pyg":3900000,"description":"Dell Inspiron de 15,6 pulgadas con Core i5, SSD y pantalla antirreflejo para uso diario.","category":"notebooks","image_url":"img/pep-not-007-normalizada.png","image_alt":"Dell Inspiron 15 3520 — foto referencial de producto real","image_source_url":"https://ditech.com.py/files/resized/products/l8rp1fogznbmkdr7ukm9ylmhjgymw4er0hg.600x800.jpg","specifications":[["Pantalla","15,6″ Full HD"],["Procesador","Intel Core i5-1235U · 10 núcleos"],["Memoria","8 GB RAM"],["Almacenamiento","SSD NVMe de 512 GB"],["Gráficos","Intel UHD Graphics"],["Conexiones","USB-A · USB-C · HDMI · RJ-45 · audio"],["Conectividad","Wi-Fi y Bluetooth; versión según variante"]],"spec_source_url":"https://www.dell.com/en-us/shop/dell-laptops/inspiron-15-laptop/spd/inspiron-15-3520%20-laptop/nn3520gmqch","full_image_url":"img/pep-not-007.jpg","general_description":"La Dell Inspiron 15 3520 ofrece pantalla Full HD de 15,6 pulgadas y procesador Core i5-1235U para estudio, oficina y uso cotidiano. La configuración publicada incluye 8 GB de RAM y SSD NVMe de 512 GB; el tipo de memoria, los puertos y las opciones de ampliación pueden variar por variante."},
+      {"brand":"Dell","model":"Inspiron 17 Core i7","featured":false,"sku":"PEP-NOT-008","price_pyg":5800000,"description":"Notebook Dell Inspiron de pantalla grande y procesador Core i7; configuración exacta a confirmar.","category":"notebooks","image_url":"img/pep-not-008-normalizada.png","image_alt":"Dell Inspiron 17 Core i7 — foto referencial de producto real","image_source_url":"https://cdn.comparez-malin.fr/img/dell/2022/29313/dell-inspiron-17-7706-5.jpg","specifications":[["Pantalla","17,3″"],["Procesador","Intel Core i7 · modelo exacto por confirmar"],["Memoria","16 GB RAM"],["Almacenamiento","SSD de 512 GB"],["Gráficos","Dependen de la variante exacta"],["Puertos y batería","Pendientes de identificar el modelo/SKU exacto"],["Nota de variante","No se atribuyen características de otro Inspiron 17"]],"spec_source_url":null,"full_image_url":"img/pep-not-008.jpg","general_description":"La Dell Inspiron 17 ofrece una pantalla de 17,3 pulgadas y la configuración informada incluye procesador Core i7, 16 GB de RAM y SSD de 512 GB. Como no se confirmó el número de modelo, la generación del procesador, pantalla, gráficos y conexiones deben verificarse antes de la compra."},
+      {"brand":"Samsung","model":"Galaxy Tab A11","featured":false,"sku":"PEP-TAB-001","price_pyg":950000,"description":"Tablet compacta de 8,7 pulgadas con almacenamiento ampliable y conector para auriculares.","category":"tablets","image_url":"img/pep-tab-001-normalizada.png","image_alt":"Samsung Galaxy Tab A11 — foto referencial de producto real","image_source_url":"https://f.fcdn.app/imgs/f9cc49/www.bristol.com.py/brispy/113c/original/catalogo/BS3084704_BS3084704_1/2000-2000/tablet-samsung-a11-128gb-8gb-wifi-gray-sm-x13-tablet-samsung-a11-128gb-8gb-wifi-gray-sm-x13.jpg","specifications":[["Pantalla","TFT LCD de 8,7″ · 90 Hz"],["Memoria y almacenamiento","4 GB RAM · 64 GB"],["Procesador","MediaTek MT8781"],["Cámaras","8 MP trasera · 5 MP frontal"],["Batería","5.100 mAh"],["Expansión","microSD hasta 2 TB"],["Resolución","1340 × 800 · 90 Hz"],["Cámara frontal","5 MP"],["Audio","Conector para auriculares de 3,5 mm"],["Conectividad","Wi-Fi · Bluetooth 5.3"],["Carga","USB-C"]],"spec_source_url":"https://www.samsung.com/uk/tablets/galaxy-tab-a/galaxy-tab-a11-grey-64gb-wi-fi-sm-x130nzaaeub/","full_image_url":"img/pep-tab-001.jpg","general_description":"La Galaxy Tab A11 es una tablet compacta de 8,7 pulgadas y 90 Hz, adecuada para lectura, clases, navegación y video. Incluye 4 GB de RAM, 64 GB de almacenamiento ampliable por microSD y cámaras de 8 MP y 5 MP."},
+      {"brand":"Samsung","model":"Galaxy Tab S10 FE","featured":false,"sku":"PEP-TAB-002","price_pyg":3050000,"description":"Galaxy Tab con pantalla de 10,9 pulgadas, S Pen incluido y resistencia al agua y polvo IP68.","category":"tablets","image_url":"img/pep-tab-002-normalizada.png","image_alt":"Samsung Galaxy Tab S10 FE — foto referencial de producto real","image_source_url":"https://handy24.de/cdn/shop/files/Samsung-Galaxy-Tab-S10-FE-_10_9_-27_7-cm-_10.9_-2304-x-1440-Pixel_-128-GB_-8-GB_-497-g_-Grau-Handy24-Handy24-113429758.jpg?v=1762268774&width=1214","specifications":[["Pantalla","10,9″ WQXGA+ · 2304 × 1440 · 90 Hz"],["Memoria y almacenamiento","8 GB RAM · 128 GB"],["Procesador","Exynos 1580"],["Cámara trasera","13 MP"],["Batería","8.000 mAh"],["Incluye","S Pen"],["Resolución y brillo","2304 × 1440 · hasta 90 Hz"],["Cámaras","13 MP trasera · 12 MP frontal ultra gran angular"],["Batería y carga","8.000 mAh · carga de hasta 45 W"],["Conectividad","Wi-Fi 6; versión 5G depende del modelo"],["Protección","IP68 · S Pen incluido"]],"spec_source_url":"https://www.samsung.com/us/tablets/galaxy-tab-s/galaxy-tab-s10-fe-blue-128gb-sm-x520nlbaxar/","full_image_url":"img/pep-tab-002.jpg","general_description":"La Galaxy Tab S10 FE combina pantalla de 10,9 pulgadas y 90 Hz con procesador Exynos 1580, 8 GB de RAM y 128 GB de almacenamiento. Incluye S Pen, batería de 8.000 mAh y protección IP68; conectividad móvil y capacidad de memoria dependen de la variante."},
+      {"brand":"Apple","model":"iPad 11 (A16)","featured":false,"sku":"PEP-TAB-003","price_pyg":2980000,"description":"iPad de 11 pulgadas con chip A16, pantalla Liquid Retina y cámara frontal en orientación horizontal.","category":"tablets","image_url":"img/pep-tab-003-normalizada.png","image_alt":"Apple iPad 11 (A16) — foto referencial de producto real","image_source_url":"https://newtime.ua/upload/2025-03/planshet-apple-ipad-11-a16-2025-wi-fi-128gb-blue-md4a4.webp","specifications":[["Pantalla","Liquid Retina IPS de 11″ · 2360 × 1640"],["Procesador","Apple A16"],["Almacenamiento","128 GB"],["Cámaras","12 MP trasera · 12 MP frontal Center Stage"],["Conectividad","Wi-Fi 6 · Bluetooth 5.3 · USB-C"],["Autonomía","Hasta 10 horas de uso por Wi-Fi"],["Batería","28,93 Wh · hasta 10 h de navegación Wi-Fi"],["Puerto","USB-C · velocidad USB 2"],["Peso","477 g · versión Wi-Fi"],["Lápiz","Compatible con Apple Pencil"]],"spec_source_url":"https://www.apple.com/ipad-11/specs/","full_image_url":"img/pep-tab-003.webp","general_description":"El iPad 11 (A16) incluye pantalla Liquid Retina de 11 pulgadas, chip A16 y 128 GB de almacenamiento. Sus cámaras de 12 MP, cámara frontal Center Stage en orientación horizontal, Wi-Fi 6 y compatibilidad con Apple Pencil lo hacen útil para estudiar, crear y consumir contenido."},
+      {"brand":"Xiaomi","model":"Redmi Pad SE","featured":true,"sku":"PEP-TAB-004","price_pyg":1100000,"description":"Redmi Pad SE con pantalla FHD+ de 90 Hz, cuatro parlantes y batería de 8.000 mAh.","category":"tablets","image_url":"img/pep-tab-004-normalizada.png","image_alt":"Xiaomi Redmi Pad SE — foto referencial de producto real","image_source_url":"https://media.zid.store/05eaac69-012b-4bae-a88b-f17cc84542dd/4b89a55b-9754-413d-8e9e-c3e94e53ef9a.jpg","specifications":[["Pantalla","LCD de 11″ FHD+ · 1920 × 1200 · 90 Hz"],["Procesador","Snapdragon 680"],["Memoria y almacenamiento","6 GB RAM · 128 GB"],["Cámaras","8 MP trasera · 5 MP frontal"],["Batería","8.000 mAh · carga de 10 W"],["Audio","Cuatro parlantes con Dolby Atmos"],["Resolución y brillo","1920 × 1200 · 90 Hz · hasta 400 nits"],["Memoria","LPDDR4X · almacenamiento eMMC 5.1"],["Conectividad","Wi-Fi de doble banda · Bluetooth 5.0"],["Expansión","microSD hasta 1 TB"],["Dimensiones","255,53 × 167,08 × 7,36 mm"]],"spec_source_url":"https://www.mi.com/global/product/redmi-pad-se/","full_image_url":"img/pep-tab-004.jpg","general_description":"La Redmi Pad SE ofrece pantalla FHD+ de 11 pulgadas y 90 Hz, procesador Snapdragon 680 y 6 GB de RAM con 128 GB de almacenamiento. Sus cuatro parlantes con Dolby Atmos y batería de 8.000 mAh acompañan el uso de clases, lectura y entretenimiento."},
+      {"brand":"Accesorios","model":"Cargador USB-C 25W","featured":false,"sku":"PEP-ACC-001","price_pyg":115000,"description":"Cargador USB-C compacto para recargar equipos compatibles con carga rápida.","category":"accesorios","image_url":"img/pep-acc-001.jpg","image_alt":"Accesorios Cargador USB-C 25W — foto referencial de producto real","image_source_url":"https://s3.amazonaws.com/imagenes-sellers-mercado-ripley/2022/06/26220230/EP-TA800NBEGMX_2.jpg","specifications":[["Potencia","25 W"],["Conexión","USB-C"],["Compatibilidad","Samsung y Xiaomi"]],"full_image_url":"img/pep-acc-001.jpg"},
+      {"brand":"Accesorios","model":"Power bank 20.000 mAh","featured":false,"sku":"PEP-ACC-002","price_pyg":220000,"description":"Batería portátil de alta capacidad para cargar dispositivos durante el día.","category":"accesorios","image_url":"img/pep-acc-002.png","image_alt":"Accesorios Power bank 20.000 mAh — foto referencial de producto real","image_source_url":"https://uk.cygnett.com/cdn/shop/files/CY4345PBCHE-1_2835bd88-0f97-4a5b-9995-e76679fee60f_2376x.png?v=1737590386","specifications":[["Capacidad","20.000 mAh"],["Salidas","2 USB + 1 USB-C"],["Extra","Linterna integrada"]],"full_image_url":"img/pep-acc-002.png"},
+      {"brand":"Accesorios","model":"Auriculares TWS Pro","featured":false,"sku":"PEP-ACC-003","price_pyg":150000,"description":"Auriculares inalámbricos TWS con conexión Bluetooth y estuche de carga.","category":"accesorios","image_url":"img/pep-acc-003.webp","image_alt":"Accesorios Auriculares TWS Pro — foto referencial de producto real","image_source_url":"https://image.made-in-china.com/202f0j00naqobgDGhZkL/Custom-Logo-New-Wireless-Earbuds-LED-Display-Audifonos-Bluetooth-5-0-Original-Tws-Lb-8-Stereo-Earphone.webp","specifications":[["Conectividad","Bluetooth 5.3"],["Formato","TWS"],["Incluye","Estuche de carga"]],"full_image_url":"img/pep-acc-003.webp"},
+      {"brand":"Accesorios","model":"Smartwatch Fit 2","featured":false,"sku":"PEP-ACC-004","price_pyg":350000,"description":"Reloj inteligente con pantalla táctil y funciones para actividad y llamadas.","category":"accesorios","image_url":"img/pep-acc-004.jpg","image_alt":"Accesorios Smartwatch Fit 2 — foto referencial de producto real","image_source_url":"https://m.media-amazon.com/images/I/61KUCtwFklL.jpg","specifications":[["Pantalla","1,85″"],["Funciones","Llamadas y pulsómetro"]],"full_image_url":"img/pep-acc-004.jpg"},
+      {"brand":"Accesorios","model":"Mouse inalámbrico","featured":false,"sku":"PEP-ACC-005","price_pyg":85000,"description":"Mouse inalámbrico sencillo para trabajar con notebook o computadora.","category":"accesorios","image_url":"img/pep-acc-005.webp","image_alt":"Accesorios Mouse inalámbrico — foto referencial de producto real","image_source_url":"https://www.kubii.com/12542-full_default/rii-wireless-mouse-with-usb-dongle.jpg","specifications":[["Conexión","Inalámbrica 2,4 GHz"],["Receptor","USB"],["Controles","3 botones"]],"full_image_url":"img/pep-acc-005.webp"},
+      {"brand":"Accesorios","model":"Mochila porta notebook","featured":false,"sku":"PEP-ACC-006","price_pyg":185000,"description":"Mochila porta notebook con protección para el uso diario y traslado.","category":"accesorios","image_url":"img/pep-acc-006.jpg","image_alt":"Accesorios Mochila porta notebook — foto referencial de producto real","image_source_url":"https://m.media-amazon.com/images/I/41jzNj4Ly0L.jpg","specifications":[["Tamaño compatible","Hasta 17″"],["Protección","Material impermeable"]],"full_image_url":"img/pep-acc-006.jpg"},
+      {"brand":"Accesorios","model":"MicroSD 128 GB","featured":false,"sku":"PEP-ACC-007","price_pyg":125000,"description":"Tarjeta microSD para ampliar el espacio de almacenamiento de equipos compatibles.","category":"accesorios","image_url":"img/pep-acc-007.jpg","image_alt":"Accesorios MicroSD 128 GB — foto referencial de producto real","image_source_url":"https://i.ebayimg.com/images/g/UnMAAOSwz41g2hi0/s-l1200.jpg","specifications":[["Capacidad","128 GB"],["Clase","Clase 10"],["Incluye","Adaptador"]],"full_image_url":"img/pep-acc-007.jpg"},
+      {"brand":"Accesorios","model":"Cable USB-C a USB-C","featured":false,"sku":"PEP-ACC-008","price_pyg":40000,"description":"Cable USB-C a USB-C para carga y conexión entre dispositivos compatibles.","category":"accesorios","image_url":"img/pep-acc-008.webp","image_alt":"Accesorios Cable USB-C a USB-C — foto referencial de producto real","image_source_url":"https://www.ktronix.com/medias/7705946478984-001-1400Wx1400H?context=bWFzdGVyfGltYWdlc3w5Nzk2fGltYWdlL3dlYnB8YURVM0wyZzFOQzh4TkRRNE56RXpNVEU1TXpNM05DODNOekExT1RRMk5EYzRPVGcwWHpBd01WOHhOREF3VjNneE5EQXdTQXwwODlhNjRjZmZjMTUzYjAyNTUwNDg1ZTcyZDc3M2NiMTdjMGNkZjRlZGY0NzFjZTEyMGIyZmJkYjcyYzhmMTI5","specifications":[["Conectores","USB-C a USB-C"],["Largo","1 m"],["Potencia admitida","Hasta 60 W"]],"full_image_url":"img/pep-acc-008.webp"},
+      {"brand":"Accesorios","model":"Fundas y vidrios templados","featured":false,"sku":"PEP-ACC-009","price_pyg":65000,"description":"Fundas y protectores de pantalla para varios modelos; consultá cuál está disponible.","category":"accesorios","image_url":"img/pep-acc-009.jpg","image_alt":"Accesorios Fundas y vidrios templados — foto referencial de producto real","image_source_url":"https://cdn.reebelo.com/pim/products/P-NZCLOUD3IN1COMBOSCREENPROTECTORX2CLEARPHONECASEFORIPHONE13PROMAX/CLE-image-0.jpg","specifications":[["Tipo","Fundas y vidrios templados"],["Compatibilidad","Varios modelos"],["Disponibilidad","Consultar modelo"]],"full_image_url":"img/pep-acc-009.jpg"}
+    ]
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
