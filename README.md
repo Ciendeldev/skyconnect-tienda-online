@@ -1,17 +1,21 @@
 # SkyConnect · Tienda Online
 
-Landing page académica para una tienda de tecnología en Ciudad del Este, Paraguay.
+Landing académica de tecnología para Ciudad del Este, Paraguay. La publicación de producción se realizará desde el equipo Ciendel de Vercel.
 
 ## Catálogo
 
-La página presenta 34 productos: 13 celulares, 8 notebooks, 4 tablets y 9 accesorios. Incluye descripción general, ficha técnica, precio referencial en guaraníes e imágenes de producto. Precios y disponibilidad deben confirmarse por WhatsApp.
+34 productos: 13 celulares, 8 notebooks, 4 tablets y 9 accesorios. Cada ficha ofrece una descripción general, especificaciones técnicas, precio en guaraníes e imagen local del producto. Los precios son referencias y disponibilidad/precio se confirman por WhatsApp.
 
-## Documentación
+## Documentación entregable
 
-En `documentacion/` se entrega el SRS en Markdown, Word y PDF, junto con las referencias consultadas para las imágenes y los precios. La versión final del SRS es v1.8 y contempla requisitos funcionales y no funcionales, privacidad, seguridad, criterios de aceptación y casos de verificación manual.
+La versión vigente es el **SRS v1.8**, con fecha de elaboración 1/12/2026, revisión 8/12/2026 y entrega 9/12/2026. Está disponible en Markdown, Word y PDF dentro de `documentacion/`.
+
+Incluye introducción, alcance, definiciones, referencias, descripción general del producto, requisitos funcionales y no funcionales, seguridad y privacidad, restricciones, supuestos, reglas de negocio, casos de uso, protocolo de pruebas, criterios de aceptación, trazabilidad, catálogo y referencias de precios e imágenes.
+
+Archivos de apoyo: `fuentes-imagenes.md` y `fuentes-precios-CDE.md` dentro de `documentacion/`.
 
 ## Sitio
 
-Proyecto estático: `index.html`, `productos.json`, `assets/productos/` y `logo-skyconnect.svg`. No procesa pagos ni almacena datos de clientes; las consultas se realizan por WhatsApp. El pago se coordina en tienda según los medios descritos en la landing.
+Sitio estático: `index.html`, `productos.json`, `assets/productos/` y `logo-skyconnect.svg`. No procesa compras ni pagos en línea, ni guarda datos personales. Las consultas se abren en WhatsApp mediante acción explícita de la persona visitante.
 
-Fecha de entrega académica: 9 de diciembre de 2026.
+Medios de pago informados por la tienda: transferencia bancaria; QR o efectivo al retirar. Se aceptan guaraníes, dólares y reales; el cambio se confirma al pagar.
