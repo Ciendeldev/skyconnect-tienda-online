@@ -32,7 +32,7 @@ El producto es informativo. No incluye carrito, checkout, pago en línea, cuenta
 | 1.7 | 08/12/2026 | Cielo Monserrat Medina Giménez | Publicación de la landing en Vercel y registro de la URL de producción |
 | 1.8 | 08/12/2026 | Cielo Monserrat Medina Giménez | Ampliación de Redmi y POCO; requisitos de seguridad y protocolo de verificación funcional, visual, de privacidad y de enlaces |
 | 1.9 | 08/12/2026 | Cielo Monserrat Medina Giménez | Registro de ejecución de los 12 casos de aceptación en producción y corrección del favicon ausente |
-| 2.0 | 09/12/2026 | Cielo Monserrat Medina Giménez | Versión final alineada con el examen final: testimonios, formulario, correo, redes, RUC, paleta y estructura de entrega; pruebas T-13 y T-14 |
+| 2.0 | 09/12/2026 | Cielo Monserrat Medina Giménez | Versión final alineada con el examen final: testimonios, formulario, correo, redes, RUC, paleta y estructura de entrega; tecnologías, estructura, funcionamiento y modelo de datos; pruebas T-13 y T-14 |
 
 ## 1. Introducción
 
@@ -128,6 +128,72 @@ La landing funciona como una página estática en navegadores modernos de escrit
 - No están definidos hosting, dominio, analítica, cotizador USD real, políticas para operación comercial o sistema de inventario; quedan fuera de alcance.
 - WhatsApp, mapas y el envío del formulario (Web3Forms, plan gratuito de 250 envíos por mes) dependen de servicios externos. Se asume navegador moderno y, para usarlos, conexión a internet. Las tipografías Poppins e Inter van incluidas en css/fuentes.
 - Estructura de entrega exigida: carpeta Medina_Gimenez_Cielo_Monserrat_ExamenFinal con index.html, css/styles.css, js/script.js, img/ y datos/productos.json, comprimida en .ZIP o publicada en GitHub.
+
+### 2.6 Tecnologías utilizadas
+
+La landing se construyó desde cero, sin frameworks, librerías ni herramientas de compilación, tal como exige el enunciado. Todo el código es propio y se ejecuta directamente en el navegador.
+
+| Tecnología | Versión o estándar | Archivo | Para qué se usa |
+|---|---|---|---|
+| HTML5 | Estándar vigente del W3C/WHATWG | index.html | Estructura y contenido de la página con etiquetas semánticas: header, nav, main, section, article, footer, figure, blockquote, details, address y dialog. Incluye title, meta description, meta viewport y metadatos Open Graph. |
+| CSS3 | Estándar vigente del W3C | css/styles.css | Diseño visual: variables CSS (custom properties) para la paleta, Flexbox y CSS Grid para la maquetación, 7 media queries para el diseño adaptable, transiciones y 4 animaciones con @keyframes, y @font-face para las tipografías locales. |
+| JavaScript | ECMAScript 2017 o posterior, sin librerías (vanilla) | js/script.js | Interactividad: menú hamburguesa, lectura del catálogo con fetch, tarjetas generadas dinámicamente, filtros por categoría, búsqueda, orden y rango de precio, ficha de producto, carrusel de la portada y validación y envío del formulario. Usa async/await, funciones flecha, IntersectionObserver y la API del DOM. |
+| JSON | RFC 8259 | datos/productos.json | Formato del catálogo: 34 productos con marca, modelo, precio, categoría, imagen y especificaciones. |
+| SVG | Estándar del W3C | img/logo-skyconnect.svg, img/favicon.svg e iconos en línea | Logotipo, favicon e iconos vectoriales que se ven nítidos en cualquier pantalla. |
+
+Recursos y servicios complementarios:
+
+| Recurso | Uso |
+|---|---|
+| Tipografías Poppins (títulos) e Inter (texto) | Incluidas en css/fuentes/ en formatos TTF y WOFF2 con licencia SIL Open Font License, para que la página se vea igual sin internet. |
+| Imágenes locales | 61 archivos en img/ (JPG, PNG, WEBP y SVG) con atributo alt descriptivo. |
+| WhatsApp (enlaces wa.me) | Abre una conversación con el número de la tienda y un mensaje precargado; no requiere integración ni cuentas. |
+| Web3Forms | Servicio gratuito que recibe el formulario de contacto mediante una petición POST en JSON y lo reenvía a skyconnect.ventas@gmail.com. |
+| Google Maps | Enlace de búsqueda que muestra la ubicación aproximada del local. |
+| Git y GitHub | Control de versiones y entrega: https://github.com/Ciendeldev/skyconnect-tienda-online. |
+| Vercel | Publicación opcional del sitio estático por HTTPS: https://skyconnect-tienda-online-snowy.vercel.app/. |
+| Google Chrome y Playwright | Navegador de referencia y herramienta de pruebas automatizadas utilizada para ejecutar los casos de aceptación de la sección 6. |
+
+### 2.7 Estructura del proyecto
+
+| Ruta | Contenido |
+|---|---|
+| Medina_Gimenez_Cielo_Monserrat_ExamenFinal/ | Carpeta de entrega con el nombre exigido (Apellido_Nombre_ExamenFinal). |
+| index.html | Única página del sitio (778 líneas): navegación, siete secciones, ficha de producto y copia de respaldo del catálogo. |
+| css/styles.css | Hoja de estilos única (unas 3.000 líneas), organizada por secciones: variables, base, componentes, secciones y diseño adaptable. |
+| css/fuentes/ | Archivos de Poppins e Inter y la licencia de Poppins. |
+| js/script.js | Script único (714 líneas), organizado en bloques numerados y comentados: utilidades, menú, catálogo, ficha y vitrina, formulario y animaciones. |
+| img/ | Fotografías de productos, logotipo, favicon e icono para dispositivos Apple. |
+| datos/productos.json | Catálogo de 34 productos leído con fetch. |
+
+### 2.8 Funcionamiento de la página
+
+1. El navegador abre index.html y carga css/styles.css, las tipografías locales y js/script.js. No se necesita servidor ni instalación.
+2. El script intenta leer datos/productos.json con fetch. Si la página se abrió con doble clic, Chrome y Edge bloquean la lectura de archivos locales por seguridad; en ese caso el script usa la copia idéntica del catálogo incluida en index.html dentro de una etiqueta script de tipo application/json. Publicada por HTTPS, la lectura con fetch funciona directamente.
+3. Con los datos cargados, el script genera las tarjetas de los 7 productos destacados y del catálogo. Cada tarjeta muestra imagen, nombre, detalle breve y precio en guaraníes con separador de miles.
+4. Los filtros por categoría, la búsqueda por texto o SKU, el orden y el rango de precio se aplican sobre la lista en memoria, sin recargar la página.
+5. Al elegir «Ver detalles» se abre una ficha (elemento dialog) con la foto ampliable, la descripción general, la tabla de especificaciones y productos relacionados. Se cierra con el botón, haciendo clic fuera o con la tecla Escape.
+6. Los botones de WhatsApp arman el enlace wa.me con el número de la tienda y el nombre y SKU del producto.
+7. El formulario de contacto valida cada campo al salir de él y al enviar: nombre de al menos 2 letras, correo con formato válido y mensaje de al menos 10 caracteres. Si hay errores, los marca en rojo con un mensaje junto al campo. Si todo es válido, envía los datos a Web3Forms con fetch, muestra «Enviando…» mientras espera y luego un mensaje de éxito o de error.
+8. En pantallas de hasta 768 px el menú se reemplaza por un botón hamburguesa y las tarjetas y secciones se reorganizan en una o dos columnas. Si el sistema pide menos movimiento (prefers-reduced-motion), se desactivan las animaciones.
+
+### 2.9 Modelo de datos del catálogo
+
+Cada producto de datos/productos.json es un objeto con los siguientes campos:
+
+| Campo | Tipo | Descripción |
+|---|---|---|
+| sku | Texto | Código único, por ejemplo PEP-CEL-001. |
+| brand, model | Texto | Marca y modelo que forman el nombre visible. |
+| category | Texto | celulares, notebooks, tablets o accesorios. |
+| featured | Booleano | true si el producto aparece en Destacados. |
+| price_pyg | Número | Precio en guaraníes, sin separadores. |
+| description | Texto | Detalle breve que se muestra en la tarjeta. |
+| general_description | Texto | Descripción general que encabeza la ficha. |
+| specifications | Lista | Pares de especificación y valor que forman la tabla técnica. |
+| image_url, full_image_url | Texto | Rutas locales de la imagen de tarjeta y de la imagen ampliada, dentro de img/. |
+| image_alt | Texto | Texto alternativo de la imagen. |
+| image_source_url, spec_source_url | Texto | Procedencia de la foto y de las especificaciones. |
 
 ## 3. Interfaces y reglas de negocio
 
