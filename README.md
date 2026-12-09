@@ -17,3 +17,7 @@ Incluye introducción, alcance, definiciones, referencias, descripción general,
 Sitio estático: `index.html`, `productos.json`, `assets/productos/` y `logo-skyconnect.svg`. No procesa pagos ni almacena datos personales. Las consultas se abren en WhatsApp tras una acción explícita.
 
 Medios de pago informados: transferencia bancaria; QR o efectivo al retirar. Se aceptan guaraníes, dólares y reales; la cotización se confirma al pagar.
+
+## Informe técnico
+
+Arquitectura, tecnologías, modelo de datos y pruebas: documentacion/Informe-tecnico-y-evidencias-SkyConnect-09-12-2026-v1.0.pdf. Incluye la suite reproducible en documentacion/pruebas/ y resultados detallados en JSON.

@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-08",
+  "url": "https://skyconnect-tienda-online-snowy.vercel.app/",
+  "browser": "Google Chrome 158.0.8127.108 vía Playwright; producción publicada",
+  "summary": {
+    "total": 12,
+    "approved": 12,
+    "partial": 0,
+    "failed": 0
+  },
+  "cases": [
+    {
+      "id": "T-01",
+      "name": "Navegación",
+      "status": "Aprobada",
+      "evidence": {
+        "sectionLinksValid": true,
+        "mobileMenuOpens": true,
+        "mobileMenuCloses": true
+      }
+    },
+    {
+      "id": "T-02",
+      "name": "Catálogo",
+      "status": "Aprobada",
+      "evidence": {
+        "initial": "Mostrando 34 de 34 productos",
+        "categoryCounts": {
+          "celulares": 13,
+          "notebooks": 8,
+          "tablets": 4,
+          "accesorios": 9
+        },
+        "featured": 7
+      }
+    },
+    {
+      "id": "T-03",
+      "name": "Búsqueda y filtro",
+      "status": "Aprobada",
+      "evidence": {
+        "bySku": 1,
+        "byModel": 1,
+        "byBrand": 4,
+        "combined": 3,
+        "empty": true,
+        "emptyCount": "Mostrando 0 de 34 productos",
+        "expectedCombined": 3
+      }
+    },
+    {
+      "id": "T-04",
+      "name": "Ficha de producto",
+      "status": "Aprobada",
+      "evidence": {
+        "models": [
+          {
+            "title": "REDMAGIC 11 Pro",
+            "sku": true,
+            "price": true,
+            "descriptionBeforeSpecs": true,
+            "specRows": 11,
+            "imageFit": "contain",
+            "imageLoaded": true
+          },
+          {
+            "title": "Redmi Note 15 Pro 5G",
+            "sku": true,
+            "price": true,
+            "descriptionBeforeSpecs": true,
+            "specRows": 9,
+            "imageFit": "contain",
+            "imageLoaded": true
+          },
+          {
+            "title": "Redmi Note 15 Pro+ 5G",
+            "sku": true,
+            "price": true,
+            "descriptionBeforeSpecs": true,
+            "specRows": 9,
+            "imageFit": "contain",
+            "imageLoaded": true
+          },
+          {
+            "title": "POCO F8 Pro 5G",
+            "sku": true,
+            "price": true,
+            "descriptionBeforeSpecs": true,
+            "specRows": 9,
+            "imageFit": "contain",
+            "imageLoaded": true
+          },
+          {
+            "title": "POCO F8 Ultra 5G",
+            "sku": true,
+            "price": true,
+            "descriptionBeforeSpecs": true,
+            "specRows": 9,
+            "imageFit": "contain",
+            "imageLoaded": true
+          },
+          {
+            "title": "POCO X8 Pro 5G",
+            "sku": true,
+            "price": true,
+            "descriptionBeforeSpecs": true,
+            "specRows": 9,
+            "imageFit": "contain",
+            "imageLoaded": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "T-05",
+      "name": "Enlaces de WhatsApp",
+      "status": "Aprobada",
+      "evidence": {
+        "checked": [
+          {
+            "host": "api.whatsapp.com",
+            "phone": "595994222542",
+            "text": "¡Hola! Quiero consultar por Samsung Galaxy S26 Ultra 5G. ¿Está disponible?"
+          },
+          {
+            "host": "api.whatsapp.com",
+            "phone": "595994222542",
+            "text": "¡Hola! Quiero consultar por Samsung Galaxy S26 Ultra 5G. ¿Está disponible?"
+          }
+        ],
+        "noMessageSent": true
+      }
+    },
+    {
+      "id": "T-06",
+      "name": "Imágenes y recuperación de error",
+      "status": "Aprobada",
+      "evidence": {
+        "imageLoads": {
+          "total": 34,
+          "loaded": 34,
+          "broken": [],
+          "fullImages": 34,
+          "fullImagesLoaded": 34,
+          "fullImageFailures": []
+        },
+        "zoomWorks": true,
+        "fallbackShown": true,
+        "detailRemains": "Galaxy S26 Ultra 5G"
+      }
+    },
+    {
+      "id": "T-07",
+      "name": "Integridad de datos y archivos",
+      "status": "Aprobada",
+      "evidence": {
+        "total": 34,
+        "categories": {
+          "celulares": 13,
+          "notebooks": 8,
+          "tablets": 4,
+          "accesorios": 9
+        },
+        "uniqueSkus": 34,
+        "featured": 7,
+        "embeddedMatches": true,
+        "missingAssets": 0,
+        "electronicsMissingRequirements": [],
+        "accessoriesMissingRequirements": []
+      }
+    },
+    {
+      "id": "T-08",
+      "name": "Adaptabilidad",
+      "status": "Aprobada",
+      "evidence": {
+        "widths": [
+          {
+            "width": 360,
+            "scrollWidth": 360,
+            "overflow": false
+          },
+          {
+            "width": 768,
+            "scrollWidth": 768,
+            "overflow": false
+          },
+          {
+            "width": 1024,
+            "scrollWidth": 1024,
+            "overflow": false
+          },
+          {
+            "width": 1440,
+            "scrollWidth": 1440,
+            "overflow": false
+          }
+        ],
+        "modalAt360": {
+          "left": 18,
+          "right": 342,
+          "width": 324,
+          "viewport": 360,
+          "overflow": false
+        }
+      }
+    },
+    {
+      "id": "T-09",
+      "name": "Teclado y accesibilidad",
+      "status": "Aprobada",
+      "evidence": {
+        "keyboardOpensDetail": true,
+        "escapeClosesDialog": true,
+        "nativeDialog": true,
+        "keyboardFocusCycle": [
+          {
+            "tag": "A",
+            "id": "",
+            "visible": true
+          },
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "visible": true,
+            "outline": "auto"
+          }
+        ],
+        "access": {
+          "imagesWithoutAlt": 0,
+          "buttonsWithoutName": 0,
+          "tableHeaders": 10,
+          "hasMain": true
+        }
+      }
+    },
+    {
+      "id": "T-10",
+      "name": "Seguridad y privacidad",
+      "status": "Aprobada",
+      "evidence": {
+        "forms": 0,
+        "cookies": "",
+        "localStorage": [],
+        "sessionStorage": [],
+        "httpResources": 0,
+        "unsafeBlank": 0,
+        "external": [
+          "https://fonts.googleapis.com/",
+          "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        ],
+        "analytics": false,
+        "browserCookies": 0,
+        "requestOrigins": [
+          "https://fonts.googleapis.com",
+          "https://fonts.gstatic.com"
+        ]
+      }
+    },
+    {
+      "id": "T-11",
+      "name": "Fallo de dependencias externas",
+      "status": "Aprobada",
+      "evidence": {
+        "catalogVisible": 34,
+        "headingVisible": true,
+        "fontFallback": "Inter, Arial, sans-serif",
+        "afterWhatsAppFailure": 34,
+        "afterMapFailure": 34,
+        "noMessageSent": true
+      }
+    },
+    {
+      "id": "T-12",
+      "name": "Producción HTTPS y recursos",
+      "status": "Aprobada",
+      "evidence": {
+        "pageStatus": 200,
+        "protocol": "https:",
+        "assetRequests": 34,
+        "assetsOk": 34,
+        "failed": [],
+        "favicon": {
+          "present": true,
+          "url": "https://skyconnect-tienda-online-snowy.vercel.app/logo-skyconnect.svg",
+          "ok": true,
+          "status": 200
+        }
+      }
+    }
+  ],
+  "diagnostics": {
+    "baselineConsoleErrors": [],
+    "controlledScenarioErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failedRequests": []
+  }
+}

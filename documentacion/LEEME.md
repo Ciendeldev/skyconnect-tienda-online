@@ -24,4 +24,4 @@ La landing es un entregable complementario al SRS. También se puede abrir `inde
 - `documentacion/fuentes-imagenes.md` y `documentacion/fuentes-precios-CDE.md`: procedencia y límites de las referencias.
 - `datos.md`: archivo fuente utilizado para definir los requisitos; no reemplaza el SRS final.
 
-El SRS incluye propósito, alcance, definiciones, referencias, descripción general, requisitos funcionales y no funcionales, seguridad y privacidad, restricciones, supuestos, reglas de negocio, casos de uso, protocolo de verificación, criterios de aceptación, trazabilidad y apéndices.
+El SRS incluye propósito, alcance, definiciones, referencias, descripción general, requisitos funcionales y no funcionales, seguridad y privacidad, restricciones, supuestos, reglas de negocio, casos de uso, protocolo de verificación, criterios de aceptación, trazabilidad y apéndices.Informe técnico y pruebas: documentacion/Informe-tecnico-y-evidencias-SkyConnect-09-12-2026-v1.0.pdf. Los resultados detallados y el script están en documentacion/pruebas/.
