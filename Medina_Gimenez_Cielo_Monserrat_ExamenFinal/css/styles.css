@@ -2547,13 +2547,15 @@ textarea {
 }
 
 /* ---------- Animación al hacer scroll ---------- */
-.revelar {
+/* Solo se oculta para animar si JavaScript está activo (clase js en <html>):
+   sin JavaScript todo el contenido queda visible. */
+.js .revelar {
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
-.revelar.visible {
+.js .revelar.visible {
   opacity: 1;
   transform: none;
 }

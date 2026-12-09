@@ -156,7 +156,7 @@
             </figure>
           </div>
           <div class="vitrina__controles">
-            <div class="vitrina__puntos" id="vitrina-puntos" aria-label="Elegir equipo"></div>
+            <div class="vitrina__puntos" id="vitrina-puntos" role="group" aria-label="Elegir equipo"></div>
             <button class="vitrina__ver" id="vitrina-ver" type="button">Ver detalles</button>
           </div>
         </div>
@@ -270,8 +270,9 @@
           </div>
         </header>
 
-        <div class="carrusel" id="lista-destacados" tabindex="0" aria-label="Productos destacados">
+        <div class="carrusel" id="lista-destacados" tabindex="0" role="region" aria-label="Productos destacados">
           <p class="mensaje-vacio">Cargando productos…</p>
+          <noscript><p class="mensaje-vacio">Para ver el catálogo activá JavaScript en tu navegador, o consultanos por WhatsApp al 0994 222 542.</p></noscript>
         </div>
       </div>
     </section>
@@ -441,7 +442,7 @@
           <div class="calificacion">
             <strong>5,0</strong>
             <span>
-              <span class="estrellas" aria-label="5 de 5 estrellas">
+              <span class="estrellas" role="img" aria-label="5 de 5 estrellas">
                 <svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg>
               </span>
               <small>Promedio de nuestros clientes</small>
@@ -451,7 +452,8 @@
 
         <div class="testimonios">
           <article class="testimonio revelar">
-            <p class="estrellas" aria-label="5 de 5 estrellas">
+            <h3 class="oculto">Opinión de Marcos R., Hernandarias</h3>
+            <p class="estrellas" role="img" aria-label="5 de 5 estrellas">
               <svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg>
             </p>
             <blockquote>Compré el Redmi Note 15 y llegó al día siguiente a Hernandarias. Excelente precio.</blockquote>
@@ -461,7 +463,8 @@
             </footer>
           </article>
           <article class="testimonio revelar">
-            <p class="estrellas" aria-label="5 de 5 estrellas">
+            <h3 class="oculto">Opinión de Camila D., Minga Guazú</h3>
+            <p class="estrellas" role="img" aria-label="5 de 5 estrellas">
               <svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg>
             </p>
             <blockquote>Me ayudaron a elegir la notebook para la facultad por WhatsApp. Muy buena atención.</blockquote>
@@ -471,7 +474,8 @@
             </footer>
           </article>
           <article class="testimonio revelar">
-            <p class="estrellas" aria-label="5 de 5 estrellas">
+            <h3 class="oculto">Opinión de Luis A., Encarnación</h3>
+            <p class="estrellas" role="img" aria-label="5 de 5 estrellas">
               <svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg><svg class="icono" aria-hidden="true"><use href="#icono-estrella"></use></svg>
             </p>
             <blockquote>Garantía de verdad: me cambiaron el cargador sin hacer problema.</blockquote>
@@ -535,7 +539,7 @@
           <p>Estamos en el microcentro de Ciudad del Este, listos para asesorarte.</p>
         </header>
 
-        <address class="datos-grilla">
+        <div class="datos-grilla">
           <div class="dato-tarjeta revelar">
             <span class="dato__icono"><svg class="icono" aria-hidden="true"><use href="#icono-ubicacion"></use></svg></span>
             <h3>Dirección</h3>
@@ -563,7 +567,7 @@
               <li><span>Domingos</span><strong>Cerrado</strong></li>
             </ul>
           </div>
-        </address>
+        </div>
 
         <div class="contacto">
           <div class="tarjeta-contacto revelar">
@@ -587,6 +591,8 @@
                 <textarea id="mensaje" name="mensaje" rows="4" maxlength="500" placeholder="Contanos qué equipo buscás" aria-describedby="error-mensaje"></textarea>
                 <p class="campo__error" id="error-mensaje"></p>
               </div>
+              <!-- Campo trampa contra bots: las personas no lo ven; si llega marcado, la consulta se descarta. -->
+              <input type="checkbox" name="botcheck" id="botcheck" tabindex="-1" aria-label="No marcar" hidden>
               <button class="boton boton--primario boton--ancho" type="submit">
                 <svg class="icono" aria-hidden="true"><use href="#icono-correo"></use></svg><span> Enviar consulta</span>
               </button>
@@ -653,7 +659,7 @@
           </ul>
         </nav>
 
-        <address class="pie__contacto">
+        <div class="pie__contacto">
           <h3>Contacto</h3>
           <ul class="pie__lista pie__lista--iconos">
             <li><svg class="icono" aria-hidden="true"><use href="#icono-ubicacion"></use></svg> <span>Galería Jebai Center, microcentro de Ciudad del Este</span></li>
@@ -661,7 +667,7 @@
             <li><svg class="icono" aria-hidden="true"><use href="#icono-telefono"></use></svg> <a href="tel:+59561512345">(061) 512 345</a></li>
             <li><svg class="icono" aria-hidden="true"><use href="#icono-correo"></use></svg> <a href="mailto:skyconnect.ventas@gmail.com">skyconnect.ventas@gmail.com</a></li>
           </ul>
-        </address>
+        </div>
 
         <div class="pie__horario">
           <h3>Horario</h3>
@@ -702,7 +708,7 @@
       </figure>
       <div class="ficha__texto">
         <p class="antetitulo" id="ficha-categoria"></p>
-        <h2 id="ficha-titulo"></h2>
+        <h2 id="ficha-titulo">Producto</h2>
         <p class="ficha__precio" id="ficha-precio"></p>
         <p class="ficha__sku" id="ficha-sku"></p>
         <h3>Descripción general</h3>

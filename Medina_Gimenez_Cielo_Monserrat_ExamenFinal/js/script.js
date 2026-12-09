@@ -11,6 +11,9 @@
 
 'use strict';
 
+/* Con JavaScript activo se habilitan las animaciones de entrada (ver .js .revelar en styles.css). */
+document.documentElement.classList.add('js');
+
 const TELEFONO_WHATSAPP = '595994222542';
 /* Servicio que reenvía el formulario a skyconnect.ventas@gmail.com.
    La clave es pública a propósito: solo permite enviar a ese correo. */
@@ -34,6 +37,8 @@ const EMOJI_CATEGORIA = {
 };
 
 const formatoGuaranies = new Intl.NumberFormat('es-PY');
+const IMAGEN_RESERVA = 'img/favicon.svg';
+const PATRON_IMAGEN_LOCAL = /^img\/[\w.-]+\.(png|jpe?g|webp|svg|gif|avif)$/i;
 
 const estado = {
   productos: [],
@@ -192,6 +197,62 @@ const rangoPrecio = document.getElementById('precio-maximo');
 const valorPrecio = document.getElementById('precio-maximo-valor');
 const botonesFiltro = document.querySelectorAll('.filtro');
 
+/* Revisa y limpia el catálogo antes de usarlo. Descarta los productos
+   incompletos o con datos inválidos, y acepta solo imágenes locales de img/:
+   así un productos.json dañado o manipulado no rompe la página ni puede
+   inyectar enlaces peligrosos (por ejemplo, javascript:). */
+function texto(valor, porDefecto = '') {
+  return typeof valor === 'string' && valor.trim() ? valor.trim().slice(0, 600) : porDefecto;
+}
+
+function imagenLocal(ruta) {
+  return typeof ruta === 'string' && PATRON_IMAGEN_LOCAL.test(ruta) ? ruta : '';
+}
+
+function normalizarCatalogo(datos) {
+  if (!Array.isArray(datos)) {
+    throw new Error('El catálogo no es una lista');
+  }
+  const vistos = new Set();
+  const productos = [];
+  datos.forEach((item) => {
+    if (!item || typeof item !== 'object') {
+      return;
+    }
+    const sku = texto(item.sku);
+    const precio = Number(item.price_pyg);
+    const valido = sku && !vistos.has(sku) && texto(item.brand) && texto(item.model) &&
+      Object.hasOwn(NOMBRES_CATEGORIA, item.category) && Number.isFinite(precio) && precio > 0;
+    if (!valido) {
+      return;
+    }
+    vistos.add(sku);
+    const imagen = imagenLocal(item.image_url) || IMAGEN_RESERVA;
+    productos.push({
+      sku,
+      brand: texto(item.brand),
+      model: texto(item.model),
+      category: item.category,
+      featured: item.featured === true,
+      price_pyg: Math.round(precio),
+      description: texto(item.description, 'Consultanos por WhatsApp para más detalles.'),
+      general_description: texto(item.general_description),
+      image_url: imagen,
+      full_image_url: imagenLocal(item.full_image_url) || imagen,
+      image_alt: texto(item.image_alt),
+      specifications: Array.isArray(item.specifications)
+        ? item.specifications
+          .filter((fila) => Array.isArray(fila) && texto(fila[0]) && texto(fila[1]))
+          .map(([dato, valor]) => [texto(dato), texto(valor)])
+        : []
+    });
+  });
+  if (!productos.length) {
+    throw new Error('El catálogo no tiene productos válidos');
+  }
+  return productos;
+}
+
 /* Lee productos.json con fetch. Al abrir index.html con doble clic
    el navegador bloquea fetch sobre archivos locales: en ese caso se
    usa la copia de respaldo incluida en index.html. */
@@ -201,11 +262,11 @@ async function cargarCatalogo() {
     if (!respuesta.ok) {
       throw new Error('Respuesta ' + respuesta.status);
     }
-    return await respuesta.json();
+    return normalizarCatalogo(await respuesta.json());
   } catch (error) {
     console.info('fetch no disponible al abrir el archivo localmente; se usa la copia de respaldo del catálogo.');
     const respaldo = document.getElementById('catalogo-respaldo');
-    return JSON.parse(respaldo.textContent);
+    return normalizarCatalogo(JSON.parse(respaldo.textContent));
   }
 }
 
@@ -405,9 +466,10 @@ async function iniciarCatalogo() {
     configurarRangoPrecio();
     mostrarCatalogo();
   } catch (error) {
-    listaDestacados.replaceChildren(
-      crearElemento('p', 'mensaje-vacio', 'No se pudo cargar el catálogo. Consultanos por WhatsApp.')
-    );
+    const aviso = 'No se pudo cargar el catálogo. Consultanos por WhatsApp al 0994 222 542.';
+    listaDestacados.replaceChildren(crearElemento('p', 'mensaje-vacio', aviso));
+    listaProductos.replaceChildren(crearElemento('p', 'mensaje-vacio', aviso));
+    contador.textContent = '';
   }
 }
 
@@ -552,7 +614,9 @@ const botonEnviar = formulario.querySelector('button[type="submit"]');
 const textoBotonEnviar = botonEnviar.querySelector('span');
 const estadoFormulario = document.getElementById('estado-formulario');
 const contadorMensaje = document.getElementById('contador-mensaje');
-const PATRON_CORREO = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+/* Usuario con letras, números y . _ % + -; dominio con partes separadas
+   por puntos y una terminación de al menos 2 letras (.com, .py, .org). */
+const PATRON_CORREO = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
 
 const REGLAS = {
   nombre(valor) {
@@ -585,7 +649,11 @@ function validarCampo(campo) {
   return error === '';
 }
 
-const camposFormulario = Array.from(formulario.querySelectorAll('input, textarea'));
+const camposFormulario = ['nombre', 'correo', 'mensaje'].map((id) => document.getElementById(id));
+
+/* Protección contra envíos repetidos: espera mínima entre una consulta y otra. */
+const ESPERA_ENTRE_ENVIOS = 20000;
+let ultimoEnvio = 0;
 
 camposFormulario.forEach((campo) => {
   /* Valida al salir del campo y, si ya tenía error, mientras se corrige. */
@@ -621,6 +689,21 @@ formulario.addEventListener('submit', async (evento) => {
   }
 
   const nombre = formulario.nombre.value.trim();
+
+  if (Date.now() - ultimoEnvio < ESPERA_ENTRE_ENVIOS) {
+    const segundos = Math.ceil((ESPERA_ENTRE_ENVIOS - (Date.now() - ultimoEnvio)) / 1000);
+    estadoFormulario.classList.add('formulario__estado--error');
+    estadoFormulario.textContent = 'Ya recibimos una consulta tuya hace instantes. Esperá ' + segundos + ' segundos para enviar otra.';
+    return;
+  }
+
+  /* Si el campo trampa viene marcado, quien envía es un bot: se simula el éxito sin mandar nada. */
+  if (document.getElementById('botcheck').checked) {
+    estadoFormulario.classList.add('formulario__estado--exito');
+    estadoFormulario.textContent = '✅ ¡Gracias! Recibimos tu consulta.';
+    formulario.reset();
+    return;
+  }
   const correo = formulario.correo.value.trim();
   const mensaje = formulario.mensaje.value.trim();
 
@@ -653,6 +736,7 @@ formulario.addEventListener('submit', async (evento) => {
 
     estadoFormulario.classList.add('formulario__estado--exito');
     estadoFormulario.textContent = '✅ ¡Gracias, ' + nombre + '! Recibimos tu consulta y te respondemos a ' + correo + ' en horario de atención.';
+    ultimoEnvio = Date.now();
     formulario.reset();
     contadorMensaje.textContent = '0/500';
     camposFormulario.forEach((campo) => campo.closest('.campo').classList.remove('es-valido'));
