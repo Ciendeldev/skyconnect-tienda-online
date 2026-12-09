@@ -1,10 +1,17 @@
-# SRS — SkyConnect · Tienda Online
+# Especificación de Requisitos de Software (SRS)
 
-**Asignatura:** Computación Gráfica · **Trabajo práctico:** SRS sitio web · SkyConnect
-**Autora:** Cielo Monserrat Medina Giménez · **Modalidad:** Individual  
-**Fecha de elaboración:** 1 de diciembre de 2026 · **Última revisión:** 8 de diciembre de 2026 · **Fecha de entrega:** 9 de diciembre de 2026  
-**Versión:** 1.8 · **Estado:** Documento de requisitos del proyecto SkyConnect.
+Sitio web / Landing Page para SkyConnect · Tienda Online
 
+| Atributo | Especificación |
+|---|---|
+| Nombre del proyecto | SkyConnect · Tienda Online |
+| Asignatura | Computación Gráfica |
+| Autora | Cielo Monserrat Medina Giménez |
+| Modalidad | Individual |
+| Fecha de elaboración | 1 de diciembre de 2026 |
+| Última revisión | 8 de diciembre de 2026 |
+| Fecha de entrega | 9 de diciembre de 2026 |
+| Versión | 1.8 |
 ## Resumen
 
 Este documento especifica una landing page académica para SkyConnect · Tienda Online, marca de presentación elegida por la estudiante. La página presenta celulares, notebooks, tablets y accesorios, además de catálogo, servicios, políticas, preguntas frecuentes y contacto. La landing no muestra avisos académicos ni testimonios de ejemplo. El detalle del producto presenta la imagen completa, una descripción general seguida de una tabla de especificaciones y una acción para ampliar la fotografía. Los datos de origen y sus límites quedan documentados en este SRS.
