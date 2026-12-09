@@ -11,7 +11,7 @@ Sitio web / Landing Page para SkyConnect · Tienda Online
 | Fecha de elaboración | 1 de diciembre de 2026 |
 | Última revisión | 8 de diciembre de 2026 |
 | Fecha de entrega | 9 de diciembre de 2026 |
-| Versión | 1.8 |
+| Versión | 1.9 |
 ## Resumen
 
 Este documento especifica una landing page académica para SkyConnect · Tienda Online, marca de presentación elegida por la estudiante. La página presenta celulares, notebooks, tablets y accesorios, además de catálogo, servicios, políticas, preguntas frecuentes y contacto. La landing no muestra avisos académicos ni testimonios de ejemplo. El detalle del producto presenta la imagen completa, una descripción general seguida de una tabla de especificaciones y una acción para ampliar la fotografía. Los datos de origen y sus límites quedan documentados en este SRS.
@@ -31,6 +31,7 @@ El producto es informativo. No incluye carrito, checkout, pago en línea, cuenta
 | 1.6 | 08/12/2026 | Cielo Monserrat Medina Giménez | Confirmación de la fecha de entrega para el 09/12/2026 |
 | 1.7 | 08/12/2026 | Cielo Monserrat Medina Giménez | Publicación de la landing en Vercel y registro de la URL de producción |
 | 1.8 | 08/12/2026 | Cielo Monserrat Medina Giménez | Ampliación de Redmi y POCO; requisitos de seguridad y protocolo de verificación funcional, visual, de privacidad y de enlaces |
+| 1.9 | 08/12/2026 | Cielo Monserrat Medina Giménez | Registro de ejecución de los 12 casos de aceptación en producción y corrección del favicon ausente |
 
 ## 1. Introducción
 
@@ -199,7 +200,7 @@ Las metas de esta sección son propuestas para el ejercicio, no datos de la empr
 
 ### 6.1 Protocolo de verificación y pruebas de aceptación
 
-Las pruebas son manuales y observables, apropiadas para una landing estática. Se ejecutan en una versión publicada de revisión, en navegadores modernos de escritorio y móvil. El evaluador registra resultado (Aprobada/Fallida), fecha, navegador, ancho de pantalla y observación. Las pruebas de WhatsApp se detienen antes de enviar mensajes. No se simulan compras ni pagos.
+Las pruebas son observables y apropiadas para una landing estática. Se ejecutan en la versión publicada y se registran en la sección 6.2, con fecha, navegador, anchos comprobados, resultado y evidencia resumida. Las pruebas de WhatsApp se detienen antes de enviar mensajes. No se ejecutan compras ni pagos. El alcance del control de seguridad es una revisión funcional básica del sitio; no constituye una auditoría de penetración.
 
 | ID | Área / requisitos | Procedimiento | Resultado esperado |
 |---|---|---|---|
@@ -215,6 +216,27 @@ Las pruebas son manuales y observables, apropiadas para una landing estática. S
 | T-10 | Seguridad y privacidad · RNF-09, RNF-11–13 | Inspeccionar enlaces externos, consola, almacenamiento local, cookies, formularios y solicitudes de red. | Enlaces externos seguros; HTTPS sin contenido mixto; no hay formularios, cookies, almacenamiento persistente, analítica ni solicitud inesperada de datos. |
 | T-11 | Dependencias externas · RF-20 | Bloquear Google Fonts y simular que WhatsApp/mapas no responden. | Texto y catálogo siguen legibles; se conserva tipografía alternativa; el fallo externo no oculta el contenido local. |
 | T-12 | Producción · RNF-11 | Abrir URL Vercel en navegador moderno y verificar certificado HTTPS y carga de recursos locales. | Certificado válido, página e imágenes disponibles por HTTPS y sin errores de recurso que impidan consultar el catálogo. |
+
+### 6.2 Resultados de ejecución
+
+Ejecución: 8 de diciembre de 2026, en la versión publicada `https://skyconnect-tienda-online-snowy.vercel.app/`, con Google Chrome 158.0.8127.108 y Playwright. Se revisaron anchos de 360, 390, 768, 1024 y 1440 px. Resultado global: **12 de 12 casos aprobados**. El registro ampliado está en `documentacion/Registro-de-pruebas-de-aceptacion-08-12-2026.md`.
+
+| Caso | Resultado | Evidencia observada |
+|---|---|---|
+| T-01 | Aprobada | Anclas de navegación válidas; menú móvil abre y cierra. |
+| T-02 | Aprobada | 34 artículos: 13 celulares, 8 notebooks, 4 tablets y 9 accesorios; 7 destacados. |
+| T-03 | Aprobada | Búsqueda por SKU, marca y modelo; filtro combinado; estado vacío visible. |
+| T-04 | Aprobada | REDMAGIC 11 Pro y cinco modelos Xiaomi/POCO; fotos cargadas, descripción antes de la ficha y 9–11 especificaciones. |
+| T-05 | Aprobada | Enlaces de tarjeta y ficha usan el teléfono 595994222542 y el modelo correcto; no se envió mensaje. |
+| T-06 | Aprobada | 34 fotos de tarjeta y 34 ampliadas disponibles; zoom funciona y un 404 inducido muestra alternativa sin cerrar la ficha. |
+| T-07 | Aprobada | JSON externo e integrado coinciden; 34 SKU únicos; precios, descripciones, especificaciones y archivos locales completos. |
+| T-08 | Aprobada | Sin desbordamiento a 360, 768, 1024 o 1440 px; diálogo cabe en 360 px. |
+| T-09 | Aprobada | Activación por teclado, Escape cierra el diálogo, foco visible, 0 imágenes sin `alt` y 0 botones sin nombre. |
+| T-10 | Aprobada | 0 formularios, cookies, almacenamiento persistente, contenido mixto o etiquetas de analítica; enlaces externos seguros. |
+| T-11 | Aprobada | Al bloquear fuentes, WhatsApp y mapas, el texto y los 34 productos permanecen disponibles. |
+| T-12 | Aprobada | Vercel responde HTTP 200 por HTTPS; certificado aceptado por Chrome; 34 rutas de imagen y favicon disponibles. |
+
+La comprobación no envió mensajes ni realizó pagos. Los errores 404 se provocaron deliberadamente en T-06 para verificar el tratamiento de imágenes fallidas; la carga limpia final no presenta errores de consola.
 
 ## 7. Criterios de aceptación
 
@@ -234,7 +256,7 @@ Las pruebas son manuales y observables, apropiadas para una landing estática. S
 14. El catálogo embebido y productos.json contienen los mismos 34 productos, 13 celulares (tres Redmi y tres POCO), ocho notebooks, cuatro tablets y nueve accesorios; los SKU son únicos y las siete tarjetas destacadas coinciden.
 15. Las consultas externas abren el producto adecuado con enlace seguro; no se envía WhatsApp sin acción final del visitante.
 16. La página carga por HTTPS sin recursos activos inseguros y no crea cookies, almacenamiento persistente, formularios ni solicitudes de analítica.
-17. Las pruebas T-01 a T-12 se registran con resultado y ambiente de revisión; las fallidas se corrigen o se documentan antes de la entrega final.
+17. Los doce casos T-01 a T-12 cuentan con resultado y evidencia registrada en la sección 6.2 y en el informe de pruebas.
 
 ## 8. Trazabilidad
 
@@ -309,14 +331,7 @@ El catálogo toma como base datos.md y recoge las modificaciones solicitadas par
 | PEP-ACC-009 | Accesorios | Fundas y vidrios templados | Gs. 65.000 |
 
 ## Apéndice E. Imágenes y alojamiento
-Las 34 fichas cargan fotografías locales desde assets/productos/, sin depender de hotlinks. La publicación en producción está disponible en https://skyconnect-tienda-online-snowy.vercel.app; las imágenes responden desde el mismo alojamiento y sus rutas conservan la estructura assets/productos/. Las fotos son referenciales y su procedencia se documenta en fuentes-imagenes.md. La URL de producción no configura un dominio propio.
-
-**Fin del SRS.**
-
-
-
-
-
+La landing está publicada en https://skyconnect-tienda-online-snowy.vercel.app/. Sus 34 fotos de producto usan rutas locales bajo assets/productos/; son referenciales y su procedencia figura en fuentes-imagenes.md.
 
 
 

@@ -8,9 +8,9 @@ Landing académica de tecnología para Ciudad del Este, Paraguay. Publicada en [
 
 ## Documentación entregable
 
-La versión vigente es el **SRS v1.8**, con fecha de elaboración 1/12/2026, revisión 8/12/2026 y entrega 9/12/2026. Está en Markdown, Word y PDF dentro de `documentacion/`.
+La versión vigente es el **SRS v1.9**, con fecha de elaboración 1/12/2026, revisión 8/12/2026 y entrega 9/12/2026. Está en Markdown, Word y PDF dentro de `documentacion/`.
 
-Incluye introducción, alcance, definiciones, referencias, descripción general, requisitos funcionales y no funcionales, seguridad y privacidad, restricciones, supuestos, reglas de negocio, casos de uso, protocolo de pruebas, criterios de aceptación, trazabilidad y apéndices. Los archivos `fuentes-imagenes.md` y `fuentes-precios-CDE.md` documentan referencias y límites.
+Incluye introducción, alcance, definiciones, referencias, descripción general, requisitos funcionales y no funcionales, seguridad y privacidad, restricciones, supuestos, reglas de negocio, casos de uso, protocolo y resultados de pruebas, criterios de aceptación, trazabilidad y apéndices. Los 12 casos de aceptación se ejecutaron el 8/12/2026 y están registrados en `documentacion/Registro-de-pruebas-de-aceptacion-08-12-2026.md`. Los archivos `fuentes-imagenes.md` y `fuentes-precios-CDE.md` documentan referencias y límites.
 
 ## Sitio
 
