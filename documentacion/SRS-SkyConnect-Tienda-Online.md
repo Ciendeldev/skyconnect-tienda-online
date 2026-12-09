@@ -258,7 +258,7 @@ Open Graph title: SkyConnect · Tienda Online de tecnología.
 
 ### C. Temas no especificados
 
-La estudiante eligió Vercel como alojamiento estático gratuito. La landing se publicó en producción el 8 de diciembre de 2026 y está disponible en https://skyconnect-tienda-online.vercel.app. No se configura dominio propio. No se indican fuente real para cambio USD, vigencia de promociones, gestión de inventario, analítica ni política formal de privacidad.
+La estudiante eligió Vercel como alojamiento estático gratuito. La landing se publicó en producción el 8 de diciembre de 2026 y está disponible en https://skyconnect-tienda-online-snowy.vercel.app. No se configura dominio propio. No se indican fuente real para cambio USD, vigencia de promociones, gestión de inventario, analítica ni política formal de privacidad.
 
 ## Apéndice D. Catálogo completo de productos
 
@@ -302,7 +302,7 @@ El catálogo toma como base datos.md y recoge las modificaciones solicitadas par
 | PEP-ACC-009 | Accesorios | Fundas y vidrios templados | Gs. 65.000 |
 
 ## Apéndice E. Imágenes y alojamiento
-Las 34 fichas cargan fotografías locales desde assets/productos/, sin depender de hotlinks. La publicación en producción está disponible en https://skyconnect-tienda-online.vercel.app; las imágenes responden desde el mismo alojamiento y sus rutas conservan la estructura assets/productos/. Las fotos son referenciales y su procedencia se documenta en fuentes-imagenes.md. La URL de producción no configura un dominio propio.
+Las 34 fichas cargan fotografías locales desde assets/productos/, sin depender de hotlinks. La publicación en producción está disponible en https://skyconnect-tienda-online-snowy.vercel.app; las imágenes responden desde el mismo alojamiento y sus rutas conservan la estructura assets/productos/. Las fotos son referenciales y su procedencia se documenta en fuentes-imagenes.md. La URL de producción no configura un dominio propio.
 
 **Fin del SRS.**
 
